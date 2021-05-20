@@ -1,4 +1,4 @@
-[Offline](https://github.com/wekan/wekan/wiki/Offline)
+Use these instructions instead: [Offline](https://github.com/wekan/wekan/wiki/Offline)
 
 ## a) Bundle with Windows Node+MongoDB
 
