@@ -91,6 +91,7 @@
 * [Translations](https://github.com/wekan/wekan/wiki/Translations)
 * [Roadmap](https://github.com/wekan/wekan/wiki/Roadmap)
 * [Features](https://github.com/wekan/wekan/wiki/Features)
+* [Planning Poker](https://github.com/wekan/wekan/wiki/Planning-Poker)
 * [Scaling](https://github.com/wekan/wekan/wiki/Scaling)
 * [Custom Logo](https://github.com/wekan/wekan/wiki/Custom-Logo)
 * [Subtasks](https://github.com/wekan/wekan/wiki/Subtasks) <== Has fix
