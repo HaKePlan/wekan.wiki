@@ -88,6 +88,7 @@
 
 # <a name="Features"></a>Features
 
+* [Wait Spinners](https://github.com/wekan/wekan/wiki/Wait-Spinners)
 * [Translations](https://github.com/wekan/wekan/wiki/Translations)
 * [Roadmap](https://github.com/wekan/wekan/wiki/Roadmap)
 * [Features](https://github.com/wekan/wekan/wiki/Features)
