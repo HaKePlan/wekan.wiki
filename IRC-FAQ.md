@@ -19,16 +19,7 @@ not visible when scrolling down
 ```
 A: What new Wekan release? I tested newest versions Wekan for Snap/Docker/Sandstorm, and comments can be added to card. Please add new issue with more details https://github.com/wekan/wekan/issues
 
-If you mean bug about [only 20 newest comments visible](https://github.com/wekan/wekan/issues/2377), that bug is not fixed yet. I will fix that.
-
-### Q: Bugs in new webbrowser versions?
-```
-[16:12:46] <Dalisay> and of course, opening cards on
-various phones also stopped working again
-```
-A: What phone models? What browser name and version?
-
-Unfortunately, when there is new version of some browser, new features and fixes in that browser [can break Wekan](https://github.com/wekan/wekan/issues/2827#issuecomment-559258426).
+If you mean bug about [only 20 newest comments visible](https://github.com/wekan/wekan/issues/2377), that bug is fixed on non-public boards. I will add more fixes to that.
 
 ### Q: Contributing to Wekan?
 ```
@@ -65,7 +56,7 @@ some minimum standards of quality should be maintained
 [17:56:20] <Dalisay> it means, that the server admin will be called
 all the time to restart the board
 ```
-A: Yes, that bug is back, to fix 2 other bugs. [I added explanation](https://github.com/wekan/wekan/issues/718#issuecomment-561377824).
+A: Yes, that bug is back, to fix 2 other bugs. [I added explanation](https://github.com/wekan/wekan/issues/718#issuecomment-561377824). CPU usage is getting improved in newer Wekan releases.
 
 ***
 ### Q: Import multiple Trello boards?
@@ -77,7 +68,7 @@ to Wekan. Importing via add board -> import -> from trello
 works more or less but its time consuming.
 ```
 
-A: Maybe it would be possible to use REST API to get list of boards, and then get export URLs of those boards to download them. But there is no official feature for multi board export yet. If you would like to sponsor developing that feature, you can contact support@wekan.team .
+A: This will be implemented sometime with [Mass Import from Trello](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license/RNTZ8NAm46mAeEDev)
 
 ### Q: Fork?
 ```
@@ -130,7 +121,7 @@ but I think it's time for a fork
 [16:00:14] <Dalisay> bye, cya later
 ```
 A: 
-- Please test Wekan v3.55. I already had fix committed to repo before you asked, but I only had time to make release later the same day.
+- Please test newest Wekan
 - Do you have time to be Wekan co-maintainer?
 - What is URL to your fork? Please send it to me with email to x@xet7.org . Thanks! Currently there is about 2200 forks of Wekan, it would be hard to find without exact URL.
 - What features and fixes have you implemented to Wekan?
@@ -145,9 +136,7 @@ A:
 works in Google Chrome.
 [12:49:12] <MarioSC> On Samsung devices,  clicking on cards fails
 ```
-A: It's a [bug in Meteor](https://github.com/wekan/wekan/issues/2643),
-mobile browsers are detected wrong, so it uses wrong javascript bundle.
-It will be fixes sometime in near future.
+A: Please try newest Wekan.
 
 ### Q: Colored text?
 ```
@@ -173,27 +162,6 @@ works. It needs some research is it possible
 to enable more html, or have visual editor
 elsewhere.
 
-#### Q: CPU usage?
-```
-[12:54:07] <MarioSC> The third and almost biggest issue is, that
-we must often restart the wekan board
-[12:54:19] <MarioSC> all of a sudden,  the board does not work again
-[12:54:29] <MarioSC> is such cases, it loads and loads and loads...
-but the board never shows
-[13:20:22] <MarioSC> I just found out,  that "node" uses
-all the cpu power!
-[13:20:47] <MarioSC> but the debugging site says this
-was solved...
-[13:20:50] <MarioSC> https://github.com/wekan/wekan/wiki/Debugging
-[13:21:23] <MarioSC> > There is on-going 100% CPU usage
-Meteor issue and hopefully fixes to Node.js will land in
-Node v8.12 sometime. Node 8.12 is now released and official
-version included at Wekan.
-[13:21:42] <MarioSC> the wekan installation is up to date
-[13:21:51] <MarioSC> the board is currently frozen again
-```
-A: It could be [this issue](https://github.com/wekan/wekan/issues/2658)
-but only some users have that problem. It needs more research.
 
 ### Q: Wekan on mobile Chrome?
 ```
@@ -206,55 +174,7 @@ has the same issue
 [15:50:40] <Rojola1> Chrome in the newest version,
 even in the dev-version
 ```
-A: What Wekan version? What Mobile Chrome version?
-
-With Wekan v3.26.0 and Mobile Chrome 76.0.3909.132 on both
-OnePlus 3 (Android 9; ONEPLUS A3003 Build/PKQ1.181203.001)
-and Galaxy Note 3 (Android 5.0; SM-N9005 Build/LRX21V)
-I can open boards, lists and cards both in mobile mode
-and desktop mode that is selected from Crome menu,
-that menu option above Chrome Settings.
-
-Please update your Wekan with
-```
-sudo snap refresh
-```
-Also check that if you use `https` in Wekan,
-you also set it in root-url, like:
-
-```
-sudo snap set wekan root-url='https://wekan.example.com'
-```
-
-### Q: Wekan on mobile webbrowser?
-
-```
-[05:44:18] <Rojola> hi
-[05:44:41] <Rojola> since over a week, cards can not
-be opened on mobile devices
-[05:44:55] <Rojola> Android Tablet / Android Phone
-[05:45:15] <Rojola> In Chrome, wekan has never
-worked for me on _mobile_ devices.
-[05:45:29] <Rojola> But, since more than a week,
-it's NOT working in Firefox either
-[05:45:32] <Rojola> that's a huge problem
-[05:45:40] <Rojola> as you can not open cards,
-you can only _read_ the title
-[05:45:50] <Rojola> but you can not add
-comments or read comments or the description
-```
-A: Wekan works for me on mobile Chrome. There are mobile fixes
-to Wekan very often, you can when you search [ChangeLog](https://github.com/wekan/wekan/blob/master/CHANGELOG.md) page
-for text "mobile".
-But if Wekan does not load at all in some browser, like
-[new Firefox Mobile](https://github.com/wekan/wekan/issues/2643),
-[Vivaldi](https://github.com/wekan/wekan/issues/2618),
-[Internet Explorer](https://github.com/wekan/wekan/issues/2641),
-that webbrowser is broken, and does not have all features
-that Wekan requires. Old Mobile Firefox did work, but new one
-does not. If Mobile Firefox would have same features as desktop Firefox,
-it would work OK. Wekan works just fine in
-Mobile Chrome, Chrome, Chromium, Edge, Chromium Edge and Firefox.
+A: Please try newest Wekan.
 
 ### Q: Older Node version?
 
@@ -484,7 +404,7 @@ cards in multiple projects, is there a way to provide a list of the tasks for
 a person across all of their projects?
 ```
 
-A: Not yet. I added [Feature Request for that](https://github.com/wekan/wekan/issues/2055). In future, please add feature requests yourself.
+A: Yes. Click right top your username / My Cards.
 
 ### Q: Wekan Internal Server Error
 
@@ -650,6 +570,8 @@ until I wait for the new feature. Thanks :)
 board as public, and provide that public link in iframe.
 [19:27:32] <siqueira> I will try it :)
 ```
+A: Currently having Wekan in iframe is broken, because browser APIs changed. See [this issue for progress](https://github.com/wekan/wekan/issues/3875).
+
 
 ***
 
