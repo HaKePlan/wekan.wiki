@@ -677,7 +677,7 @@ patiently for the whole week for answer without leaving IRC channel.
 Now:
 
 a) If you are able to all of above and tick that box, you have now have license
-to Enter Freenode IRC #wekan and idle at IRC channel for one week.
+to Enter Libera.Chat (or OFTC) IRC #wekan and idle at IRC channel for one week. (Unfortunately Freenode #wekan was taken over by Freenode admins, so it's no longer in use).
 You can also ask question when you have promised to wait for answer for one week.
 
 b) If you would like to get your answer sooner, you can add search about
