@@ -2,6 +2,26 @@
 
 - [Wekan website](https://wekan.github.io)
 
+### If you are in a hurry, please don't use IRC
+
+Instead, [please search existing open and closed issues or add new issue to Wekan Feature Requests and Bugs](https://github.com/wekan/wekan/issues) (open issues have not been solved yet), or alternatively [read docs](https://github.io/wekan/wekan/wiki). Thanks!
+
+### Required license to enter IRC channel
+
+License:
+
+[_] If you ask something, you will wait patiently on IRC channel for answer, idling for at least a week, and not leave IRC channel immediately.
+
+### Congratulations! If you agree with IRC license above, you can join Wekan IRC channel
+
+Wekan IRC is `#wekan` channel at:
+- Libera.Chat 
+- (or OFTC)
+
+Unfortunately Freenode `#wekan` was taken over by Freenode admins, so it's no longer in use.
+
+***
+
 ## QA, answers by [xet7](https://github.com/xet), Maintainer of Wekan
 
 ## Answers to IRC questions are added to this wiki page, because most coming to IRC channel leave immediately, and don't wait for answer. Real IRC users know idling and stay at IRC channel. It is required that you read everything in this page before coming to IRC channel.
@@ -586,34 +606,11 @@ A: Hmm, it seems you did not ask. Just guessing, maybe it's about [Traefik rever
 
 ***
 
-### Congratulations ! You did read the whole IRC FAQ !
-
-Your next requirement is to tick following box to paper you write on post-it-note attached to
-your laptop display:
-
-[_] From beginning of today ____________ (YYYY-MM-DD) I will stay at Wekan IRC channel
-for at least one week without leaving IRC channel, keeping IRC channel open
-and logged in for 24h x 7 days, so that I can get license to ask questions and wait
-patiently for the whole week for answer without leaving IRC channel.
-
-Now:
-
-a) If you are able to all of above and tick that box, you have now have license
-to Enter Libera.Chat (or OFTC) IRC #wekan and idle at IRC channel for one week. (Unfortunately Freenode #wekan was taken over by Freenode admins, so it's no longer in use).
-You can also ask question when you have promised to wait for answer for one week.
-
-b) If you would like to get your answer sooner, you can add search about
-existing GitHub issues, and if there is not any, add new GitHub issue to [Wekan Feature Requests and Bugs](https://github.com/wekan/wekan/issues). Also at IRC chat scrolls up and details
-get lost easily, so IRC is only useful for general chat, not for a long detail.
-Most likely at IRC you will be asked to add a new GitHub issue anyway.
-
-***
-
 ## Still reading?
 
 Wow, you are so cool ! You gonna be an expert guru soon.
 
-Check out here for more wild stuff: https://github.com/wekan/wekan
+Check out here for more wild stuff: https://github.com/wekan/wekan/wiki
 
 There is:
 - Info about translations, dev stuff, changelog, and huge amount of Wekan features.
