@@ -98,6 +98,8 @@ C:\ProgramData\MongoDB\data\db
 
 ## b) [Docker](https://github.com/wekan/wekan/wiki/Docker)
 
+Note: With Docker, please don't use latest tag. Only use release tags. See https://github.com/wekan/wekan/issues/3874
+
 [Repair Docker](https://github.com/wekan/wekan/wiki/Repair-Docker)
 
 If you don't need to build Wekan, use prebuilt container with docker-compose.yml from https://github.com/wekan/wekan like this:
