@@ -66,6 +66,8 @@ export MONGO_URL='mongodb://127.0.0.1:27017/wekan'
 
 ## Docker
 
+Note: With Docker, please don't use latest tag. Only use release tags. See https://github.com/wekan/wekan/issues/3874
+
 - [Repair Docker](https://github.com/wekan/wekan/wiki/Repair-Docker)
 - [Docker](https://github.com/wekan/wekan/wiki/Docker)
 - [Docker Dev Environment](https://github.com/wekan/wekan-dev)
