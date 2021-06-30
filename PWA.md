@@ -1,6 +1,6 @@
 [Browser compatibility matrix](https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix)
 
-## Install your Wekan server as an app icon at mobile, Windows desktop, etc
+## Install your Wekan server as an app icon at mobile, Windows desktop, etc. App does not have webbrowser buttons like address bar.
 
 Works in Wekan v4.02 and newer.
 
@@ -65,8 +65,6 @@ Works in Wekan v4.02 and newer.
 4. Follow the onscreen instructions to install.
 
 ### Windows desktop: Windows Chromium Edge
-
-This is howto install your Wekan server as app, that now does not have webbrowser buttons like address bar etc.
 
 1. Open Chromium Edge.
 
