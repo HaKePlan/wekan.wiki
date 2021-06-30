@@ -20,7 +20,7 @@ Works in Wekan v4.02 and newer.
 
 2. Navigate to login page of Wekan.
 
-3. Click top right menu (3 dots on top of each other) / Add to home screen.
+3. Click top right menu `⋮` / Add to home screen.
 
 4. Follow the onscreen instructions to install.
 
@@ -40,7 +40,7 @@ Works in Wekan v4.02 and newer.
 
 2. Navigate to login page of Wekan.
 
-3. Click bottom right menu (3 dots on top of each other) / Add to home screen.
+3. Click bottom right menu `⋮` / Add to home screen.
 
 4. Follow the onscreen instructions to install.
 
@@ -50,7 +50,7 @@ Works in Wekan v4.02 and newer.
 
 2. Navigate to login page of Wekan.
 
-3. Click top right menu (3 dots on top of each other) / Add to / Home screen.
+3. Click top right menu `⋮` / Add to / Home screen.
 
 4. Follow the onscreen instructions to install.
 
