@@ -19,7 +19,7 @@
 
 4. In next popup, give name to app, like `YourCompany Wekan`, and click `Add`
 
-5. Now new app is in your Start menu. 
+5. Now new app is in your Windows Start menu. 
 
 ### iOS Safari
 
