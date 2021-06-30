@@ -4,6 +4,8 @@
 
 Works in Wekan v4.02 and newer.
 
+At below info, `Navigate to login page of Wekan` is for example https://wekan.yourcompany.com/sign-in
+
 ### iOS Safari
 
 1. Open Safari.
@@ -68,7 +70,7 @@ Works in Wekan v4.02 and newer.
 
 1. Open Chromium Edge.
 
-2. Navigate to login page of Wekan, for example https://wekan.yourcompany.com
+2. Navigate to login page of Wekan
 
 3. From Edge menu, install site as app, by clicking top right `⋮` and this menu, that can be used to install and manage/remove apps:
 
