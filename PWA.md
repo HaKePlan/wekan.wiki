@@ -70,7 +70,7 @@ Works in Wekan v4.02 and newer.
 
 2. Navigate to login page of Wekan, for example https://wekan.yourcompany.com
 
-3. From Edge menu, install site as app, by clicking top right `⋮` and this menu:
+3. From Edge menu, install site as app, by clicking top right `⋮` and this menu, that can be used to install and manage/remove apps:
 
 <img src="https://wekan.github.io/chromium-edge-install-pwa.png" width="60%" alt="Wekan logo" />
 
