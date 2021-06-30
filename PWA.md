@@ -1,10 +1,11 @@
 [Browser compatibility matrix](https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix)
 
-## Install your Wekan server as an app icon at mobile, Windows desktop, etc. App does not have webbrowser buttons like address bar.
+## Install your Wekan server as an app
 
-Works in Wekan v4.02 and newer.
-
-At below info, `Navigate to login page of Wekan` is for example https://wekan.yourcompany.com/sign-in
+- App icon at mobile, Windows desktop, etc.
+- App does not have webbrowser buttons like address bar.
+- Works in Wekan v4.02 and newer.
+- At below info, `Navigate to login page of Wekan` is for example https://wekan.yourcompany.com/sign-in
 
 ### iOS Safari
 
