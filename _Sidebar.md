@@ -20,6 +20,11 @@
 * [From Jira](https://github.com/wekan/wekan/wiki/Jira)
 * [From old Wekan manually](https://github.com/wekan/wekan/wiki/Migrating-from-old-Wekan-manually)
 
+# <a name="Scalability"></a>Scalability
+
+* [Add more RAM to Node.js to prevent crash](https://github.com/wekan/wekan/issues/3585)
+* [Clustering AWS etc][AWS]
+
 # <a name="Support"></a>Support priorities for new features and bugfixes
 
 1) [Commercial Support](https://wekan.team/commercial-support/)
