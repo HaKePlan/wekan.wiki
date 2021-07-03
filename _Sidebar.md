@@ -14,22 +14,27 @@
 * [NOT related to Wekan](https://github.com/wekan/wekan/wiki/NOT-related-to-Wekan)
 * [Wekan vs Trello vs Restyaboard](Wekan-vs-Trello-vs-Restyaboard)
 
+# <a name="Scaling"></a>Scaling
+
+* [Add more RAM to Node.js to prevent crash](https://github.com/wekan/wekan/issues/3585)
+* [Clustering AWS etc](https://github.com/wekan/wekan/wiki/AWS)
+* [Scaling](https://github.com/wekan/wekan/wiki/Scaling)
+* [Kubernetes](https://github.com/wekan/wekan/tree/master/helm/wekan)
+* [Redis Oplog](https://github.com/cult-of-coders/redis-oplog)
+* [Meteor Scaling](https://galaxy-guide.meteor.com/scaling.html) at [Meteor Cloud](https://www.meteor.com/cloud)
+
 # <a name="Migrating"></a>Migrating
 
 * [From Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello)
 * [From Jira](https://github.com/wekan/wekan/wiki/Jira)
 * [From old Wekan manually](https://github.com/wekan/wekan/wiki/Migrating-from-old-Wekan-manually)
 
-# <a name="Scalability"></a>Scalability
-
-* [Add more RAM to Node.js to prevent crash](https://github.com/wekan/wekan/issues/3585)
-* [Clustering AWS etc][AWS]
-
 # <a name="Support"></a>Support priorities for new features and bugfixes
 
 1) [Commercial Support](https://wekan.team/commercial-support/)
 2) [Community Support](https://github.com/wekan/wekan/issues)
 3) [Debugging](https://github.com/wekan/wekan/wiki/Debugging)
+
 
 # <a name="Security"></a>Security
 
