@@ -22,6 +22,7 @@
 * [Kubernetes](https://github.com/wekan/wekan/tree/master/helm/wekan)
 * [Redis Oplog](https://github.com/cult-of-coders/redis-oplog)
 * [Meteor Scaling](https://galaxy-guide.meteor.com/scaling.html) at [Meteor Cloud](https://www.meteor.com/cloud)
+* [Scaling at Meteor forums](https://forums.meteor.com/t/meteor-scaling-performance-best-practices/52886/16)
 
 # <a name="Migrating"></a>Migrating
 
