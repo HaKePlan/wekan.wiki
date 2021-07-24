@@ -73,6 +73,7 @@
 * [Active users Presence](https://github.com/wekan/wekan/issues/3734)
 * [Accounts Lockout: Brute force login protection](https://github.com/wekan/wekan/wiki/Accounts-Lockout)
 * [LDAP](https://github.com/wekan/wekan/wiki/LDAP)
+* [LDAP AD Simple Auth](https://github.com/wekan/wekan/wiki/LDAP-AD-Simple-Auth)
 * [Keycloak](https://github.com/wekan/wekan/wiki/Keycloak)
 * [Google login](https://github.com/wekan/wekan/wiki/Google-login)
 * [Azure](https://github.com/wekan/wekan/wiki/Azure)
