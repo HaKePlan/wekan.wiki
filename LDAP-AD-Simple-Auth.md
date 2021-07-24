@@ -72,7 +72,7 @@ sudo snap unset wekan ldap-user-authentication
 sudo snap unset wekan ldap-default-domain
 ```
 
-Wekan Gantt GPL, enable:
+[Wekan Gantt GPL](https://github.com/wekan/wekan/issues/2870#issuecomment-721364824), enable:
 ```
 sudo snap set wekan-gantt-gpl ldap-ad-simple-auth='true'
 
