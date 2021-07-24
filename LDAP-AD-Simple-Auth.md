@@ -1,10 +1,7 @@
-[Original PR](https://github.com/wekan/wekan/pull/3909)
-
-When enabled, LDAP_BASEDN is not needed. Example: true
-
-Also change `mydomain.com` to your domain.
-
-If you use LDAP Sync, also change those settings.
+- [Original PR](https://github.com/wekan/wekan/pull/3909)
+- When enabled, LDAP_BASEDN is not needed. Example: true
+- Also change `mydomain.com` to your domain.
+- If you use LDAP Sync, also change those settings.
 
 ## Docker
 
