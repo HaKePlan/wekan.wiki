@@ -77,5 +77,5 @@ sudo snap unset wekan-gantt-gpl ldap-ad-simple-auth
 
 sudo snap unset wekan-gantt-gpl ldap-user-authentication
 
-sudo snap set wekan-gantt-gpl ldap-default-domain
+sudo snap unset wekan-gantt-gpl ldap-default-domain
 ```
