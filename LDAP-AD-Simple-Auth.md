@@ -1,4 +1,4 @@
-- [**RELATED Search Filter Settings**](https://github.com/wekan/wekan/issues/3908#issuecomment-887545168).
+- [**RELATED Search Filter Settings**](https://github.com/wekan/wekan/issues/3908#issuecomment-887545168) and [**OTHER LDAP Settings**](https://github.com/wekan/wekan/wiki/LDAP-AD-Simple-Auth)
 - [Original PR](https://github.com/wekan/wekan/pull/3909). Thanks to indika-dev.
 - [Added settings for all remainin Wekan Standalone (non-Sandstorm) platforms](https://github.com/wekan/wekan/commit/fe40f35d6d9b6293f3bdbf5bc0f3e8e708c59518) and Docs to this wiki page. Thanks to xet7.
 - When enabled, LDAP_BASEDN is not needed. Example: `true`
