@@ -102,6 +102,7 @@
 
 * [Wait Spinners](https://github.com/wekan/wekan/wiki/Wait-Spinners)
 * [Translations](https://github.com/wekan/wekan/wiki/Translations)
+* [Default Language for All Users](https://github.com/wekan/wekan/issues/3927)
 * [Roadmap](https://github.com/wekan/wekan/wiki/Roadmap)
 * [Features](https://github.com/wekan/wekan/wiki/Features)
 * [Planning Poker](https://github.com/wekan/wekan/wiki/Planning-Poker)
