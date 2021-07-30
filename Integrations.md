@@ -1,6 +1,6 @@
 # Current
 
-* [PostgreSQL](https://github.com/wekan/wekan-postgresql)
+* [PostgreSQL](https://github.com/wekan/wekan/tree/master/torodb-postgresql)
 * [Webhooks](https://github.com/wekan/wekan/wiki/Features#webhooks), works by showing board activities with [Slack](https://slack.com/), [Rocket.chat](https://rocket.chat/) and others that supports Webhooks.
 * [Gogs Integration](https://github.com/wekan/wekan-gogs) as separate project.
 
