@@ -49,8 +49,10 @@ export PATH="$PATH:/snap/wekan/current/bin"
 mongodump --port 27019
 sudo snap get wekan > snap-settings.sh
 ```
-NOTE for Arch: See correct snap paths for Arch at https://github.com/wekan/wekan/issues/3941
-
+NOTE for Arch Linux: Use this path instead. [Source](https://github.com/wekan/wekan/issues/3941).
+```bash
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH-}:/var/lib/snapd/snap/wekan/current/lib/x86_64-linux-gnu
+```
 username is your /home/username
 ```bash
 sudo chown username:username snap-settings.sh
