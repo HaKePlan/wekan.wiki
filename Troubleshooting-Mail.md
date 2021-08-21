@@ -1,3 +1,40 @@
+## MAIL_SERVICE
+
+Wekan v5.52 and newer:
+
+If you don't use `smtp://` or `smtps://` for sending email, you can instead use MAIL_SERVICE settings of Well Known email services https://nodemailer.com/smtp/well-known/
+
+Wekan Snap:
+```
+sudo snap set wekan mail-service='Outlook365'
+sudo snap set wekan mail-service-user='firstname.lastname@hotmail.com'
+sudo snap set wekan mail-service-password='SecretPassword'
+```
+Wekan Gantt GPL Snap:
+```
+sudo snap set wekan-gantt-gpl mail-service='Outlook365'
+sudo snap set wekan-gantt-gpl mail-service-user='firstname.lastname@hotmail.com'
+sudo snap set wekan-gantt-gpl mail-service-password='SecretPassword'
+```
+docker-compose.yml of https://github.com/wekan/wekan:
+```
+- MAIL_SERVICE=Outlook365
+- MAIL_SERVICE_USER=firstname.lastname@hotmail.com
+- MAIL_SERVICE_PASSWORD=SecretPassword
+```
+start-wekan.bat of https://github.com/wekan/wekan:
+```
+SET MAIL_SERVICE=Outlook365
+SET MAIL_SERVICE_USER=firstname.lastname@hotmail.com
+SET MAIL_SERVICE_PASSWORD=SecretPassword      
+```
+start-wekan.sh of https://github.com/wekan/wekan:
+```
+export MAIL_SERVICE=Outlook365
+export MAIL_SERVICE_USER=firstname.lastname@hotmail.com
+export MAIL_SERVICE_PASSWORD=SecretPassword      
+```
+
 ## Newest Wekan
 
 In [Wekan v5.02](https://github.com/wekan/wekan/blob/master/CHANGELOG.md#v502-2021-03-02-wekan-release) is fix for STMP settings [that works with very happy feedback](https://github.com/wekan/wekan/issues/3529#issuecomment-789085999). It requires:
