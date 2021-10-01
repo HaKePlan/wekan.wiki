@@ -43,6 +43,7 @@ Only newest Wekan is supported. Please check you are running newest Wekan, becau
 
 ## Production: SaaS, Wekan ready paid services, just start using.
 
+* [Wekan Team](https://wekan.team/commercial-support/) - Snap Gantt Gpl Automatic Updates. Supports Wekan maintenance and development.
 * [Cloudron](https://github.com/wekan/wekan/wiki/Cloudron) - Standalone Wekan
 * [Indiehosters](https://github.com/wekan/wekan/wiki/Indiehosters) - Standalone Wekan
 * [Scalingo](https://github.com/wekan/wekan/wiki/Scalingo) - Standalone Wekan
