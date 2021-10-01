@@ -1,3 +1,5 @@
+Also see: [Windows](https://github.com/wekan/wekan/wiki/Windows)
+
 ## a) Wekan Windows version offline
 
 1. Download wekan-VERSION.zip from https://releases.wekan.team
