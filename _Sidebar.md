@@ -13,6 +13,7 @@
 * [Blog](https://blog.wekan.team)
 * [NOT related to Wekan](https://github.com/wekan/wekan/wiki/NOT-related-to-Wekan)
 * [Wekan vs Trello vs Restyaboard](Wekan-vs-Trello-vs-Restyaboard)
+* [Results of Survey 2020-01](https://blog.wekan.team/2020/06/results-of-wekan-survey-2020-01/)
 
 # <a name="Scaling"></a>Scaling
 
