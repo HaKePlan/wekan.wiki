@@ -36,3 +36,5 @@
 https://github.com/wekan/wekan/wiki/Troubleshooting-Mail
 
 ![ucs-mail-3](https://user-images.githubusercontent.com/15545/78279359-129e7800-7520-11ea-9e22-a911826285ba.png)
+
+# [WeKan for Univention Feature Requests and Bugs](https://github.com/wekan/univention/issues)
