@@ -36,7 +36,3 @@
 https://github.com/wekan/wekan/wiki/Troubleshooting-Mail
 
 ![ucs-mail-3](https://user-images.githubusercontent.com/15545/78279359-129e7800-7520-11ea-9e22-a911826285ba.png)
-
-### 4) This below is usually not required
-
-( Login to Wekan as admin LDAP group user. Click right top your Username / Admin Panel / Settings / Email ).
