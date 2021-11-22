@@ -1,4 +1,4 @@
-This page is NOT only about Raspberry Pi. This page IS about install without container for ANY Linux/BSD/macOS/Windows using CPU of amd64/arm64/s390x/ppc64le.
+This page is NOT only about Raspberry Pi. This page IS about install without container for ANY Linux/BSD/[macOS](https://github.com/wekan/wekan/wiki/Mac)/[Windows](https://github.com/wekan/wekan/wiki/Offline) using CPU of amd64/arm64/s390x/ppc64le.
 
 WeKan only requires:
 - WeKan bundle .zip file of Javascript etc for that CPU. Only difference per CPU is that fibers package is compiled for that CPU.
