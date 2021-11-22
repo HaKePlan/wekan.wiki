@@ -7,7 +7,7 @@ WeKan only requires:
 - some way to start Wekan, like any of:
   - bash script: [start-wekan.sh](https://raw.githubusercontent.com/wekan/wekan/master/start-wekan.sh)
   - cmd.exe script: [start-wekan.bat](https://raw.githubusercontent.com/wekan/wekan/master/start-wekan.bat)
-  - systemd service script
+  - [systemd service script](#6-running-wekan-as-service)
   - init.d script
   - any other script, that sets environment variables and in bundle directory does `node main.js`
 
