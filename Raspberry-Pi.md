@@ -6,7 +6,7 @@ It's very easy to corrupt microSD card with a lot of writes. Please make [at lea
 
 ## Bundle files
 
-Bundle for x64 is at https://releases.wekan.team filename wekan-VERSION.zip
+Bundle for amd64 is at https://releases.wekan.team filename wekan-VERSION.zip
 
 Bundle for arm64 is at https://releases.wekan.team/raspi3/ filename wekan-VERSION-arm64.zip
 
