@@ -2,7 +2,7 @@ This page is NOT only about Raspberry Pi. This page IS about install without con
 
 WeKan only requires:
 - WeKan bundle .zip file of Javascript etc for that CPU. Only difference per CPU is that fibers package is compiled for that CPU.
-- Node.js binary, version number is at https://wekan.github.io Download section
+- Node.js binary, version number is at https://wekan.github.io Download section, like https://nodejs.org/dist/latest-v12.x/
 - MongoDB, version number is at https://wekan.github.io Download section
 - some way to start Wekan, like any of:
   - bash script: [start-wekan.sh](https://raw.githubusercontent.com/wekan/wekan/master/start-wekan.sh)
