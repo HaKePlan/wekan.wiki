@@ -19,7 +19,7 @@ Hosting | [Self-host or SaaS provider](https://github.com/wekan/wekan/wiki/Platf
 Features | Wekan | Trello | Restyaboard
 ------------ | ------------- | ------------- | -------------
 Activities fetch | WebSocket | WebSocket | Polling (Better, for easy scaling)
-Multiple language | Yes 61 | Yes 29 | Yes 38
+Multiple language | Yes 70 | Yes 29 | Yes 38
 Keyboard shortcuts | Yes | Yes | Yes
 Boards | Yes | Yes | Yes
 Closed boards listing | Yes, at Archive | Yes | Yes
@@ -126,18 +126,18 @@ Save search | No | Yes | No
 
 Features | Wekan | Trello | Restyaboard
 ------------ | ------------- | ------------- | -------------
-Organizations list on profile | No | Yes | Yes
-Organizations | [Not yet](https://github.com/wekan/wekan/issues/802) | Yes | Yes
-Change organization on board | [Not yet](https://github.com/wekan/wekan/issues/802#issuecomment-416474860) | Yes | Yes
-Organizations - Add members | No | Yes | Yes
-Organizations - Remove members | No | Yes | Yes
+Organizations list on profile | Yes, at All Boards page | Yes | Yes
+Organizations | [Yes](https://github.com/wekan/wekan/issues/802) | Yes | Yes
+Change organization on board | [Yes](https://github.com/wekan/wekan/issues/802#issuecomment-416474860) | Yes | Yes
+Organizations - Add members | Yes | Yes | Yes
+Organizations - Remove members | Yes | Yes | Yes
 Organizations - Members change permissions | No | Yes | Yes
 Create organization with types | No | Yes | No
 Organizations - Sorting list | No | No | Yes
 Organizations - Activities list | No | Yes | Yes
-Organizations settings | No | Yes | Yes
+Organizations settings | Yes | Yes | Yes
 Organizations visibility | No | Yes | Yes
-Organizations - Membership restrictions | No | Yes | Yes
+Organizations - Membership restrictions | Yes | Yes | Yes
 Organizations - Board creation restrictions | No | Yes | Yes
 Remove organization | No | Yes | Yes
 
@@ -186,7 +186,7 @@ Profile	| Yes | Yes | Yes
 Add a new email address | Register / Invite | Yes | No
 Roles management | On web board+[API](https://github.com/wekan/wekan/wiki/REST-API-Role) | No | Yes
 Settings management | Only some at Web UI, most settings at CLI | No | Yes
-Users management | Standalone Admin Panel: Yes edit. [Adding users](https://github.com/wekan/wekan/wiki/Adding-users). [No removing user yet](https://github.com/wekan/wekan/issues/1289). | Yes? | Yes
+Users management | Add/Remove Orgs/Teams/Users | Yes? | Yes
 Permanently delete your entire account forever?	| No | Yes | Yes (Admin can delete)
 
 ## Apps for productivity: Login
@@ -208,7 +208,8 @@ Import board from Trello | Yes | No | Yes
 Import board from Wekan | Yes | No | Yes
 Import from GitHub | No | No | $ Yes
 Export board to Wekan JSON, includes attachments | Yes | No | ?
-Export board to CSV | [Not yet](https://github.com/wekan/wekan/pull/413) | $ Yes | $ Yes
+Export board to CSV | Yes | $ Yes | $ Yes
+Export board to Excel | Yes | ? | ?
 Export JSON card | No | Yes | No
 Export CSV card | No | No | Yes
 Change visibility | Yes | Yes | Yes
@@ -265,4 +266,7 @@ SEO Checklist | No | No | $ Yes
 Features | Wekan | Trello | Restyaboard
 ------------ | ------------- | ------------- | -------------
 iOS Mobile App | [Not yet](https://github.com/wekan/wekan/wiki/Friend). Mobile Chrome browser works. | Yes | Yes
-Android Mobile App | [Not yet](https://github.com/wekan/wekan/wiki/Friend). Mobile Chrome browser works. | Yes | No
+Android Mobile App | [Yes](https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix) | Yes | Yes
+Windows Microsoft Store App | [Yes](https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix) | ? | ?
+Ubuntu Touch OpenStore App | [Yes](https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix) | ? | ?
+
