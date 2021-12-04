@@ -27,6 +27,7 @@
 
 # <a name="Migrating"></a>Migrating
 
+* [From CSV/TSV](https://github.com/wekan/wekan/wiki/CSV)
 * [From Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello)
 * [From Jira](https://github.com/wekan/wekan/wiki/Jira)
 * [From old Wekan manually](https://github.com/wekan/wekan/wiki/Migrating-from-old-Wekan-manually)
