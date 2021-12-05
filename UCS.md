@@ -22,7 +22,9 @@
 
 ## Gantt
 
-For UCS, as a new WeKan ® version, xet7 sent [WeKan ® Gantt GPL](https://github.com/wekan/wekan/wiki/Gantt) v5.71 version for testing. If their tests will be OK, then in near future it will become available Univention. So normal WeKan ® version will be changed to WeKan ® Gantt GPL version when upgrading to v5.71 . [Source](https://github.com/wekan/wekan/issues/2870#issuecomment-954598565).
+[How to use Gantt](https://github.com/wekan/wekan/wiki/Gantt)
+
+For UCS, WeKan v5.71 and newer is using WeKan Gantt GPL version. [Source](https://github.com/wekan/wekan/issues/2870#issuecomment-954598565).
 
 ## Email on Univention
 
