@@ -24,7 +24,7 @@
 
 [How to use Gantt](https://github.com/wekan/wekan/wiki/Gantt)
 
-For UCS, WeKan v5.71 and newer is using WeKan Gantt GPL version. [Source](https://github.com/wekan/wekan/issues/2870#issuecomment-954598565).
+UCS WeKan v5.71 and newer is using WeKan Gantt GPL version. [Source](https://github.com/wekan/wekan/issues/2870#issuecomment-954598565).
 
 ## Email on Univention
 
