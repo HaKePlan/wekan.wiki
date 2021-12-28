@@ -15,6 +15,12 @@
 * [Wekan vs Trello vs Restyaboard](Wekan-vs-Trello-vs-Restyaboard)
 * [Results of Survey 2020-01](https://blog.wekan.team/2020/06/results-of-wekan-survey-2020-01/)
 
+# <a name="Security"></a>Security
+
+* [Allow private boards only: Disable Public Boards](https://github.com/wekan/wekan/wiki/Allow-private-boards-only)
+* [Security Disclosure and details of Security in Wekan](https://github.com/wekan/wekan/blob/master/SECURITY.md)
+* [Security issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+label%3ASecurity)
+
 # <a name="Scaling"></a>Scaling
 
 * [Add more RAM to Node.js to prevent crash](https://github.com/wekan/wekan/issues/3585)
@@ -37,12 +43,6 @@
 1) [Commercial Support](https://wekan.team/commercial-support/)
 2) [Community Support](https://github.com/wekan/wekan/issues)
 3) [Debugging](https://github.com/wekan/wekan/wiki/Debugging)
-
-
-# <a name="Security"></a>Security
-
-* [Security Disclosure and details of Security in Wekan](https://github.com/wekan/wekan/blob/master/SECURITY.md)
-* [Security issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+label%3ASecurity)
 
 # Backup
 
