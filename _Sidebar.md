@@ -20,6 +20,7 @@
 * [Allow private boards only: Disable Public Boards](https://github.com/wekan/wekan/wiki/Allow-private-boards-only)
 * [Security Disclosure and details of Security in Wekan](https://github.com/wekan/wekan/blob/master/SECURITY.md)
 * [Security issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+label%3ASecurity)
+* [Password Hashing](https://github.com/wekan/wekan/wiki/Password-Hashing)
 
 # <a name="Scaling"></a>Scaling
 
