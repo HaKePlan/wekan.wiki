@@ -102,7 +102,7 @@
 
 # <a name="Features"></a>Features
 
-* [Burndown Chart](https://github.com/wekan/wekan/wiki/Burndown-Chart)
+* [Burndown and Velocity Chart](https://github.com/wekan/wekan/wiki/Burndown-and-Velocity-Chart)
 * [Wait Spinners](https://github.com/wekan/wekan/wiki/Wait-Spinners)
 * [Translations](https://github.com/wekan/wekan/wiki/Translations)
 * [Default Language for All Users](https://github.com/wekan/wekan/issues/3927)
