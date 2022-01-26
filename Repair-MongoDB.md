@@ -12,7 +12,7 @@ ssh root@192.168.0.100
 ```
 ls /dev
 
-fdisk -l /dev/sdc
+fdisk -l /dev/sdb
 
 fdisk -l /dev/sdc
 
