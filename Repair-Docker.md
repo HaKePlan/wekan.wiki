@@ -31,7 +31,7 @@ docker-compose up -d
 ```
 ## 5) MongoDB corruption?
 
-a) [Repair MongoDB](https://github.com/wekan/wekan-mongodb/issues/6#issuecomment-424004116)
+a) [Repair MongoDB](https://github.com/wekan/wekan/wiki/Repair-MongoDB)
 
 b) [Using Meteor MongoDB to repair files](https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file)
 
