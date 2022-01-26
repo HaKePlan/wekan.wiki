@@ -133,7 +133,7 @@ df -h
 25. Sync and save unwritted data to disk, and unmount external USB harddrive safely:
 ```
 sync
-umount /mnt
+umount /dev/sdd1
 ```
 26. Remove external USB harddisk from server.
 27. Login to WeKan, check do all WeKan boards work. In this case, all did work.
