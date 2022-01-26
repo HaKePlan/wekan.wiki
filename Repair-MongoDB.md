@@ -136,3 +136,4 @@ sync
 umount /mnt
 ```
 26. Remove external USB harddisk from server.
+27. Login to WeKan, check do all WeKan boards work. In this case, all did work.
