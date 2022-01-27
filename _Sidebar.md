@@ -102,6 +102,7 @@
 
 # <a name="Features"></a>Features
 
+* [Python based features](https://github.com/wekan/wekan/wiki/Python)
 * [Burndown and Velocity Chart](https://github.com/wekan/wekan/wiki/Burndown-and-Velocity-Chart)
 * [Wait Spinners](https://github.com/wekan/wekan/wiki/Wait-Spinners)
 * [Translations](https://github.com/wekan/wekan/wiki/Translations)
