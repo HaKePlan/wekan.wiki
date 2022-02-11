@@ -1,3 +1,5 @@
+[Uberspace Email](https://github.com/wekan/wekan/issues/2009#issuecomment-1017630758)
+
 ## Newest Wekan
 
 In [Wekan v5.02](https://github.com/wekan/wekan/blob/master/CHANGELOG.md#v502-2021-03-02-wekan-release) is fix for STMP settings [that works with very happy feedback](https://github.com/wekan/wekan/issues/3529#issuecomment-789085999). It requires:
