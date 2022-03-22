@@ -37,6 +37,7 @@
 * [From CSV/TSV](https://github.com/wekan/wekan/wiki/CSV)
 * [From Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello)
 * [From Jira](https://github.com/wekan/wekan/wiki/Jira)
+* [From Asana](https://github.com/wekan/wekan/wiki/Asana)
 * [From old Wekan manually](https://github.com/wekan/wekan/wiki/Migrating-from-old-Wekan-manually)
 
 # <a name="Support"></a>Support priorities for new features and bugfixes
