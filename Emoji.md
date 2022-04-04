@@ -20,7 +20,7 @@ For example, how to get some [mermaid plugin](https://www.npmjs.com/search?q=mar
 
 ## How you could add another plugin
 
-Using newest Ubuntu 64bit:
+Using newest Ubuntu amd64:
 
 ### 1. Install git and configure it
 ```
