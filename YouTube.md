@@ -29,7 +29,7 @@ alias yd="~/.local/bin/yt-dlp -f 'bv+ba/b' --sub-langs all,-live_chat --compat-o
 - All from channel
 - All from some favorite list
 - One video
-- Etc, any YouTube URL
+- Etc, any YouTube or other video URL
 
 Here, all from one channel:
 ```
