@@ -88,3 +88,11 @@ wget -r -c https://example.com
 ## Websites etc archive, Wayback machine
 
 https://archive.org
+
+## Blocking ads on YouTube
+
+Webbrowser extension: uBlock Origin.
+
+Or some other extension.
+
+Maybe MiniTube, or some other YouTube specific player app.
