@@ -1,4 +1,4 @@
-## How to download videos from YouTube
+## How to download videos from YouTube or any other video website
 
 - Embeds multistream audio and video
 - Embeds subs, chat, etc, without saving them to external files
