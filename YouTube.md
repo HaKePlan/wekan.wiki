@@ -3,7 +3,7 @@
 - Embeds multistream audio and video
 - Embeds subs, chat, etc, without saving them to external files
 - Ignores unavailable videos
-
+- Using https://github.com/yt-dlp/yt-dlp
 
 ## Install
 
