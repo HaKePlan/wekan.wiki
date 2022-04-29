@@ -100,3 +100,7 @@ Webbrowser extension: uBlock Origin.
 Or some other extension.
 
 Maybe MiniTube, or some other YouTube specific player app.
+
+https://yewtu.be is an Invidious instance that lets you watch without ads.
+
+Newpipe is an Android app that lets you watch without ads.
