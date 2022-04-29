@@ -12,7 +12,11 @@ sudo apt install python3-pip ffmpeg
 
 pip3 install pip --upgrade
 
-pip3 install yt-dlp
+pip3 install yt-dlp --upgrade
+```
+Upgrading:
+```
+pip3 install yt-dlp --upgrade
 ```
 
 Add to .bashrc:
