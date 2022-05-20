@@ -52,6 +52,13 @@ Config at `/etc/apache2/sites-available/example.com.conf`:
     ProxyPass        "/" "http://127.0.0.1:3001/"
     ProxyPassReverse "/" "http://127.0.0.1:3001/"
 
+    <Proxy *>
+        Options FollowSymLinks MultiViews
+        AllowOverride All
+        Order allow,deny
+        allow from all
+    </Proxy>
+
 </VirtualHost>
 ```
 
@@ -74,6 +81,13 @@ Config at `/etc/apache2/sites-available/example.com.conf`:
     ProxyPassMatch   "^/(sockjs\/.*\/websocket)$" "ws://127.0.0.1:3001/wekan/$1"
     ProxyPass        "/wekan" "http://127.0.0.1:3001/wekan"
     ProxyPassReverse "/wekan" "http://127.0.0.1:3001/wekan"
+
+    <Proxy *>
+        Options FollowSymLinks MultiViews
+        AllowOverride All
+        Order allow,deny
+        allow from all
+    </Proxy>
 
 </VirtualHost>
 ```
