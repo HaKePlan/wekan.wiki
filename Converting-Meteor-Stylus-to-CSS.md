@@ -6,8 +6,6 @@ Previously WeKan used Stylus, that is similar to CSS. Stylus has some additional
 
 Stylus code was located at `wekan/client/components/*/*.styl`, for example `wekan/client/components/boards/boardsList.styl`.
 
-To convert Stylus to CSS, [this code](https://github.com/wekan/wekan/blob/master/releases/stylus-to-css.sh) was used, this way:
-
 ## Why
 
 - `coagmano:stylus` is not maintained anymore
@@ -15,6 +13,8 @@ To convert Stylus to CSS, [this code](https://github.com/wekan/wekan/blob/master
 - Removing `coagmano:stylus` removed also [Mermaid Diagram error: Maximum call stack size exceeded](https://github.com/wekan/wekan/issues/4251) from browserside right click / Inspect / Console.
 
 ## Converting Stylus to CSS
+
+[Source](https://github.com/wekan/wekan/blob/master/releases/stylus-to-css.sh)
 
 #### 1) Install Stylus
 ```
