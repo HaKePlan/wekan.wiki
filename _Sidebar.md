@@ -40,6 +40,7 @@
 * [From Asana](https://github.com/wekan/wekan/wiki/Asana)
 * [From Zenkit](https://github.com/wekan/wekan/discussions/4487)
 * [From old Wekan manually](https://github.com/wekan/wekan/wiki/Migrating-from-old-Wekan-manually)
+* [Converting Meteor Stylus to CSS](https://github.com/wekan/wekan/wiki/Converting-Meteor-Stylus-to-CSS)
 
 # <a name="Support"></a>Support priorities for new features and bugfixes
 
