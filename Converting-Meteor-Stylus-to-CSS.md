@@ -48,7 +48,3 @@ cd wekan
 rm client/components/*/*.styl
 ```
 
-
-
-4) That 
-
