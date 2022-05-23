@@ -2,6 +2,8 @@
 
 # <a name="General"></a>General
 
+* [Docs/Manual](https://github.com/wekan/wekan/discussions/4522)
+* [Change Language](https://github.com/wekan/wekan/issues/4518#issuecomment-1133763518)
 * [Forgot Password](https://github.com/wekan/wekan/wiki/Forgot-Password)
 * [About](https://github.com/wekan/wekan/wiki)
 * [Test Edge](https://github.com/wekan/wekan/wiki/Test-Edge)
