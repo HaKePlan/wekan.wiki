@@ -1,3 +1,5 @@
+[2022 KEYCLOAK CERTIFICATE FIX HERE](https://github.com/wekan/wekan/issues/4525)
+
 [Somebody got Keycloak working](https://github.com/wekan/wekan/issues/3277#issuecomment-696333794)
 
 NOTE: Is that preffered_username setting wrong? Correct settings should be for OIDC login:
