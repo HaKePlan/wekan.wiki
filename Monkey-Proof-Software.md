@@ -41,7 +41,11 @@ Mentioned at https://en.wikipedia.org/wiki/Defensive_design
 >
 > - A word processor requested to load a saved document should scan it to ensure it is in good form and not corrupted. If it is corrupted, the program should say so, then either accept the partial document that was valid, or refuse the entire document. In either case it should remain running and not quit.
 
-## 5. Why Custom CSS/Javascript is not Monkey Proof
+## 6. Monkey Testing
+
+https://en.wikipedia.org/wiki/Monkey_testing
+
+## 7. Why Custom CSS/Javascript is not Monkey Proof
 
 @xet7 wrote at https://github.com/wekan/wekan/issues/4167#issuecomment-1151557772 to this comment
 
@@ -50,6 +54,12 @@ Mentioned at https://en.wikipedia.org/wiki/Defensive_design
 From @xet7
 
 Custom CSS and Javascript is very dangerous: https://github.com/wekan/wekan/issues/3086#issuecomment-627615017
+
+> I had to previously find a way [how to fix Custom Javascript in RocketChat](https://forums.rocket.chat/t/big-issue-with-custom-javascript/261/4?u=xet7) because it broke my RocketChat install.
+>
+> Also, previously I had to [fix XSS bug](https://github.com/wekan/wekan/blob/master/CHANGELOG.md#v385-2020-03-23-wekan-release) because adding Javascript to input fields did run that Javascript code.
+>
+> I'll try to find is there a safe way to do this.
 
 Correct solution is to add setting like here https://github.com/wekan/wekan/issues/4558 
 
