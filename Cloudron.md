@@ -8,7 +8,7 @@ Cloudron is a complete solution for running apps on your server and keeping them
 1. First install Cloudron on your server with 3 simple commands - https://cloudron.io/get.html
 2. Install Wekan from the Cloudron Store. Once installed, you will get automatic updates for Wekan as and when they get released.
 
-[![Install](https://cloudron.io/img/button.svg)](https://cloudron.io/button.html?app=io.wekan.cloudronapp)
+[![Install](https://wekan.github.io/hosting/cloudron.svg)](https://cloudron.io/button.html?app=io.wekan.cloudronapp)
 
 The source code for the package can be found [here](https://git.cloudron.io/cloudron/wekan-app/).
 
