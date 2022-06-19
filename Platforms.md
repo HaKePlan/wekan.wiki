@@ -45,7 +45,6 @@ Only newest Wekan is supported. Please check you are running newest Wekan, becau
 
 * [Wekan Team](https://wekan.team/commercial-support/) - Snap Gantt Gpl Automatic Updates. Supports Wekan maintenance and development.
 * [Cloudron](https://github.com/wekan/wekan/wiki/Cloudron) - Standalone Wekan
-* [Indiehosters](https://github.com/wekan/wekan/wiki/Indiehosters) - Standalone Wekan
 * [PikaPods](https://github.com/wekan/wekan/wiki/PikaPods) - Standalone Wekan with managed updates and backups.
 * [Scalingo](https://github.com/wekan/wekan/wiki/Scalingo) - Standalone Wekan
 
