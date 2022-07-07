@@ -155,6 +155,16 @@ Old Amiga 680x0 software:
     - http://www.netsurf-browser.org
     - AmigaOS 3 https://ci.netsurf-browser.org/builds/amigaos3/
     - AmigaOS 4 https://ci.netsurf-browser.org/builds/amiga/
+    - Available for:
+      - Linux, Windows, RISC OS, Haiku, BeOS, Amiga, Atari http://www.netsurf-browser.org/downloads/
+      - RISC OS on Raspberry Pi etc:
+        - Risc OS Direct, that has a lot of extra software https://riscosdev.com/direct/
+        - RISC OS https://www.riscosopen.org/content/downloads
+      - Redox OS
+       - https://www.redox-os.org
+       - made with Rust, includes Netsurf
+       - Download newest Redox OS from passed build here https://gitlab.redox-os.org/redox-os/redox/-/jobs and there download Artifacts
+       - Run in Qemu https://doc.redox-os.org/book/ch02-02-try-vm.html or boot from USB stick
   - Gemini
     - AmiGemini http://aminet.net/search?query=AmiGemini
     - Other Gemini browses for other OS https://gemini.circumlunar.space
