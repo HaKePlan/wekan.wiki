@@ -12,9 +12,9 @@ https://reactos.org/architecture/
 
 ## Download ReactOS and VirtualBox
 
-Download ReactOS 32bit bootcd from https://reactos.org
+Download ReactOS 32bit stable release bootcd from https://reactos.org
 
-Download VirtualBox from https://www.virtualbox.org
+Download newest VirtualBox from https://www.virtualbox.org
 
 ## Installing VirtualBox
 
@@ -44,12 +44,31 @@ Save and exit nano: Ctrl-o Enter Ctrl-x
 
 ## Install ReactOS
 
-Copy reactos.iso to /home/user/VirtualBox VMs, if on Linux.
+1. Copy reactos.iso to /home/user/VirtualBox VMs, if on Linux.
 
-When you add new VM to VirtualBox starting with name "ReactOS", VirtualBox automatically selects Windows 2003 32bit, but you need to add more compatible settings from here:
+2. When you add new VM to VirtualBox starting with name "ReactOS", VirtualBox automatically selects Windows 2003 32bit, but you need to add more compatible settings from here:
 https://reactos.org/wiki/VirtualBox
 
-When installing ReactOS, and selecting filesystem, I usually select FAT32 Quick format, that is most stable. Yes, there is also Btrfs option.
+I used these settings with newest ReactOS:
+- General: ReactOS, Windows 2003 32bit
+- System/Motherboard: 4096 MB (because I'm compiling. Although 2000 GB could be enough).
+- System/Motherboard: [X] Enable I/O APIC
+- System/Processor: 1 CPU
+- Dispay/Screen: Video Memory: 64 MB (max if installing VirtualBox client extensions, but I did not install them). VBoxVGA. No 3D Acceleration, because it's not supported in newest VirtualBox (only old VirtualBox supports it).
+- Storage: 60 GB .vdi (compiling ReactOS may take 30 GB)
+- Storage: Add reactos.iso to virtual CD drive from /home/username/VirtualBox VMs
+- Audio: Pulseaudio (if linux)
+- Network: Bridged Adapter (because I test webservers, ReactOS has it's own IP address at network)
+- Network/Adapter 1/Advanced/Adapter Type: PCnet-FAST III
+- USB: 2.0
+
+3. Click OK and Start, to start ReactOS VM.
+
+4. When installing ReactOS, and selecting filesystem, I usually select FAT32 Quick format, that is most stable. Yes, there is also Btrfs option.
+
+5. For resolution, I selected 1024x786x32, because it fits to my laptop screen.
+
+6. (For language, I chose my mother language, Finnish. I'm translating ReactOS to Finnish.)
 
 There is also ReactOS 64bit, but it's not as stable as ReactOS 32bit. I don't know does 64bit version nightly images boot properly yet.
 
