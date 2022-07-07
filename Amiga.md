@@ -214,3 +214,7 @@ Old Amiga 680x0 software:
 ## Other OS
 
 - ReactOS, how to install https://github.com/wekan/wekan/wiki/ReactOS
+
+## Amiga at Android
+
+- Amiga Forever Essentials https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials
