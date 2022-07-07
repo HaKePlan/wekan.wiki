@@ -72,6 +72,12 @@ I used these settings with newest ReactOS:
 
 There is also ReactOS 64bit, but it's not as stable as ReactOS 32bit. I don't know does 64bit version nightly images boot properly yet.
 
+## Install software to ReactOS
+
+From ReactOS Desktop doubleclick `ReactOS Application Manager`, there in GUI is list  apps that are compatible with ReactOS. Not all newest software works on ReactOS. There MyPal webbrowser is most compatible with Javascript etc.
+
+If downloading some software is slow, then it may be easier and faster to download it on Linux side, use Brasero or K3b to add those files to .iso image, and add that .iso to CD/DVD drive of VirtualBox ReactOS VM.
+
 ## Compiling newest ReactOS git version on ReactOS
 
 Compiling ReactOS on ReactOS works, I just tried it. (Compiling ReactOS on Linux did not work on my too new distro Ubuntu 22.04).
