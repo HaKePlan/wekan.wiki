@@ -16,7 +16,9 @@ But my Amiga monitor is small and display flickers (I don't have flicker fixes),
 
 Most complete AROS distro is Icaros http://live.icarosdesktop.org . It can be run on x86 VirtualBox 32bit VM.
 
-https://lunduke.substack.com/p/new-beta-release-of-amiga-inspired
+- https://lunduke.substack.com/p/new-beta-release-of-amiga-inspired
+
+- https://www.youtube.com/watch?v=PtDiXhjSIfs
 
 More AROS distros here:
 
