@@ -11,7 +11,7 @@ New hardware: A500 Mini http://www.theamigamini.com
 - You can add more games as files to A500
 - A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator
 - Reviews of A500 mini
-  - In English: https://www.youtube.com/watch?v=0Vivn-ek8WY
+  - In English: https://www.youtube.com/watch?v=0Vivn-ek8WY and https://www.youtube.com/watch?v=h552-eR0cGA
   - In Finnish: https://www.youtube.com/watch?v=_0kPa3zxBL4
 
 I currently have:
