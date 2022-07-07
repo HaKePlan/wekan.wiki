@@ -9,8 +9,8 @@ New hardware: A500 Mini http://www.theamigamini.com
 - A500 mini is based on arm64 CPU and emulator
 - A500 has HDMI, USB etc ports, ready installed licensed games, etc.
 - You can add more games as files to A500
-- A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator
-- Reviews of A500 mini
+- A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator. That's why in this review someone will sell their Raspberry Pi 400 and only use A500 mini: https://www.youtube.com/watch?v=YSQetuKeua8
+- Other reviews of A500 mini
   - In English: https://www.youtube.com/watch?v=0Vivn-ek8WY and https://www.youtube.com/watch?v=h552-eR0cGA
   - In Finnish: https://www.youtube.com/watch?v=_0kPa3zxBL4
 
