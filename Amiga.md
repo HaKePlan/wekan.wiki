@@ -192,6 +192,10 @@ Old Amiga 680x0 software:
   - https://github.com/steffest/BassoonTracker
   - Also included in FriendOS https://github.com/wekan/wekan/wiki/Friend
 
+## Amiga at Android
+
+- Amiga Forever Essentials https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials
+
 ## Other Raspberry Pi distros
 
 - AmiBerry: Amiga emulator distro for Raspberry Pi
@@ -214,7 +218,3 @@ Old Amiga 680x0 software:
 ## Other OS
 
 - ReactOS, how to install https://github.com/wekan/wekan/wiki/ReactOS
-
-## Amiga at Android
-
-- Amiga Forever Essentials https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials
