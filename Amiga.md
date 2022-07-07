@@ -10,6 +10,9 @@ New hardware: A500 Mini http://www.theamigamini.com
 - A500 has HDMI, USB etc ports, ready installed licensed games, etc.
 - You can add more games as files to A500
 - A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator
+- Reviews of A500 mini
+  - In English: https://www.youtube.com/watch?v=0Vivn-ek8WY
+  - In Finnish: https://www.youtube.com/watch?v=_0kPa3zxBL4
 
 I currently have:
 - Amiga 500, my first computer from 1989
