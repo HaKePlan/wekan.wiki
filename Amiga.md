@@ -200,4 +200,4 @@ Old Amiga 680x0 software:
   - https://blitterstudio.com/amiberry/
   - https://github.com/BlitterStudio/amiberry
 - [Ubuntu Touch SmartPhone OS](https://ubports.com) version for [Raspberry Pi 3](https://ci.ubports.com/job/rootfs/job/rootfs-rpi/)
-- [FreePascal Operating Systems](https://wiki.freepascal.org/Operating_Systems_written_in_FPC) like [Ultibo Core for Raspberry Pi](https://wiki.freepascal.org/Ultibo_core) at https://ultibo.org
+- [FreePascal Operating Systems](https://wiki.freepascal.org/Operating_Systems_written_in_FPC) like [Ultibo Core for Raspberry Pi](https://wiki.freepascal.org/Ultibo_core) at https://ultibo.org , direct access with FreePascal to hardware without complexities of Linux
