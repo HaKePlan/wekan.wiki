@@ -79,7 +79,9 @@ https://morphos-team.net
 
 Compatible PPC hardware: https://morphos-team.net/hardware
 
-Running MorphOS trial on Qemu: http://zero.eik.bme.hu/~balaton/qemu/amiga/
+Running MorphOS trial on Qemu:
+- http://zero.eik.bme.hu/~balaton/qemu/amiga/
+- https://web.archive.org/web/20211224082543/http://zero.eik.bme.hu/~balaton/qemu/amiga/
 
 But in Qemu it's time-limited trial (maybe to 30min or 1h). Registration MorphOS app does not allow to register and buy MorphOS, because it detects Qemu, they only allow running on real hardware. And it's hard to get real hardware. Best hardware for MorphOS is most likely Mac Mini G4 PPC with ATI Radeon graphics card (Nvidia is not supported), because Mac Mini is small and can be connected to external monitor. I do have Mac PowerBook G4 PPC, but it has Nvidia graphics, it can not run MorphOS.
 
@@ -110,6 +112,10 @@ Old Amiga 680x0 software:
     - https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and
     - https://web.archive.org/web/20220512042131/https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and?s=r
   - Lazarus/FreePascal
+    - Other platforms
+      - https://www.lazarus-ide.org
+      - https://www.freepascal.org
+      - https://wiki.freepascal.org 
     - https://wiki.lazarus.freepascal.org/Amiga
     - https://wiki.freepascal.org/Amiga
     - https://wiki.freepascal.org/List_of_Amiga_software_written_in_Free_Pascal
