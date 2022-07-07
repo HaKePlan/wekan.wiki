@@ -133,6 +133,7 @@ Old Amiga 680x0 software:
 
 ## Webbrowsers
 
+- Various web software http://aminet.net/comm/www
 - Open Source
   - Netsurf
     - http://www.netsurf-browser.org
