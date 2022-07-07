@@ -91,6 +91,13 @@ Old Amiga 680x0 software:
   - http://aminet.net/tree?path=dev
 - Blitz Basic
   - https://en.wikipedia.org/wiki/Blitz_BASIC
+  - http://aminet.net/dev/blitz
+  - https://github.com/blitz-research
+  - https://github.com/AmiBlitz
+  - https://github.com/earok/BlitzBasicDemos
+  - https://github.com/earok/SpaceMan
+  - https://github.com/SparkFountain/blitz-basic-script-full-stack
+  - VSCode Blitz2 syntax add-on https://marketplace.visualstudio.com/items?itemName=mickgyver.amiga-blitzbasic2
 - Pascal
   - Turbo Rascal
     - https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and
