@@ -31,7 +31,9 @@ More AROS distros here:
 
 ## Emulating Original Amiga Closed Source OS: Amiga Forever
 
-https://www.amigaforever.com
+For Amiga: https://www.amigaforever.com
+
+For C64: https://www.c64forever.com
 
 It is cheap, and includes many versions of original Amiga OS to version 3.x, etc.
 
