@@ -16,7 +16,7 @@ Download ReactOS 32bit stable release bootcd from https://reactos.org
 
 Download newest VirtualBox from https://www.virtualbox.org
 
-## Installing VirtualBox
+## Install VirtualBox
 
 ### To Windows
 
