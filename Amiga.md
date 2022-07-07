@@ -24,6 +24,10 @@ More AROS distros here:
 
 - https://aros.sourceforge.io 
 
+## Open Source Amiga inspired Internet OS: Friend
+
+- https://github.com/wekan/wekan/wiki/Friend
+
 ## Emulating Original Amiga Closed Source OS: Amiga Forever
 
 https://www.amigaforever.com
@@ -148,4 +152,9 @@ Old Amiga 680x0 software:
 - Closed Source
   - IBrowse https://www.ibrowse-dev.net
   - For AmigaOS 4.x https://amigaos.net/software-type/3/internet
-  
+
+## Music players
+
+- Bassoon Tracker, web based Amiga mod etc player
+  - https://github.com/steffest/BassoonTracker
+  - Also included in FriendOS https://github.com/wekan/wekan/wiki/Friend
