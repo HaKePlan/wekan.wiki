@@ -208,6 +208,7 @@ Old Amiga 680x0 software:
   - Risc OS Direct, that has a lot of extra software https://riscosdev.com/direct/
   - RISC OS https://www.riscosopen.org/content/downloads
 - Ubuntu https://ubuntu.com/download/raspberry-pi
+- Puppy Linux for Raspberry Pi, based on Raspbian Buster armhf 32-bit Raspup 8.2.1 https://puppylinux-woof-ce.github.io
 - Windows 11 for Raspberry Pi 4 https://www.tomshardware.com/how-to/install-windows-11-raspberry-pi
 
 ## Other OS
