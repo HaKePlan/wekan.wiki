@@ -142,4 +142,5 @@ Old Amiga 680x0 software:
     - For MorphOS http://aminet.net/search?query=elinks
 - Closed Source
   - IBrowse https://www.ibrowse-dev.net
+  - For AmigaOS 4.x https://amigaos.net/software-type/3/internet
   
