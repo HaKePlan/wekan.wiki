@@ -34,9 +34,11 @@ Cloanto's Amiga Forever has .msi installer, and it can also create .iso for use 
 
 a) Installed to Win11
 
-b) On Linux => PlayOnLinux that has IE8 installed in same bottle so that Amiga Forever works => Amiga Forever
+b) With wine: `sudo apt install wine` and `wine AmigaForever.exe`
 
-c) On Linux CrossOver Linux => Amiga Forever
+c) On Linux => [PlayOnLinux](https://www.playonlinux.com/en/) that has IE8 installed in same bottle so that Amiga Forever works => Amiga Forever
+
+d) On paid [CrossOver Linux/Mac/CromeOS](https://www.codeweavers.com/) => Install IE8 => To same bottle install Amiga Forever
 
 I usually run that preconfigured Workbench 3.x
 
