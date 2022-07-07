@@ -214,6 +214,16 @@ Old Amiga 680x0 software:
 - Ubuntu https://ubuntu.com/download/raspberry-pi
 - Puppy Linux for Raspberry Pi, based on Raspbian Buster armhf 32-bit Raspup 8.2.1 https://puppylinux-woof-ce.github.io
 - Windows 11 for Raspberry Pi 4 https://www.tomshardware.com/how-to/install-windows-11-raspberry-pi
+- Windows 11 in VirtualBox https://blogs.oracle.com/virtualization/post/install-microsoft-windows-11-on-virtualbox
+
+Windows 8/10/11 Product key in Linux:
+```
+sudo strings /sys/firmware/acpi/tables/MSDM
+```
+In Windows cmd.exe:
+```
+wmic path softwarelicensingservice get OA3xOriginalProductKey
+```
 
 ## Other OS
 
