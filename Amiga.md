@@ -136,6 +136,10 @@ Old Amiga 680x0 software:
     - http://aminet.net/search?query=aweb
     - https://github.com/matjam/aweb
     - AWeb is also included in Amiga Forever AmigaOS 3.x
+  - Lynx
+    - http://aminet.net/search?query=lynx
+  - Elinks
+    - For MorphOS http://aminet.net/search?query=elinks
 - Closed Source
   - IBrowse https://www.ibrowse-dev.net
   
