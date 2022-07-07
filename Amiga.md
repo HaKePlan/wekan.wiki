@@ -17,6 +17,7 @@ But my Amiga monitor is small and display flickers (I don't have flicker fixes),
 Most complete AROS distro is Icaros http://live.icarosdesktop.org . It can be run on x86 VirtualBox 32bit VM.
 
 - https://lunduke.substack.com/p/new-beta-release-of-amiga-inspired
+- https://web.archive.org/web/20220630125603/https://lunduke.substack.com/p/new-beta-release-of-amiga-inspired
 
 - https://www.youtube.com/watch?v=PtDiXhjSIfs
 
@@ -105,6 +106,7 @@ Old Amiga 680x0 software:
 - Pascal
   - Turbo Rascal
     - https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and
+    - https://web.archive.org/web/20220512042131/https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and?s=r
   - Lazarus/FreePascal
     - https://wiki.lazarus.freepascal.org/Amiga
     - https://wiki.freepascal.org/Amiga
