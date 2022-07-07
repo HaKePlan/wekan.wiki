@@ -7,8 +7,10 @@ https://en.wikipedia.org/wiki/Amiga_models_and_variants
 New hardware: A500 Mini http://www.theamigamini.com
 
 I currently have
-- Amiga 500, my first computer from 1989)
+- Amiga 500, my first computer from 1989
 - Amiga 1200
+
+But my Amiga monitor is small and display flickers (I don't have flicker fixes), and Amiga 1200 power supply is noisy, so I prefer to run Amiga Emulators on Linux.
 
 ## Open Source Amiga OS, original independent code: AROS
 
@@ -65,3 +67,17 @@ https://en.wikipedia.org/wiki/MorphOS
 https://morphos-team.net
 
 I have run MorphOS https://morphos-team.net in Qemu, but it's time-limited trial (maybe to 30min or 1h). Registration MorphOS app does not allow to register and buy MorphOS, because it detects Qemu, they only allow running on real hardware. And it's hard to get real hardware. Best hardware for MorphOS is most likely Mac Mini G4 PPC with ATI Radeon graphics card (Nvidia is not supported), because Mac Mini is small and can be connected to external monitor. I do have Mac PowerBook G4 PPC, but it has Nvidia graphics, it can not run MorphOS.
+
+## Software for AmigaOS
+
+Newest software:
+- http://aminet.net
+- Programming for Amiga: http://aminet.net/tree?path=dev
+
+Old Amiga 680x0 software:
+- https://archive.org/details/softwarelibrary_amiga
+- https://archive.org/details/tosec-20161111-commodore-amiga
+
+## Lazarus/FreePascal programming for Amiga
+
+https://wiki.lazarus.freepascal.org/Amiga
