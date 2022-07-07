@@ -76,8 +76,41 @@ There is also ReactOS 64bit, but it's not as stable as ReactOS 32bit. I don't kn
 
 Compiling ReactOS on ReactOS works, I just tried it. (Compiling ReactOS on Linux did not work on my too new distro Ubuntu 22.04).
 
-1. Install Mypal webbrowser and Git for Windows from ReacOS App Store. That old Mypal version is fork of Firefox, made compatible with WinXP and ReactOS. Newer Mypal versions do not run in ReactOS.
+1. Install Mypal webbrowser and Git for Windows from ReacOS App Store. That old Mypal version is fork of Firefox, made compatible with WinXP and ReactOS. Newer Mypal versions do not run in ReactOS (newest Mypal is at https://mypal-browser.org and source at https://github.com/Feodor2/mypal).
 
 2. Use Mypal to download newest RosBe Windows version from https://reactos.org/wiki/Build_Environment (because ReactOS App Store has old version). Create directory C:\repos with ReactOS File Manager. Then install RosBe, to use C:\repos as home directory (this is because by default it would set home directory somewhere where is space in directory name, there can not be space because then it does not work).
 
 3. Double click RosBe from desktop, or from Start menu.
+
+4. Build info is at https://reactos.org/wiki/Building_ReactOS , but I did it like below:
+
+```
+cd C:\repos
+```
+
+5. Clore ReactOS repo:
+
+a) Smallest download, only newest code, no version history:
+```
+git clone --branch master --depth 1 https://github.com/reactos/reactos
+```
+
+b) Biggest download, all history:
+```
+git clone https://github.com/reactos/reactos
+```
+
+6. Compile only bootcd:
+```
+cd reactos
+
+configure.cmd
+
+cd output-MinGW-i386
+
+ninja bootcd
+```
+
+7. Using Mypal webbrowser, upload `C:\repos\reactos\output-MinGW-i386\bootcd.iso` somewhere.
+
+8. Create new VirtualBox VM, for example named `ReactOS newest`, and install it like above at `Install ReactOS` 
