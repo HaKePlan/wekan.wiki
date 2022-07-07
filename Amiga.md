@@ -160,9 +160,8 @@ Old Amiga 680x0 software:
       - RISC OS on Raspberry Pi etc:
         - Risc OS Direct, that has a lot of extra software https://riscosdev.com/direct/
         - RISC OS https://www.riscosopen.org/content/downloads
-      - Redox OS
+      - Redox OS, made with Rust, includes Netsurf
         - https://www.redox-os.org
-        - made with Rust, includes Netsurf
         - Download newest Redox OS from passed build here https://gitlab.redox-os.org/redox-os/redox/-/jobs and there download Artifacts
        - Run in Qemu https://doc.redox-os.org/book/ch02-02-try-vm.html or boot from USB stick
   - Gemini
