@@ -117,7 +117,9 @@ Old Amiga 680x0 software:
       - MorphOS https://blog.alb42.de/fpc-morphos/
       - CrossCompiler in Docker https://blog.alb42.de/2021/03/14/docker-direct-compile-and-aros-update/
 - C
-  - Darkest Hour Halloween Game https://github.com/xet7/darkesthour
+  - Amiga GCC https://github.com/bebbo/amiga-gcc
+  - Darkest Hour Halloween Game https://github.com/xet7/darkesthour   --
+
 - Nim
   - https://nim-lang.org
   - https://github.com/Nadrin/nim-amigaos
@@ -140,6 +142,9 @@ Old Amiga 680x0 software:
     - http://aminet.net/search?query=lynx
   - Elinks
     - For MorphOS http://aminet.net/search?query=elinks
+  - Timberwolf, Amiga version of Firefox
+    - https://github.com/xet7/timberwolf
+    - https://amigaos.net/software/53/timberwolf-browser
 - Closed Source
   - IBrowse https://www.ibrowse-dev.net
   - For AmigaOS 4.x https://amigaos.net/software-type/3/internet
