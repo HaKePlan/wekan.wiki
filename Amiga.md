@@ -32,6 +32,7 @@ Most complete AROS distro is Icaros http://live.icarosdesktop.org . It can be ru
 More AROS distros here:
 
 - https://aros.sourceforge.io 
+- AROS nighlty builds for m68k/arm/ppc/i386/x86_64 , can be run on top of Linux https://aros.sourceforge.io/snapshots1.php
 
 ## Open Source Amiga inspired Internet OS: Friend
 
