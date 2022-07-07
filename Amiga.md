@@ -80,12 +80,38 @@ But in Qemu it's time-limited trial (maybe to 30min or 1h). Registration MorphOS
 
 Newest software:
 - http://aminet.net
-- Programming for Amiga: http://aminet.net/tree?path=dev
 
 Old Amiga 680x0 software:
 - https://archive.org/details/softwarelibrary_amiga
 - https://archive.org/details/tosec-20161111-commodore-amiga
 
-## Lazarus/FreePascal programming for Amiga
+## Programming for Amiga
 
-https://wiki.lazarus.freepascal.org/Amiga
+- Programming languages
+  - http://aminet.net/tree?path=dev
+- Blitz Basic
+  - https://en.wikipedia.org/wiki/Blitz_BASIC
+- Pascal
+  - Turbo Rascal
+    - https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and
+  - Lazarus/FreePascal
+    - https://wiki.lazarus.freepascal.org/Amiga
+    - https://wiki.freepascal.org/Amiga
+    - https://wiki.freepascal.org/List_of_Amiga_software_written_in_Free_Pascal
+    - https://wiki.freepascal.org/Amiga_Legacy_Support
+    - http://fpcamigawiki.alb42.de/index.php?title=Main_Page
+    - Online compiler
+      - AmigaOS 1.x http://home.alb42.de/fpamiga13/
+      - AmigaOS 3.x/4.x/AROS/MorphOS http://home.alb42.de/fpamiga/
+    - FreePascal
+      - m68k https://blog.alb42.de/fpc-amigaaros-m68k/
+      - AmigaOS 4.x https://blog.alb42.de/fpc-amigaos-4/
+      - AROS https://blog.alb42.de/fpc-aros/
+      - MorphOS https://blog.alb42.de/fpc-morphos/
+      - CrossCompiler in Docker https://blog.alb42.de/2021/03/14/docker-direct-compile-and-aros-update/
+- C
+  - Darkest Hour Halloween Game https://github.com/xet7/darkesthour
+
+## Webbrowsers
+
+- 
