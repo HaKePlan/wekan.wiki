@@ -193,3 +193,10 @@ Old Amiga 680x0 software:
 - Bassoon Tracker, web based Amiga mod etc player
   - https://github.com/steffest/BassoonTracker
   - Also included in FriendOS https://github.com/wekan/wekan/wiki/Friend
+
+## Other Raspberry Pi Stuff
+
+- AmiBerry: Amiga emulator distro for Raspberry Pi
+  - https://blitterstudio.com/amiberry/
+  - https://github.com/BlitterStudio/amiberry
+- [Ubuntu Touch SmartPhone OS](https://ubports.com) version for [Raspberry Pi 3](https://ci.ubports.com/job/rootfs/job/rootfs-rpi/)
