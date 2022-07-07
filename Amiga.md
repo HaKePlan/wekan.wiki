@@ -158,6 +158,12 @@ Old Amiga 680x0 software:
 
 ## Music players
 
+- Music
+  - http://aminet.net/tree?path=mods
+- Music playing and editing software
+  - http://aminet.net/tree?path=mus
+  - For Linux, search packages for `tracker`, like `sudo apt-cache search tracker`
+  - Maybe VLC can also play .mod/.med/.s3m, `sudo apt install vlc`
 - Bassoon Tracker, web based Amiga mod etc player
   - https://github.com/steffest/BassoonTracker
   - Also included in FriendOS https://github.com/wekan/wekan/wiki/Friend
