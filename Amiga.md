@@ -121,9 +121,10 @@ Old Amiga 680x0 software:
       - MorphOS https://blog.alb42.de/fpc-morphos/
       - CrossCompiler in Docker https://blog.alb42.de/2021/03/14/docker-direct-compile-and-aros-update/
 - C
+  - Darkest Hour Halloween Game
+    - https://github.com/xet7/darkesthour
+    - Includes Linux to Amiga crosscompiler, C compilers for many other OS etc   
   - Amiga GCC https://github.com/bebbo/amiga-gcc
-  - Darkest Hour Halloween Game https://github.com/xet7/darkesthour   --
-
 - Nim
   - https://nim-lang.org
   - https://github.com/Nadrin/nim-amigaos
