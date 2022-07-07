@@ -157,9 +157,6 @@ Old Amiga 680x0 software:
     - AmigaOS 4 https://ci.netsurf-browser.org/builds/amiga/
     - Available for:
       - Linux, Windows, RISC OS, Haiku, BeOS, Amiga, Atari http://www.netsurf-browser.org/downloads/
-      - RISC OS on Raspberry Pi etc:
-        - Risc OS Direct, that has a lot of extra software https://riscosdev.com/direct/
-        - RISC OS https://www.riscosopen.org/content/downloads
       - Redox OS, made with Rust, includes Netsurf:
         - https://www.redox-os.org
         - Download newest Redox OS from passed build here https://gitlab.redox-os.org/redox-os/redox/-/jobs and there download Artifacts
@@ -202,5 +199,8 @@ Old Amiga 680x0 software:
 - [Ubuntu Touch SmartPhone OS](https://ubports.com) version for [Raspberry Pi 3](https://ci.ubports.com/job/rootfs/job/rootfs-rpi/)
 - [FreePascal Operating Systems](https://wiki.freepascal.org/Operating_Systems_written_in_FPC) like [Ultibo Core for Raspberry Pi](https://wiki.freepascal.org/Ultibo_core) at https://ultibo.org , direct access with FreePascal to hardware without complexities of Linux
 - Raspberry Pi OS https://www.raspberrypi.com/software/
+- RISC OS on Raspberry Pi etc:
+  - Risc OS Direct, that has a lot of extra software https://riscosdev.com/direct/
+  - RISC OS https://www.riscosopen.org/content/downloads
 - Ubuntu https://ubuntu.com/download/raspberry-pi
 - Windows 11 for Raspberry Pi 4 https://www.tomshardware.com/how-to/install-windows-11-raspberry-pi
