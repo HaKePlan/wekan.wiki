@@ -118,7 +118,24 @@ Old Amiga 680x0 software:
       - CrossCompiler in Docker https://blog.alb42.de/2021/03/14/docker-direct-compile-and-aros-update/
 - C
   - Darkest Hour Halloween Game https://github.com/xet7/darkesthour
+- Nim
+  - https://nim-lang.org
+  - https://github.com/Nadrin/nim-amigaos
 
 ## Webbrowsers
 
-- 
+- Open Source
+  - Netsurf
+    - http://www.netsurf-browser.org
+    - AmigaOS 3 https://ci.netsurf-browser.org/builds/amigaos3/
+    - AmigaOS 4 https://ci.netsurf-browser.org/builds/amiga/
+  - Gemini
+    - AmiGemini Geminihttp://aminet.net/search?query=AmiGemini
+    - Other Gemini browses for other OS https://gemini.circumlunar.space
+  - AWeb
+    - http://aminet.net/search?query=aweb
+    - https://github.com/matjam/aweb
+    - AWeb is also included in Amiga Forever AmigaOS 3.x
+- Closed Source
+  - IBrowse https://www.ibrowse-dev.net
+  
