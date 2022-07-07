@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Amiga_models_and_variants
 
 New hardware: A500 Mini http://www.theamigamini.com
 
-I currently have
+I currently have:
 - Amiga 500, my first computer from 1989
 - Amiga 1200
 
