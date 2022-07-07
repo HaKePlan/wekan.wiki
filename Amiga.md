@@ -204,3 +204,7 @@ Old Amiga 680x0 software:
   - RISC OS https://www.riscosopen.org/content/downloads
 - Ubuntu https://ubuntu.com/download/raspberry-pi
 - Windows 11 for Raspberry Pi 4 https://www.tomshardware.com/how-to/install-windows-11-raspberry-pi
+
+## Other OS
+
+- ReactOS, how to install https://github.com/wekan/wekan/wiki/ReactOS
