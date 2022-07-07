@@ -5,6 +5,11 @@ https://en.wikipedia.org/wiki/Amiga
 https://en.wikipedia.org/wiki/Amiga_models_and_variants
 
 New hardware: A500 Mini http://www.theamigamini.com
+- Note: Keyboard is really small and keys do not work! You plug real USB keyboard to type.
+- A500 mini is based on arm64 CPU and emulator
+- A500 has HDMI, USB etc ports, ready installed licensed games, etc.
+- You can add more games as files to A500
+- A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator
 
 I currently have:
 - Amiga 500, my first computer from 1989
