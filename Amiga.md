@@ -70,7 +70,11 @@ https://en.wikipedia.org/wiki/MorphOS
 
 https://morphos-team.net
 
-I have run MorphOS https://morphos-team.net in Qemu, but it's time-limited trial (maybe to 30min or 1h). Registration MorphOS app does not allow to register and buy MorphOS, because it detects Qemu, they only allow running on real hardware. And it's hard to get real hardware. Best hardware for MorphOS is most likely Mac Mini G4 PPC with ATI Radeon graphics card (Nvidia is not supported), because Mac Mini is small and can be connected to external monitor. I do have Mac PowerBook G4 PPC, but it has Nvidia graphics, it can not run MorphOS.
+Compatible PPC hardware: https://morphos-team.net/hardware
+
+Running MorphOS trial on Qemu: http://zero.eik.bme.hu/~balaton/qemu/amiga/
+
+But in Qemu it's time-limited trial (maybe to 30min or 1h). Registration MorphOS app does not allow to register and buy MorphOS, because it detects Qemu, they only allow running on real hardware. And it's hard to get real hardware. Best hardware for MorphOS is most likely Mac Mini G4 PPC with ATI Radeon graphics card (Nvidia is not supported), because Mac Mini is small and can be connected to external monitor. I do have Mac PowerBook G4 PPC, but it has Nvidia graphics, it can not run MorphOS.
 
 ## Software for AmigaOS
 
