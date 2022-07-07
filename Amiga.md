@@ -32,7 +32,7 @@ Most complete AROS distro is Icaros http://live.icarosdesktop.org . It can be ru
 More AROS distros here:
 
 - https://aros.sourceforge.io 
-- AROS nighlty builds for m68k/arm/ppc/i386/x86_64 , can be run on top of Linux https://aros.sourceforge.io/snapshots1.php
+- AROS nightly builds for m68k/arm/ppc/i386/x86_64 , can be run on top of Linux https://aros.sourceforge.io/snapshots1.php
 
 ## Open Source Amiga inspired Internet OS: Friend
 
@@ -197,6 +197,7 @@ Old Amiga 680x0 software:
 - AmiBerry: Amiga emulator distro for Raspberry Pi
   - https://blitterstudio.com/amiberry/
   - https://github.com/BlitterStudio/amiberry
+- AROS nightly builds for m68k/arm/ppc/i386/x86_64 , can be run on top of Linux https://aros.sourceforge.io/snapshots1.php
 - x86 emulator for Raspberry Pi:
   - https://ptitseb.github.io/box86/
   - https://github.com/ptitSeb/box86  
