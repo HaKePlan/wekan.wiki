@@ -209,7 +209,7 @@ Old Amiga 680x0 software:
 - [FreePascal Operating Systems](https://wiki.freepascal.org/Operating_Systems_written_in_FPC) like [Ultibo Core for Raspberry Pi](https://wiki.freepascal.org/Ultibo_core) at https://ultibo.org , direct access with FreePascal to hardware without complexities of Linux
 - Raspberry Pi OS https://www.raspberrypi.com/software/
 - RISC OS on Raspberry Pi etc, has Netsurf webbrowser:
-  - Risc OS Direct, that has a lot of extra software https://riscosdev.com/direct/
+  - RISC OS Direct, that has a lot of extra software https://riscosdev.com/direct/
   - RISC OS https://www.riscosopen.org/content/downloads
 - Ubuntu https://ubuntu.com/download/raspberry-pi
 - Puppy Linux for Raspberry Pi, based on Raspbian Buster armhf 32-bit Raspup 8.2.1 https://puppylinux-woof-ce.github.io
