@@ -25,19 +25,21 @@
     - https://pypi.org/project/tldr.py/
   - Haskell
     - https://hackage.haskell.org/package/tldr
-- Distros
+- Operating Systems
   - Arch
     - https://archlinux.org/packages/community/any/tldr/
   - Fedora
     - https://wiki.gentoo.org/wiki/Tldr
   - Gentoo
     - https://wiki.gentoo.org/wiki/Tldr
-- Unofficial Android app made with gradle. License: Apache v2
-  - https://github.com/CesarValiente/tldrlegal
+  - Android. Not checked are these safe.
+    - https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr&hl=fi&gl=US
+    - Unofficial Android app made with gradle. License: Apache v2
+      - https://github.com/CesarValiente/tldrlegal
+  - Mac
+    - https://apps.apple.com/us/app/tldr-pages/id1071725095
 - Other TLDR clients
   - https://awesomeopensource.com/projects/command-line/tldr-pages
-- Play Store, not checked are they safe
-  - https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr&hl=fi&gl=US
 
 ### Functions to Simplify Data Analysis and Reporting
 - R
