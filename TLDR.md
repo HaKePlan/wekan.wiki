@@ -6,8 +6,6 @@
 
 ### Terms of Service
 - https://tosdr.org
-- TLDR Act, maybe sometime?
-  - https://www.fastcompany.com/90712974/tldr-act-bill-terms-conditions-contracts-congress
 
 ### Software Licenses
 - https://tldrlegal.com
@@ -32,9 +30,15 @@
 
 - https://tldrthis.com
 
-### Pharmacy
-- https://www.tldrpharmacy.com
-
 ### Cheatsheets
 - https://lecoupa.github.io/awesome-cheatsheets/
 - https://github.com/LeCoupa/awesome-cheatsheets
+
+## TLDR Act
+- In English
+  - https://www.fastcompany.com/90712974/tldr-act-bill-terms-conditions-contracts-congress
+- In Finnish
+  - https://mobiili.fi/2022/01/14/tldr-lakialoite-yhdysvalloissa-ajaa-selkeita-ja-lyhyita-yhteenvetoja-palveluiden-kayttoehtoihin/
+
+### Pharmacy
+- https://www.tldrpharmacy.com
