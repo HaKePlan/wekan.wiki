@@ -1,4 +1,4 @@
-### Awesome TLDR (Too Long Didn't Read)
+### Awesome TL;DR (Too Long Didn't Read)
 
 - https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn%27t_read
 - https://www.urbandictionary.com/define.php?term=TLDR
@@ -77,6 +77,8 @@
   - https://www.psychologytoday.com/us/blog/boundless/201903/the-tldr-effect
 - TLDR Symptom
   - https://seths.blog/2014/01/the-fatal-arrogance-of-tldr/
+- Semicolon is Ironic in TL;DR
+  - https://www.quickanddirtytips.com/education/grammar/is-the-semicolon-in-tldr-ironic
 
 ### Books
 - TLDR - Investments and Finance for Young People
