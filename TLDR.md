@@ -23,6 +23,8 @@
     - https://awesomeopensource.com/projects/golang/tldr-pages
   - Python
     - https://pypi.org/project/tldr.py/
+  - Julia
+    - https://juliahub.com/ui/Packages/TLDR/79h2W/0.2.0
   - Haskell
     - https://hackage.haskell.org/package/tldr
 - Operating Systems
@@ -46,9 +48,8 @@
   - https://cran.r-project.org/web/packages/tldr/index.html
 
 ### Summarize webpage
-
 - https://tldrthis.com
-- TLDR: Extreme Summarization of Scientific Documents https://arxiv.org/abs/2004.15011
+- Study paper PDF: TLDR: Extreme Summarization of Scientific Documents https://arxiv.org/abs/2004.15011
 
 ### Cheatsheets
 - https://lecoupa.github.io/awesome-cheatsheets/
