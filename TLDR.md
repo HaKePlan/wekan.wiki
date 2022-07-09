@@ -30,7 +30,7 @@
 
 ### Summarize webpage
 
-- Summarize some webpage at this page https://tldrthis.com
+- https://tldrthis.com
 
 ### Pharmacy
 - https://www.tldrpharmacy.com
