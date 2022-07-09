@@ -32,6 +32,8 @@
 - Operating Systems
   - Arch
     - https://archlinux.org/packages/community/any/tldr/
+  - Debian
+    - https://packages.debian.org/search?keywords=tldr
   - Fedora
     - https://wiki.gentoo.org/wiki/Tldr
   - Gentoo
