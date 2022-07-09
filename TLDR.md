@@ -32,6 +32,10 @@
 - Play Store, not checked are they safe
   - https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr&hl=fi&gl=US
 
+## Functions to Simplify Data Analysis and Reporting
+- R
+  - https://cran.r-project.org/web/packages/tldr/index.html
+
 ### Summarize webpage
 
 - https://tldrthis.com
