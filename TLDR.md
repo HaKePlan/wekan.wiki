@@ -7,12 +7,13 @@
 ### Terms of Service
 - https://tosdr.org
 
-### Licenses
+### Software Licenses
 - https://tldrlegal.com
 
 ### Man pages
 - https://tldr.sh
 - NPM package https://github.com/tldr-pages/tldr
+- Go client https://github.com/isacikgoz/tldr
 - Unofficial app https://github.com/CesarValiente/tldrlegal
 
 ### Chrome extension
