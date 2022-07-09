@@ -89,3 +89,6 @@
 ### Offline image loader component
 - z/Transaction Processing Facility Enterprise Edition 1.1.0.14
   - https://www.ibm.com/docs/en/ztpf/1.1.0.14?topic=loaders-offline-image-loader-component-tldr
+
+### Meme
+- https://knowyourmeme.com/memes/tldr
