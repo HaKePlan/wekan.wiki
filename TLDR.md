@@ -23,6 +23,8 @@
     - https://awesomeopensource.com/projects/golang/tldr-pages
   - Python
     - https://pypi.org/project/tldr.py/
+  - Rust
+    - https://crates.io/crates/tldr
   - Julia
     - https://juliahub.com/ui/Packages/TLDR/79h2W/0.2.0
   - Haskell
