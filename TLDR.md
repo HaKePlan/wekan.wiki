@@ -25,6 +25,8 @@
   - https://archlinux.org/packages/community/any/tldr/
 - Haskell
   - https://hackage.haskell.org/package/tldr
+- Gentoo
+  - https://wiki.gentoo.org/wiki/Tldr
 - Unofficial app
   - https://github.com/CesarValiente/tldrlegal
 - Other TLDR clients
