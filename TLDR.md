@@ -1,6 +1,6 @@
 ## TLDR (Too Long Didn't Read)
 
-https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn%27t_read
+- https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn%27t_read
 
 ### Terms of Service
 - https://tosdr.org
