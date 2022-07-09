@@ -13,3 +13,6 @@
 - https://tldr.sh
 - NPM package https://github.com/tldr-pages/tldr
 - Unofficial app https://github.com/CesarValiente/tldrlegal
+
+### Chrome extension
+- Summarizes pages https://chrome.google.com/webstore/detail/tldr-this-free-automatic/jjmnbidkmmabkalampbilajnheeokpoj
