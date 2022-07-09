@@ -51,14 +51,16 @@ There are many versions of Scratch for different purposes.
   - https://github.com/scratchnative/scratchOS
   - https://github.com/scratchnative/scratch-linux-modules
 
-### Snap! AGPLv3
+### Snap!
 - https://snap.berkeley.edu
-- https://github.com/jmoenig/Snap
+- https://github.com/jmoenig/Snap AGPLv3
 
 ### Jira
 - Autoblocks for Jira
   - https://marketplace.atlassian.com/apps/1224414/autoblocks?hosting=cloud&tab=overview
   - Based on Google Blockly, at that page logo and links to Autoblocks for Jira https://developers.google.com/blockly/
 
-### MPY Blockly
+### MicroPython MPY Blockly for ESP32
 - https://mpyblockly.github.io/mpyblockly/
+- https://micropython.org
+- https://github.com/micropython/micropython Licenses: MIT, BSD, GPL etc
