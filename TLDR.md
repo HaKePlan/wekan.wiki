@@ -12,6 +12,7 @@
 
 ### Man pages
 - https://tldr.sh
+- Gitter Chat https://gitter.im/tldr-pages/tldr
 - NPM
   - https://github.com/tldr-pages/tldr
   - https://www.npmjs.com/search?q=tldr
