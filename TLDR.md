@@ -22,6 +22,7 @@
   - https://awesomeopensource.com/projects/golang/tldr-pages
 - Python
   - https://pypi.org/project/tldr.py/
+  - https://archlinux.org/packages/community/any/tldr/
 - Unofficial app
   - https://github.com/CesarValiente/tldrlegal
 - Other TLDR clients
