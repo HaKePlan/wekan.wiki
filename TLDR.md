@@ -17,3 +17,6 @@
 
 ### Chrome extension
 - Summarizes pages https://chrome.google.com/webstore/detail/tldr-this-free-automatic/jjmnbidkmmabkalampbilajnheeokpoj
+
+### Pharmacy
+- https://www.tldrpharmacy.com
