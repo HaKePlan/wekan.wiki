@@ -52,7 +52,7 @@
 - https://lecoupa.github.io/awesome-cheatsheets/
 - https://github.com/LeCoupa/awesome-cheatsheets
 
-## TLDR Act
+### TLDR Act
 - In English
   - https://www.congress.gov/bill/117th-congress/house-bill/6407?s=1&r=6
   - https://www.fastcompany.com/90712974/tldr-act-bill-terms-conditions-contracts-congress
