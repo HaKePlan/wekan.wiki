@@ -55,6 +55,7 @@
 ### Summarize webpage
 - https://tldrthis.com
 - Study paper PDF: TLDR: Extreme Summarization of Scientific Documents https://arxiv.org/abs/2004.15011
+- https://quillbot.com/summarize
 
 ### Cheatsheets
 - https://lecoupa.github.io/awesome-cheatsheets/
