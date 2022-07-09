@@ -28,6 +28,9 @@ There are many versions of Scratch for different purposes.
 - Google Blockly https://developers.google.com/blockly/
 
 ### Scratch Haxe
+- Blockly
+  - https://github.com/nickmain/haxe-blockly
+  - https://github.com/nickmain/haxe-blockly-flask-server
 - OpenFL
   - https://scratch.mit.edu/discuss/topic/178496/
   - https://github.com/my2iu/scratch-flash/tree/openfl-port Not working
@@ -56,3 +59,6 @@ There are many versions of Scratch for different purposes.
 - Autoblocks for Jira
   - https://marketplace.atlassian.com/apps/1224414/autoblocks?hosting=cloud&tab=overview
   - Based on Google Blockly, at that page logo and links to Autoblocks for Jira https://developers.google.com/blockly/
+
+### MPY Blockly
+- https://mpyblockly.github.io/mpyblockly/
