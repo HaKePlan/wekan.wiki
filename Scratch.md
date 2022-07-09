@@ -51,3 +51,8 @@ There are many versions of Scratch for different purposes.
 ### Snap! AGPLv3
 - https://snap.berkeley.edu
 - https://github.com/jmoenig/Snap
+
+### Jira
+- Autoblocks for Jira
+  - https://marketplace.atlassian.com/apps/1224414/autoblocks?hosting=cloud&tab=overview
+  - Based on Google Blockly, at that page logo and links to Autoblocks for Jira https://developers.google.com/blockly/
