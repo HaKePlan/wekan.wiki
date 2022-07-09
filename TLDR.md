@@ -13,7 +13,9 @@
 ### Man pages
 - https://tldr.sh
 - NPM package https://github.com/tldr-pages/tldr
-- Go client https://github.com/isacikgoz/tldr
+- Go client
+  - https://isacikgoz.me/tldr/
+  - https://github.com/isacikgoz/tldr
 - Unofficial app https://github.com/CesarValiente/tldrlegal
 
 ### Chrome extension
