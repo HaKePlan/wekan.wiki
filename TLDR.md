@@ -86,7 +86,6 @@
   - Why You Need a TLDR for Your Presentations
     - https://communicationsnacks.libsyn.com/why-you-need-a-tldr-for-your-presentations
 
-
 ### Books
 - TLDR - Investments and Finance for Young People
   - https://www.amazon.com/TLDR-Investments-Finance-Young-People/dp/B09MDZSCK8
