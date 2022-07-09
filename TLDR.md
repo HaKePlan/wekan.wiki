@@ -31,6 +31,7 @@
 ### Summarize webpage
 
 - https://tldrthis.com
+- TLDR: Extreme Summarization of Scientific Documents https://arxiv.org/abs/2004.15011
 
 ### Cheatsheets
 - https://lecoupa.github.io/awesome-cheatsheets/
