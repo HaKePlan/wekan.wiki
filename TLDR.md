@@ -13,21 +13,26 @@
 ### Man pages
 - https://tldr.sh
 - Gitter Chat https://gitter.im/tldr-pages/tldr
-- NPM
-  - https://github.com/tldr-pages/tldr
-  - https://www.npmjs.com/search?q=tldr
-- Go
-  - https://isacikgoz.me/tldr/
-  - https://github.com/isacikgoz/tldr
-  - https://awesomeopensource.com/projects/golang/tldr-pages
-- Python
-  - https://pypi.org/project/tldr.py/
-  - https://archlinux.org/packages/community/any/tldr/
-- Haskell
-  - https://hackage.haskell.org/package/tldr
-- Gentoo
-  - https://wiki.gentoo.org/wiki/Tldr
-- Unofficial app
+- Programming languages
+  - NPM
+    - https://github.com/tldr-pages/tldr
+    - https://www.npmjs.com/search?q=tldr
+  - Go
+    - https://isacikgoz.me/tldr/
+    - https://github.com/isacikgoz/tldr
+    - https://awesomeopensource.com/projects/golang/tldr-pages
+  - Python
+    - https://pypi.org/project/tldr.py/
+  - Haskell
+    - https://hackage.haskell.org/package/tldr
+- Distros
+  - Arch
+    - https://archlinux.org/packages/community/any/tldr/
+  - Fedora
+    - https://wiki.gentoo.org/wiki/Tldr
+  - Gentoo
+    - https://wiki.gentoo.org/wiki/Tldr
+- Unofficial Android app made with gradle. License: Apache v2
   - https://github.com/CesarValiente/tldrlegal
 - Other TLDR clients
   - https://awesomeopensource.com/projects/command-line/tldr-pages
