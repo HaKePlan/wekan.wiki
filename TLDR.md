@@ -62,6 +62,10 @@
 ### Pharmacy
 - https://www.tldrpharmacy.com
 
+### Psychology
+- TLDR Effect
+  - https://www.psychologytoday.com/us/blog/boundless/201903/the-tldr-effect
+
 ### Books
 - TLDR - Investments and Finance for Young People
   - https://www.amazon.com/TLDR-Investments-Finance-Young-People/dp/B09MDZSCK8
