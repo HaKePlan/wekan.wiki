@@ -6,6 +6,8 @@
 
 ### Terms of Service
 - https://tosdr.org
+- TLDR Act, maybe sometime?
+  - https://www.fastcompany.com/90712974/tldr-act-bill-terms-conditions-contracts-congress
 
 ### Software Licenses
 - https://tldrlegal.com
