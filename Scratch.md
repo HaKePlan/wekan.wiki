@@ -27,3 +27,11 @@ There are many versions of Scratch for different purposes.
   - https://github.com/LLK/scratch-flash/issues/983
   - https://github.com/my2iu/scratch-flash/tree/haxe-port
   - https://github.com/my2iu/scratch-flash/tree/openfl-port
+
+### Native MIT
+- Compile Scratch3 projects to fast, native C++ code.
+  - https://github.com/scratchnative/scratchnative
+
+### Snap! AGPLv3
+- https://snap.berkeley.edu
+- https://github.com/jmoenig/Snap
