@@ -16,6 +16,7 @@
 - Go client
   - https://isacikgoz.me/tldr/
   - https://github.com/isacikgoz/tldr
+- Python https://pypi.org/project/tldr.py/
 - Unofficial app https://github.com/CesarValiente/tldrlegal
 
 ### Browser extensions to summarize pages, not checked are these safe
