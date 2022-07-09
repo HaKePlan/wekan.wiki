@@ -54,13 +54,15 @@
 - https://lecoupa.github.io/awesome-cheatsheets/
 - https://github.com/LeCoupa/awesome-cheatsheets
 
-### TLDR Act
-- In English
-  - https://www.congress.gov/bill/117th-congress/house-bill/6407?s=1&r=6
-  - https://www.washingtonpost.com/politics/2022/01/13/no-one-reads-terms-service-lawmakers-want-fix-that-with-new-tldr-bill/
-  - https://www.fastcompany.com/90712974/tldr-act-bill-terms-conditions-contracts-congress
-- In Finnish
-  - https://mobiili.fi/2022/01/14/tldr-lakialoite-yhdysvalloissa-ajaa-selkeita-ja-lyhyita-yhteenvetoja-palveluiden-kayttoehtoihin/
+### Law
+- https://tldr.legal
+- TLDR Act
+  - In English
+    - https://www.congress.gov/bill/117th-congress/house-bill/6407?s=1&r=6
+    - https://www.washingtonpost.com/politics/2022/01/13/no-one-reads-terms-service-lawmakers-want-fix-that-with-new-tldr-bill/
+    - https://www.fastcompany.com/90712974/tldr-act-bill-terms-conditions-contracts-congress
+  - In Finnish
+    - https://mobiili.fi/2022/01/14/tldr-lakialoite-yhdysvalloissa-ajaa-selkeita-ja-lyhyita-yhteenvetoja-palveluiden-kayttoehtoihin/
 
 ### Pharmacy
 - https://www.tldrpharmacy.com
