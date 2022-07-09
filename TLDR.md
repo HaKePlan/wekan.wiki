@@ -25,3 +25,7 @@
 
 ### Pharmacy
 - https://www.tldrpharmacy.com
+
+### Cheatsheets
+- https://lecoupa.github.io/awesome-cheatsheets/
+- https://github.com/LeCoupa/awesome-cheatsheets
