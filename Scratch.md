@@ -64,3 +64,7 @@ There are many versions of Scratch for different purposes.
 - https://mpyblockly.github.io/mpyblockly/
 - https://micropython.org
 - https://github.com/micropython/micropython Licenses: MIT, BSD, GPL etc
+
+### Blocky.games
+- https://blockly.games
+- Download for offline https://github.com/google/blockly-games/wiki/Offline
