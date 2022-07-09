@@ -45,3 +45,7 @@
 
 ### Pharmacy
 - https://www.tldrpharmacy.com
+
+### Books
+- TLDR - Investments and Finance for Young People
+  - https://www.amazon.com/TLDR-Investments-Finance-Young-People/dp/B09MDZSCK8
