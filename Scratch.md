@@ -62,6 +62,8 @@ There are many versions of Scratch for different purposes.
 - Autoblocks for Jira
   - https://marketplace.atlassian.com/apps/1224414/autoblocks?hosting=cloud&tab=overview
   - Based on Google Blockly, at that page logo and links to Autoblocks for Jira https://developers.google.com/blockly/
+  - https://www.youtube.com/user/AdaptavistEnterprise/videos
+  - https://www.youtube.com/playlist?list=PL_E9T0Z4ua14YEQUjYas7lzDi-lnaWtdF of https://www.youtube.com/c/RaviSagar1
 
 ### MicroPython MPY Blockly for ESP32
 - https://mpyblockly.github.io/mpyblockly/
