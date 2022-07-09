@@ -28,11 +28,9 @@
 - Other TLDR clients
   - https://awesomeopensource.com/projects/command-line/tldr-pages
 
-### Browser extensions to summarize pages, not checked are these safe
-- Chrome
-  - https://chrome.google.com/webstore/detail/tldr-this-free-automatic/jjmnbidkmmabkalampbilajnheeokpoj
-- Firefox
-  - https://addons.mozilla.org/en-US/firefox/addon/tldr-this-auto-text-summary/
+### Summarize webpage
+
+- Summarize some webpage at this page https://tldrthis.com
 
 ### Pharmacy
 - https://www.tldrpharmacy.com
