@@ -17,9 +17,10 @@
 - NPM
   - https://github.com/tldr-pages/tldr
   - https://www.npmjs.com/search?q=tldr
-- Go client
+- Go
   - https://isacikgoz.me/tldr/
   - https://github.com/isacikgoz/tldr
+  - https://awesomeopensource.com/projects/golang/tldr-pages
 - Python
   - https://pypi.org/project/tldr.py/
 - Unofficial app
