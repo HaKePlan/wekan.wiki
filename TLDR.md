@@ -23,6 +23,8 @@
 - Python
   - https://pypi.org/project/tldr.py/
   - https://archlinux.org/packages/community/any/tldr/
+- Haskell
+  - https://hackage.haskell.org/package/tldr
 - Unofficial app
   - https://github.com/CesarValiente/tldrlegal
 - Other TLDR clients
