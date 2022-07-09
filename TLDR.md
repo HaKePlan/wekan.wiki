@@ -12,17 +12,24 @@
 
 ### Man pages
 - https://tldr.sh
-- NPM package https://github.com/tldr-pages/tldr
+- NPM
+  - https://github.com/tldr-pages/tldr
+  - https://www.npmjs.com/search?q=tldr
 - Go client
   - https://isacikgoz.me/tldr/
   - https://github.com/isacikgoz/tldr
-- Python https://pypi.org/project/tldr.py/
-- Unofficial app https://github.com/CesarValiente/tldrlegal
-- Other TLDR clients https://awesomeopensource.com/projects/command-line/tldr-pages
+- Python
+  - https://pypi.org/project/tldr.py/
+- Unofficial app
+  - https://github.com/CesarValiente/tldrlegal
+- Other TLDR clients
+  - https://awesomeopensource.com/projects/command-line/tldr-pages
 
 ### Browser extensions to summarize pages, not checked are these safe
-- Chrome https://chrome.google.com/webstore/detail/tldr-this-free-automatic/jjmnbidkmmabkalampbilajnheeokpoj
-- Firefox https://addons.mozilla.org/en-US/firefox/addon/tldr-this-auto-text-summary/
+- Chrome
+  - https://chrome.google.com/webstore/detail/tldr-this-free-automatic/jjmnbidkmmabkalampbilajnheeokpoj
+- Firefox
+  - https://addons.mozilla.org/en-US/firefox/addon/tldr-this-auto-text-summary/
 
 ### Pharmacy
 - https://www.tldrpharmacy.com
