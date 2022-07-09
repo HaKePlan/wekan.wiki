@@ -8,4 +8,5 @@
 
 ### Man pages
 - https://tldr.sh
-- https://github.com/tldr-pages/tldr
+- NPM package https://github.com/tldr-pages/tldr
+- Unofficial app https://github.com/CesarValiente/tldrlegal
