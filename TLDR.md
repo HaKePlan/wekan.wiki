@@ -75,7 +75,7 @@
 ### Psychology
 - TLDR Effect
   - https://www.psychologytoday.com/us/blog/boundless/201903/the-tldr-effect
-- Opinion about TLDR
+- TLDR Symptom
   - https://seths.blog/2014/01/the-fatal-arrogance-of-tldr/
 
 ### Books
