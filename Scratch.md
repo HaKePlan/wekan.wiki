@@ -1,0 +1,18 @@
+## Awesome Scratch
+
+### Hello World in different programming languages
+
+- https://www.youtube.com/watch?v=mLsVb3uJfYo
+- https://www.youtube.com/watch?v=Ysled8GvKuk
+- https://www.youtube.com/watch?v=zecueq-mo4M
+- https://www.youtube.com/watch?v=xXt5e1eP3iU
+
+### About Scratch
+
+Scratch is not "children's programming language", while it looks like it is. Scratch prevents making syntax errors in code. With scratch, my friend teenager nerd boy made game, where at beginning of game it generates random levels. It's very advanced.
+
+I did see somewhere some paid software where it's possible to make sheduled tasks to Jira with Scratch like interface.
+
+There are many versions of Scratch for different purposes.
+
+###
