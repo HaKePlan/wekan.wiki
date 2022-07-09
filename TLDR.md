@@ -83,7 +83,7 @@
     - https://www.quickanddirtytips.com/education/grammar/is-the-semicolon-in-tldr-ironic
   - TLDR: Why we should all add a summary to the emails we write
     - https://patiencedavies.com/2021/06/02/tldr-why-we-should-all-add-a-summary-to-the-emails-we-write/
-- Podcasts:
+- Podcasts
   - Why You Need a TLDR for Your Presentations
     - https://communicationsnacks.libsyn.com/why-you-need-a-tldr-for-your-presentations
 
