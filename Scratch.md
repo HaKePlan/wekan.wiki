@@ -7,7 +7,7 @@
 - https://www.youtube.com/watch?v=zecueq-mo4M
 - https://www.youtube.com/watch?v=xXt5e1eP3iU
 
-### Scratch projects
+### Projects
 - https://github.com/CodeLabClub/awesome-scratch-projects
 
 ### About Scratch
