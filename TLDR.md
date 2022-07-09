@@ -25,6 +25,8 @@
   - https://github.com/CesarValiente/tldrlegal
 - Other TLDR clients
   - https://awesomeopensource.com/projects/command-line/tldr-pages
+- Play Store, not checked are they safe
+  - https://play.google.com/store/apps/details?id=wtf.technodisaster.tldr&hl=fi&gl=US
 
 ### Summarize webpage
 
