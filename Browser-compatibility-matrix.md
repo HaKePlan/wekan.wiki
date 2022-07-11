@@ -2,13 +2,13 @@ If you know updates to this, please add new issue about it.
 
 ## Webkit based
 
-Browser | [PWA](https://github.com/wekan/wekan/wiki/PWA) | Mobile | Desktop | OS
+Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 Safari | iOS Yes | iOS Newest | Newest | iOS, macOS
 
 ## Firefox based
 
-Browser | [PWA](https://github.com/wekan/wekan/wiki/PWA) | Mobile | Desktop | OS
+Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 [Mypal](https://feodor2.github.io/Mypal/) | No | No | Newest | [Mypal on WinXP works](https://feodor2.github.io/Mypal/), [issue](https://github.com/wekan/wekan/issues/3132), [Other XP browsers probably not](http://www.xpbrowsers.com/)
 Firefox | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux, RasPi
@@ -17,7 +17,7 @@ Morph Browser | No | Yes | Yes | [Ubuntu Touch](https://ubports.com) (based on U
 
 ## Chromium based
 
-Browser | [PWA](https://github.com/wekan/wekan/wiki/PWA) | Mobile | Desktop | OS
+Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 Chrome | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux
 Chromium | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux, RasPi
@@ -28,13 +28,13 @@ Credge | Android Yes. Microsoft Store App sometime later (currently EdgeHTML). |
 
 ## EdgeHTML based
 
-Browser | [PWA](https://github.com/wekan/wekan/wiki/PWA) | Mobile | Desktop | OS
+Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 Legacy Edge | Yes | Yes | Yes | Windows (maybe others also?) with Wekan v4.19 and newer
 [Microsoft Store App](https://www.microsoft.com/fi-fi/p/wekan/9p2mrxvd087r#activetab=pivot:overviewtab) | Yes | Yes | Yes | At Microsoft Store of Windows 10 desktop. Based on [Wekan PWA](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license/s7SkzYviC2e963FkT), uses Legacy Edge browser with Wekan demo & development server https://boards.wekan.team . Sometime in future there will be possible to create CredgeHTML based app.
 
 ## MSHTML based
 
-Browser | [PWA](https://github.com/wekan/wekan/wiki/PWA) | Mobile | Desktop | OS
+Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 Internet Explorer | No | No | No | No | No

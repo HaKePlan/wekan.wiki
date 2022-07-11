@@ -120,4 +120,4 @@ sudo snap start wekan.wekan
 
 # UCS
 
-[Gantt feature at UCS](https://github.com/wekan/wekan/wiki/UCS#gantt)
+[Gantt feature at UCS](UCS#gantt)

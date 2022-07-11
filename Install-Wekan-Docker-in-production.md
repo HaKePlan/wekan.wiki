@@ -1,4 +1,4 @@
-# Different wiki page: [Production setup for thousands of users at AWS](https://github.com/wekan/wekan/wiki/AWS)
+# Different wiki page: [Production setup for thousands of users at AWS](AWS)
 
 
 ***
@@ -22,13 +22,13 @@ https://github.com/wekan/wekan-mongodb
 
 ## 3. Email
 
-[Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
+[Troubleshooting Email](Troubleshooting-Mail)
 
 ## 4. Configure webserver as a front-end proxy
 
-* [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config)
-* [Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config)
-* [Apache](https://github.com/wekan/wekan/wiki/Apache)
+* [Caddy](Caddy-Webserver-Config)
+* [Nginx](Nginx-Webserver-Config)
+* [Apache](Apache)
 
 ## 5. Launch Wekan
 

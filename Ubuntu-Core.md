@@ -13,7 +13,7 @@ snap set wekan port='80'
 ```
 Then Wekan is visible at http://localhost:8090
 
-[Adding users](https://github.com/wekan/wekan/wiki/Adding-users)
+[Adding users](Adding-users)
 
 List of Wekan Snap settings:
 ```

@@ -38,7 +38,7 @@
 
 ## Scaling to thousands of users
 
-[Production setup at AWS](https://github.com/wekan/wekan/wiki/AWS)
+[Production setup at AWS](AWS)
 
 ## Current versions of dependencies
 

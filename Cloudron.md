@@ -16,4 +16,4 @@ You can also test the wekan installation on the demo Cloudron instance - https:/
 
 # Backup
 
-[Backup Cloudron](https://github.com/wekan/wekan/wiki/Backup#Cloudron)
+[Backup Cloudron](Backup#Cloudron)

@@ -3,11 +3,11 @@
 # OAuth2 providers
 
 You can use some OAuth2 providers for logging into Wekan, for example:
-- [Auth0](https://github.com/wekan/wekan/wiki/OAuth2#auth0) - works
-- [Rocket.Chat](https://github.com/wekan/wekan/wiki/OAuth2#rocketchat-providing-oauth2-login-to-wekan) - works
-- [GitLab](https://github.com/wekan/wekan/wiki/OAuth2#gitlab-providing-oauth2-login-to-wekan) - works
+- [Auth0](OAuth2#auth0) - works
+- [Rocket.Chat](OAuth2#rocketchat-providing-oauth2-login-to-wekan) - works
+- [GitLab](OAuth2#gitlab-providing-oauth2-login-to-wekan) - works
 - Google - not tested yet
-- [LemonLDAP::NG](https://github.com/wekan/wekan/wiki/OAuth2#lemonldapng) - works
+- [LemonLDAP::NG](OAuth2#lemonldapng) - works
 
 You can ask your identity provider (LDAP, SAML etc) do they support adding OAuth2 application like Wekan.
 
@@ -74,7 +74,7 @@ sudo snap set wekan port='3001'
 sudo snap set core refresh.schedule=02:00-04:00
 sudo snap set wekan with-api='true'
 ```
-Email settings [ARE NOT REQUIRED](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail), Wekan works without setting up Email.
+Email settings [ARE NOT REQUIRED](Troubleshooting-Mail), Wekan works without setting up Email.
 ```
 sudo snap set wekan mail-url='smtps://user:pass@MAILSERVER.YOURDOMAIN.COM:453'
 sudo snap set wekan mail-from='Wekan Boards <support@YOURDOMAIN.COM>'
@@ -83,7 +83,7 @@ Edit Caddyfile:
 ```
 sudo nano /var/snap/wekan/common/Caddyfile
 ```
-Add Caddy config. This uses free Let's Encrypt SSL. You can also use [free CloudFlare wildcard SSL or any other SSL cert](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config).
+Add Caddy config. This uses free Let's Encrypt SSL. You can also use [free CloudFlare wildcard SSL or any other SSL cert](Caddy-Webserver-Config).
 ```
 boards.yourdomain.com {
         proxy / localhost:3001 {

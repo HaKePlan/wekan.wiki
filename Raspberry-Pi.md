@@ -1,6 +1,6 @@
 NOTE: If you use MongoDB Snap package below, most likely it works with many distro versions, like newest distros also. But if installing without Snap from https://www.mongodb.com/try/download/community , those packages are not for so many distros and versions.
 
-This page is NOT only about Raspberry Pi. This page IS about install without container for ANY Linux/BSD/[macOS](https://github.com/wekan/wekan/wiki/Mac)/[Windows](https://github.com/wekan/wekan/wiki/Offline) using CPU of amd64/arm64/s390x/ppc64le.
+This page is NOT only about Raspberry Pi. This page IS about install without container for ANY Linux/BSD/[macOS](Mac)/[Windows](Offline) using CPU of amd64/arm64/s390x/ppc64le.
 
 WeKan only requires:
 - WeKan bundle .zip file of Javascript etc for that CPU. Only difference per CPU is that fibers package is compiled for that CPU. Those .zip files are built this way, for example:
@@ -15,7 +15,7 @@ WeKan only requires:
   - init.d script
   - any other script, that sets environment variables and in bundle directory does `node main.js`
 - most important environment settings are:
-  - `ROOT_URL=http://192.168.0.200` for WeKan server IP address at local network or `ROOT_URL=https://kanban.example.com` if [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config)/[Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config)/[Apache2](https://github.com/wekan/wekan/wiki/Apache) proxies from HTTPS to WeKan http://127.0.0.1:4000 etc, see https://github.com/wekan/wekan/wiki/Settings
+  - `ROOT_URL=http://192.168.0.200` for WeKan server IP address at local network or `ROOT_URL=https://kanban.example.com` if [Caddy](Caddy-Webserver-Config)/[Nginx](Nginx-Webserver-Config)/[Apache2](Apache) proxies from HTTPS to WeKan http://127.0.0.1:4000 etc, see https://github.com/wekan/wekan/wiki/Settings
   - `PORT=80` or `PORT=4000` or some other port where WeKan Nodejs runs.
   - `MONGO_URL=mongodb://127.0.0.1:27017/wekan` where MongoDB server is, like localhost port 27017 using database name wekan. (Snap usually has MongoDB port at 27019, if it's not changed for example with `sudo snap set wekan mongodb-port='27020'`)
   - Some other settings are at [start-wekan.sh](https://raw.githubusercontent.com/wekan/wekan/master/start-wekan.sh) (and at https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#list-of-supported-keys but Snap settings have lowercase minus like `root-url`, where `.sh` scripts and services have uppercase underline like `ROOT_URL`)
@@ -28,9 +28,9 @@ Bundle for amd64 is at https://releases.wekan.team filename wekan-VERSION.zip
 
 Bundle for arm64 is at https://releases.wekan.team/raspi3/ filename wekan-VERSION-arm64.zip
 
-Bundle for [s390x](https://github.com/wekan/wekan/wiki/s390x) is at https://releases.wekan.team/s390x/ filename wekan-VERSION-s390x.zip
+Bundle for [s390x](s390x) is at https://releases.wekan.team/s390x/ filename wekan-VERSION-s390x.zip
 
-Bundle for [ppc64el](https://github.com/wekan/wekan/wiki/ppc) is at https://releases.wekan.team/ppc64le/ filename wekan-VERSION-ppc64le.zip
+Bundle for [ppc64el](ppc) is at https://releases.wekan.team/ppc64le/ filename wekan-VERSION-ppc64le.zip
 
 ## Related wiki pages
 
@@ -117,7 +117,7 @@ mongo
 
 ## Please store MongoDB database etc Wekan files to external SSD hardrive (or HDD)
 
-It's very easy to corrupt microSD card with a lot of writes. Please make [at least daily backups](https://github.com/wekan/wekan/wiki/Backup).
+It's very easy to corrupt microSD card with a lot of writes. Please make [at least daily backups](Backup).
 
 ## Install Wekan to RasPi3, RasPi4 or any arm64 server
 
@@ -331,7 +331,7 @@ you could install [postfix](https://github.com/wekan/wekan-bash-install-autoupgr
 MAIL_URL='smtp://127.0.0.1:25/'
 MAIL_FROM='Board Support <wekan@example.com>'
 ```
-It is much more recommended to use [email sending service like AWS SES or some other service](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail) that can ensure delivering email correctly, for Wekan email notifications etc.
+It is much more recommended to use [email sending service like AWS SES or some other service](Troubleshooting-Mail) that can ensure delivering email correctly, for Wekan email notifications etc.
 
 ## 8. Optional: Nginx and Let's Encrypt SSL
 
@@ -510,7 +510,7 @@ sudo systemctl enable mongodb
 wget https://releases.wekan.team/raspi3/start-wekan.sh
 nano start-wekan.sh
 ```
-There edit [ROOT_URL to have your IP address or domain, and PORT for your localhost port](https://github.com/wekan/wekan/wiki/Settings). 
+There edit [ROOT_URL to have your IP address or domain, and PORT for your localhost port](Settings). 
 
 You can also allow node to run on port 80, when you check where node is:
 ```
@@ -520,7 +520,7 @@ and then allow it:
 ```
 sudo setcap cap_net_bind_service=+ep /usr/local/bin/node
 ```
-[Adding users](https://github.com/wekan/wekan/wiki/Adding-users)
+[Adding users](Adding-users)
 
 #### Upgrade bundle
 

@@ -1,5 +1,5 @@
 Also see:
-- [API Login to get Bearer token](https://github.com/wekan/wekan/wiki/REST-API#example-call---as-form-data)
+- [API Login to get Bearer token](REST-API#example-call---as-form-data)
 - [API docs and examples for various programming languages](https://wekan.github.io/api/), there is Boards / Export for exporting board with API
 - In the right menu, scroll down REST API Docs etc links =====>
 - Wekan-Gogs integration with Node.js https://github.com/wekan/wekan-gogs

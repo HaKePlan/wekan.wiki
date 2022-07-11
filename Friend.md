@@ -24,7 +24,7 @@ https://www.youtube.com/watch?v=SB4dNC7u2MU
 
 ## Roadmap
 
-It's possible to use Wekan with Friend and [there will be more Wekan integration to Friend](https://github.com/wekan/wekan/milestone/60) so [now 2019-06-30 that Wekan also works at RasPi3](https://github.com/wekan/wekan/wiki/Raspberry-Pi) like Friend already works, it makes possible local RasPi3-only network.
+It's possible to use Wekan with Friend and [there will be more Wekan integration to Friend](https://github.com/wekan/wekan/milestone/60) so [now 2019-06-30 that Wekan also works at RasPi3](Raspberry-Pi) like Friend already works, it makes possible local RasPi3-only network.
 
 Then on local network you can use RasPi3 Cromium or Friend mobile/tablet Android/iOS app to connect to local network Friend desktop, also possible without connection to Internet.
 
@@ -172,7 +172,7 @@ ln -s ~/repos/mysupermodule mysupermodule
 sudo apt-get -y install snapd
 sudo snap install wekan
 ```
-### 13. [ROOT_URL settings](https://github.com/wekan/wekan/wiki/Settings)
+### 13. [ROOT_URL settings](Settings)
 ```
 sudo snap set wekan root-url='http://localhost:5000'
 sudo snap set wekan port='5000'
@@ -225,7 +225,7 @@ iOS App Store for iPhone/iPad: If not at App Store, ask
 
 Using Friend Android app to connect to your Friend server URL.
 
-There is also Friend iOS app, but I think it's not yet officially released. If someone is interested, invite to iOS Testflight can be had from [Friend chat](https://github.com/wekan/wekan/wiki/Friend).
+There is also Friend iOS app, but I think it's not yet officially released. If someone is interested, invite to iOS Testflight can be had from [Friend chat](Friend).
 
 
 # Adding app icons to Friend desktop menus

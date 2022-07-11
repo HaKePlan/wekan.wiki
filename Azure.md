@@ -1,6 +1,6 @@
 ### Install for example from:
-- [Snap](https://github.com/wekan/wekan/wiki/Snap)
-- [Docker](https://github.com/wekan/wekan/wiki/Docker)
+- [Snap](Snap)
+- [Docker](Docker)
 
 *Make sure you are running at least **v2.21***
 

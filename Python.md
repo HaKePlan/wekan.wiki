@@ -1,6 +1,6 @@
 Some Python etc code in WeKan, that is not yet added directly to WeKan:
 - [Prometheus Exporter](https://github.com/wekan/wekan-prometheus-exporter)
-- [Burndown Chart](https://github.com/wekan/wekan/wiki/Burndown-and-Velocity-Chart)
+- [Burndown Chart](Burndown-and-Velocity-Chart)
 - [Scheduler](https://github.com/wekan/wekan-scheduler)
 - [Cleanup](https://github.com/wekan/wekan-cleanup)
 - [API client, most complete](https://github.com/wekan/python-wekan) (modelled after Trello API client)
@@ -9,5 +9,5 @@ Some Python etc code in WeKan, that is not yet added directly to WeKan:
 - [Stats](https://github.com/wekan/wekan-stats)
 - [Logstash and ElasticSearch](https://github.com/wekan/wekan-logstash)
 - iCal server in [Python](https://github.com/wekan/wekan-ical-server) and [PHP](https://github.com/wekan/wekan-ical-php)
-- [Sandstorm CSV related Python code](https://github.com/wekan/wekan/wiki/Wekan-Sandstorm-cards-to-CSV-using-Python)
+- [Sandstorm CSV related Python code](Wekan-Sandstorm-cards-to-CSV-using-Python)
 - [Trello API test code](https://github.com/wekan/wekan/tree/master/trello)

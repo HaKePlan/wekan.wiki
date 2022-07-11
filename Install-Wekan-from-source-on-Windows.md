@@ -1,4 +1,4 @@
-Also see: [Excel and VBA](https://github.com/wekan/wekan/wiki/Excel-and-VBA)
+Also see: [Excel and VBA](Excel-and-VBA)
 
 
 # THIS WORKS

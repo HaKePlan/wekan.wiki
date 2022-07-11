@@ -129,9 +129,9 @@ NOTE: There is user admin as "People" in Admin Panel, but no screenshot here yet
 ## API
 
 * [REST API Issue](https://github.com/wekan/wekan/issues/1037)
-* [REST API Docs](https://github.com/wekan/wekan/wiki/REST-API)
+* [REST API Docs](REST-API)
 * [Python client to REST API](https://github.com/wekan/wekan-python-api-client)
-* [Wekan Sandstorm cards to CSV using Python](https://github.com/wekan/wekan/wiki/Wekan-Sandstorm-cards-to-CSV-using-Python)
+* [Wekan Sandstorm cards to CSV using Python](Wekan-Sandstorm-cards-to-CSV-using-Python)
 
 ## Webhooks
 Sending notifications for board activities. Tested with [Slack](https://slack.com/) and [Rocket.chat](https://rocket.chat/).
@@ -143,7 +143,7 @@ Content-type: application/json
 }
 ```
 
-Different activities send different webhook data. You can find the details in the wiki page [Webhook data](https://github.com/wekan/wekan/wiki/Webhook-data)
+Different activities send different webhook data. You can find the details in the wiki page [Webhook data](Webhook-data)
 
 * [Outgoing Webhooks](https://github.com/wekan/wekan/pull/1119)
 
@@ -223,6 +223,6 @@ ElasticSearch / Kibana (ELK)](https://github.com/wekan/wekan-logstash)
 
 # More
 
-[Platforms](https://github.com/wekan/wekan/wiki/Platforms)
+[Platforms](Platforms)
 
-[Integrations](https://github.com/wekan/wekan/wiki/Integrations)
+[Integrations](Integrations)

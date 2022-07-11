@@ -1,4 +1,4 @@
-Please read Etiquette at [FAQ](https://github.com/wekan/wekan/wiki/FAQ) and [Developer Documentation](https://github.com/wekan/wekan/wiki/Developer-Documentation).
+Please read Etiquette at [FAQ](FAQ) and [Developer Documentation](Developer-Documentation).
 
 # New Roadmap
 

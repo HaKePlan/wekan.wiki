@@ -1,16 +1,16 @@
 ## Standalone Wekan Settings: Snap, Docker, Source etc (not Sandstorm)
 
 ## Webserver config
-* [Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config)
-* [Apache](https://github.com/wekan/wekan/wiki/Apache)
-* [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config)
+* [Nginx](Nginx-Webserver-Config)
+* [Apache](Apache)
+* [Caddy](Caddy-Webserver-Config)
 
 Examples:
 
 1) nginx SSL or without SSL, available at internet:
 - root-url='https://example.com'   or https://example.com/something or https://something.example.com , or with http
 - port='3001'
-- [Nginx example, proxying to local port 3001](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config)
+- [Nginx example, proxying to local port 3001](Nginx-Webserver-Config)
 => Wekan at https://example.com
 
 2) only wekan, no SSL, internal lan, caddy not enabled:
@@ -33,7 +33,7 @@ Wekan runs http server on local port, so it is without SSL. To get SSL, some web
 
 ## Admin Panel
 
-First registered Wekan user will get [Admin Panel](https://github.com/wekan/wekan/wiki/Features) on new
+First registered Wekan user will get [Admin Panel](Features) on new
 Docker and source based installs. You can also on MongoDB 
 [enable Admin Panel](https://github.com/wekan/wekan/blob/master/CHANGELOG.md#v0111-rc2-2017-03-05-wekan-prerelease) and [change you as board admin](https://github.com/wekan/wekan/issues/1060#issuecomment-310545976).
 
@@ -47,7 +47,7 @@ Docker and source based installs. You can also on MongoDB
 
 ## Email
 
-[Troubleshooting Mail](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail). For Exchange, you can use [DavMail](http://davmail.sourceforge.net), Wekan SMTP => DavMail => Exchange.
+[Troubleshooting Mail](Troubleshooting-Mail). For Exchange, you can use [DavMail](http://davmail.sourceforge.net), Wekan SMTP => DavMail => Exchange.
 
 ## RAM usage
 

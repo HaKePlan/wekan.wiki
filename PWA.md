@@ -1,4 +1,4 @@
-[Browser compatibility matrix](https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix)
+[Browser compatibility matrix](Browser-compatibility-matrix)
 
 ## Install your Wekan server as an app
 

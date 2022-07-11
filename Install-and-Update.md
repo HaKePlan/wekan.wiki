@@ -1,1 +1,1 @@
-Moved to [Platforms](https://github.com/wekan/wekan/wiki/Platforms)
+Moved to [Platforms](Platforms)

@@ -56,7 +56,7 @@ For example:
 ```
 meteor --port 4000
 ```
-And then [register and login](https://github.com/wekan/wekan/wiki/Adding-users) at http://localhost:4000
+And then [register and login](Adding-users) at http://localhost:4000
 
 
 ### 7. Test
