@@ -8,7 +8,8 @@ at University of Campinas - Unicamp Minicloud. Unicamp is member of [OpenPOWER F
 
 ## Installing MongoDB on OpenPower Ubuntu 20.04 ppc64le
 
-This Snap package, created by Canonical, has MongoDB for various CPU architectures https://snapcraft.io/juju-db
+This Snap package, created by Canonical, has MongoDB for various CPU architectures https://snapcraft.io/juju-db . It is internal package for Canonical's Juju service https://jaas.ai . Snap repo at https://github.com/juju/juju-db-snap and copy at https://github.com/wekan/mongodb-snap
+
 ```
 ssh yourserver
 
