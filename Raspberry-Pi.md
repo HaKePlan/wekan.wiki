@@ -30,7 +30,12 @@ Bundle for [s390x](https://github.com/wekan/wekan/wiki/s390x) is at https://rele
 
 Bundle for [ppc64el](https://github.com/wekan/wekan/wiki/ppc) is at https://releases.wekan.team/ppc64le/ filename wekan-VERSION-ppc64le.zip
 
-## Installing node.js
+## Related wiki pages
+
+- https://github.com/wekan/wekan/wiki/ppc
+- https://github.com/wekan/wekan/wiki/s390x
+
+## Installing Node.js
 
 Download from https://nodejs.org/dist/latest-v14.x/
 
