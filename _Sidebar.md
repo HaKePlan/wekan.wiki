@@ -75,6 +75,7 @@
 
 # <a name="LoginAuth"></a>Login Auth
 
+* [Automatic login](autologin)
 * [Forgot Password](https://github.com/wekan/wekan/wiki/Forgot-Password)
 * [Admin: Impersonate user](https://github.com/wekan/wekan/wiki/Impersonate-user)
 * [Adding Users](https://github.com/wekan/wekan/wiki/Adding-users)
