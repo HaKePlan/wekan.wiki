@@ -30,7 +30,11 @@ Bundle for [s390x](https://github.com/wekan/wekan/wiki/s390x) is at https://rele
 
 Bundle for [ppc64el](https://github.com/wekan/wekan/wiki/ppc) is at https://releases.wekan.team/ppc64le/ filename wekan-VERSION-ppc64le.zip
 
-## Installing MongoDB Snap for arm64/ppc64el/s390x
+## Installing node.js
+
+Download from https://nodejs.org/dist/latest-v14.x/
+
+## Installing MongoDB Snap for amd64/arm64/ppc64el/s390x
 
 This Snap package https://snapcraft.io/juju-db , created by Canonical, has MongoDB for various CPU architectures . It is internal package for Canonical's Juju service https://jaas.ai . Snap repo at https://github.com/juju/juju-db-snap and copy at https://github.com/wekan/mongodb-snap
 
