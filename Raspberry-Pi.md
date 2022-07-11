@@ -1,3 +1,5 @@
+NOTE: If you use MongoDB Snap package below, most likely it works with many distro versions, like newest distros also. But if installing without Snap from mongodb.com , those packages are not for so many distros and versions.
+
 This page is NOT only about Raspberry Pi. This page IS about install without container for ANY Linux/BSD/[macOS](https://github.com/wekan/wekan/wiki/Mac)/[Windows](https://github.com/wekan/wekan/wiki/Offline) using CPU of amd64/arm64/s390x/ppc64le.
 
 WeKan only requires:
@@ -37,9 +39,13 @@ Bundle for [ppc64el](https://github.com/wekan/wekan/wiki/ppc) is at https://rele
 
 ## Installing Node.js
 
+Newest required versions are listed at https://wekan.github.io Download section.
+
 Download from https://nodejs.org/dist/latest-v14.x/
 
 ## Installing MongoDB Snap for amd64/arm64/ppc64el/s390x
+
+NOTE: If you use this MongoDB Snap package, most likely it works with many distro versions, like newest distros also. But if installing without Snap from mongodb.com , those packages are not for so many distros and versions.
 
 This Snap package https://snapcraft.io/juju-db , created by Canonical, has MongoDB for various CPU architectures . It is internal package for Canonical's Juju service https://jaas.ai . Snap repo at https://github.com/juju/juju-db-snap and copy at https://github.com/wekan/mongodb-snap
 
