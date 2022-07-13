@@ -1,6 +1,6 @@
 [Original issue](https://github.com/wekan/wekan/issues/4589)
 
-[Commit](https://github.com/wekan/wekan/commit/82fa632197a0e3b88d26c557f1dc8cc18b05b18b).
+[Commit](https://github.com/wekan/wekan/commit/82fa632197a0e3b88d26c557f1dc8cc18b05b18b)
 
 ## Examples
 
