@@ -36,7 +36,8 @@ There are many versions of Scratch for different purposes.
 
 ## Scratch article with many links
 
-https://news.ycombinator.com/item?id=32120445
+- Scratch https://news.ycombinator.com/item?id=32120445
+- Low Code https://news.ycombinator.com/item?id=32106380
 
 ### Scratch Haxe
 
