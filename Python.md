@@ -1,4 +1,5 @@
 Some Python etc code in WeKan, that is not yet added directly to WeKan:
+- [Email notifications to AWS SES](https://github.com/wekan/wekan/issues/3543#issuecomment-1199897164)
 - [Prometheus Exporter](https://github.com/wekan/wekan-prometheus-exporter)
 - [Burndown Chart](Burndown-and-Velocity-Chart)
 - [Scheduler](https://github.com/wekan/wekan-scheduler)
