@@ -59,6 +59,11 @@ files.example.com {
 }
 ```
 
+Caddy commands list:
+```
+caddy help
+```
+
 
 ***
 
