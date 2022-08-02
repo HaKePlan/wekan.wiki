@@ -32,7 +32,7 @@ Example:
         redir @http https://{host}{uri}
 }
 
-# WeKan board
+# WeKan board, proxy to localhost port, or IP-ADDRESS:PORT
 boards.example.com {
         tls {
                 load /var/snap/wekan/common/certs
@@ -50,6 +50,12 @@ example.com {
         }
         root * /var/websites/wekan.team
         file_server
+}
+
+# Files download directory browse website
+files.example.com {
+        root * /var/websites/ftp.secretchronicles.org/public
+        file_server browse
 }
 ```
 
