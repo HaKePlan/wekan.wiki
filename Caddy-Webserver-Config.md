@@ -32,6 +32,7 @@ Example:
         redir @http https://{host}{uri}
 }
 
+# WeKan board
 boards.example.com {
         tls {
                 load /var/snap/wekan/common/certs
@@ -39,6 +40,16 @@ boards.example.com {
         }
 
         reverse_proxy 127.0.0.1:3025
+}
+
+# Static website
+example.com {
+        tls {
+                load /var/snap/wekan/common/certs
+                alpn http/1.1
+        }
+        root * /var/websites/wekan.team
+        file_server
 }
 ```
 
