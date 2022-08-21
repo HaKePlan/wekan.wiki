@@ -1,4 +1,9 @@
-If you know updates to this, please add new issue about it.
+If you know updates to this, please add new issue about it. Make changes to this page by cloning wiki:
+
+```
+git clone https://github.com/wekan/wekan.wiki
+```
+There edit Browser-compatibility-matrix.md and attach it with .txt extension or in .zip file to https://github.com/wekan/wekan/wiki/issues
 
 ## Webkit based
 
