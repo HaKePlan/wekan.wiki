@@ -31,7 +31,7 @@ Credge | Android Yes. Microsoft Store App Yes, changed from EdgeHTML to Credge |
 
 Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
-Legacy Edge | Yes | Yes | Yes | Worked with Wekan v4.19 etc, but not compatible with newest WeKan
+Legacy Edge | No | No | Not | Not compatible with newest WeKan. Worked with Wekan v4.19 etc.
 [Microsoft Store App](https://www.microsoft.com/fi-fi/p/wekan/9p2mrxvd087r#activetab=pivot:overviewtab) | Yes | Yes | Yes | At Microsoft Store of Windows 10/11 desktop. Based on [Wekan PWA](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license/s7SkzYviC2e963FkT), uses Credge browser with Wekan demo & development server https://boards.wekan.team .
 
 ## MSHTML based
