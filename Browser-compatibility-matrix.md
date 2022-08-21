@@ -11,27 +11,28 @@ Safari | iOS Yes | iOS Newest | Newest | iOS, macOS
 Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 [Mypal](https://releases.wekan.team/mypal/) | No | No | Newest | For 32bit ReactOS/WinXP/Win7/etc [issue](https://github.com/wekan/wekan/issues/3132), Other 32bit browsers probably not
-Firefox | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux, RasPi
+Firefox | Android Yes | Android Newest | Newest | Win/Mac/Linux/RasPi
 Morph Browser | No | Yes | Yes | [Ubuntu Touch](https://ubports.com) (based on Ubuntu 16.04) on PinePhone, OnePlus 3, [RasPi3](https://ci.ubports.com/job/rootfs/job/rootfs-rpi/) (not RasPi4 yet). Works best with bluetooth or USB mouse and keyboard.
 [OpenStore App](https://open-store.io/app/wekan.wekanteam) | Yes | Yes | Yes | Based on [Wekan PWA](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license/s7SkzYviC2e963FkT), [Ubuntu Touch](https://ubports.com) app at [OpenStore](https://open-store.io/app/wekan.wekanteam) using Morph browser with Wekan demo & development server https://boards.wekan.team . Tested on [RasPi3](https://ci.ubports.com/job/rootfs/job/rootfs-rpi/).
+[Waterfox](https://www.waterfox.net) | No | No | Yes) | Win/Mac/Linux, more private, no tracking
 
 ## Chromium based
 
 Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
-Chrome | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux
-Chromium | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux, RasPi
-Vivaldi | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux
-Opera | Android Yes | Android Newest | Newest | Win 7 and newer, macOS, Linux
-Credge | Android Yes. Microsoft Store App sometime later (currently EdgeHTML). | Android | Newest | Win 7 and newer, macOS?, Linux?
+Chrome | Android Yes | Android Newest | Newest | Win/Mac/Linux
+Chromium | Android Yes | Android Newest | Newest | Win/Mac/Linux/RasPi
+Vivaldi | Android Yes | Android Newest | Newest | Win/Mac/Linux
+Opera | Android Yes | Android Newest | Newest | Win/Mac/Linux
+Credge | Android Yes. Microsoft Store App Yes, changed from EdgeHTML to Credge | Android | Newest | Win/Mac/Linux/Mobile
 [Android Play Store App](https://play.google.com/store/apps/details?id=team.wekan.boards.twa) | Yes | Yes | Yes | Based on [Wekan PWA](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license/s7SkzYviC2e963FkT), uses Android Chrome browser with Wekan demo & development server https://boards.wekan.team
 
 ## EdgeHTML based
 
 Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
-Legacy Edge | Yes | Yes | Yes | Windows (maybe others also?) with Wekan v4.19 and newer
-[Microsoft Store App](https://www.microsoft.com/fi-fi/p/wekan/9p2mrxvd087r#activetab=pivot:overviewtab) | Yes | Yes | Yes | At Microsoft Store of Windows 10 desktop. Based on [Wekan PWA](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license/s7SkzYviC2e963FkT), uses Legacy Edge browser with Wekan demo & development server https://boards.wekan.team . Sometime in future there will be possible to create CredgeHTML based app.
+Legacy Edge | Yes | Yes | Yes | Worked with Wekan v4.19 etc, but not compatible with newest WeKan
+[Microsoft Store App](https://www.microsoft.com/fi-fi/p/wekan/9p2mrxvd087r#activetab=pivot:overviewtab) | Yes | Yes | Yes | At Microsoft Store of Windows 10/11 desktop. Based on [Wekan PWA](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license/s7SkzYviC2e963FkT), uses Credge browser with Wekan demo & development server https://boards.wekan.team .
 
 ## MSHTML based
 
