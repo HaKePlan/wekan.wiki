@@ -53,7 +53,6 @@ nano -c applications/mail/locales/config/locales.json
 "fi_FI": "Finnish",
 ```
 Save and exit: `Ctrl-o Enter Ctrl-x`
-```
 
 13. Copy ProtonMail translation to it's directory:
 ```
