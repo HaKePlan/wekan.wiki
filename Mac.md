@@ -15,6 +15,9 @@
   - Trying to find out some way how to make macOS App Store and iOS iPhone/iPad App Store versions of Wekan.
   - [Enable drag handles on iPad landscape mode automatically](https://github.com/wekan/wekan/issues/3755).
 
+## Docker: Easiest for install and use
+
+[docker-compose.yml](https://raw.githubusercontent.com/wekan/wekan/master/docker-compose.yml)
 
 ## Mac M1 Wekan development
 
