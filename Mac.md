@@ -41,7 +41,7 @@ WRITABLE_PATH=.. WITH_API=true RICHER_CARD_COMMENT_EDITOR=false arch -x86_64 met
 WRITABLE_PATH=.. ROOT_URL=http://192.168.0.100:4000 PORT=4000 WITH_API=true RICHER_CARD_COMMENT_EDITOR=false arch -x86_64 meteor --port 4000
 ```
 
-## Bundle
+## Bundle for non-devepment use with start-wekan.sh
 
 1. Install XCode
 2. Download wekan-VERSIONNUMBER.zip from https://releases.wekan.team
