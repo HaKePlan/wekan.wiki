@@ -1,6 +1,6 @@
 <img src="https://wekan.github.io/wekan-logo.svg" width="20%" alt="Wekan logo" />
 
-<img src="https://wekan.github.io/MacStadium-developerlogo.png" width="20%" alt="Powered by MacStadium" />
+<img src="https://wekan.github.io/donated/MacStadium-developerlogo.png" width="20%" alt="Powered by MacStadium" />
 
 ## ChangeLog
 - Previously:
