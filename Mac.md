@@ -18,6 +18,8 @@
 
 ## Mac M1 Wekan development
 
+Meteor includes Node.js and MongoDB version, when developing. But if not developing, those can be installed like below in Bundle section.
+
 1) Install rosetta:
 ```
 softwareupdate --install-rosetta --agree-to-license
