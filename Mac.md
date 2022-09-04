@@ -11,10 +11,10 @@
 - 2021-05-15 xet7 bought Apple Developer access for 99 euro/year. Trying to figure out how to sign some test app for iPhone, did not get it working yet.
 - 2021-05-16 Instructions added below by xet7 about how to run Wekan Server Node.js/MongoDB for development on M1.
 - 2021-06-21 xet7 got iPhone 12 mini for testing prototypes locally. Some testing of coding tools on M1.
+- 2022-02-12 [Enable drag handles on iPad landscape mode automatically](https://github.com/wekan/wekan/issues/3755).
 - TODO:
   - Trying to find out some way how to make macOS App Store and iOS iPhone/iPad App Store versions of Wekan.
-  - [Enable drag handles on iPad landscape mode automatically](https://github.com/wekan/wekan/issues/3755).
-
+  
 ## Docker: Easiest for install and use
 
 [docker-compose.yml](https://raw.githubusercontent.com/wekan/wekan/master/docker-compose.yml)
