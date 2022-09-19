@@ -14,7 +14,7 @@ sudo apt-get install zip unzip p7zip-full wget
 
 ```
 cd
-wget https://releases.wekan.team/meteor-repair.7z
+wget https://releases.wekan.team/dev/repair/meteor-repair.7z
 7z x meteor-repair.7z
 ```
 
