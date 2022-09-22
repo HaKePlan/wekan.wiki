@@ -9,7 +9,7 @@
 
 4. Your Windows compoter webserver port: `sudo snap set wekan port='80'`
 
-5. Use Chromium Edge (or Chromium/Firefox/Safari) to browse http://192.168.0.200 (your computer IP address there)
+5. Use Chromium Edge (or Chromium/Firefox/Safari based browsers) to browse http://192.168.0.200 (your computer IP address there)
 
 6. For mobile devices, make PWA icon like https://github.com/wekan/wekan/wiki/PWA
 
