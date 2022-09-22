@@ -93,6 +93,10 @@
 * [CAS](CAS) Please test
 * [SAML](SAML) Please test
 
+# <a name="Metrics"></a>Metrics
+
+* [Metrics](Metrics)
+
 # <a name="Integrations"></a>Integrations
 
 * [IFTTT](IFTTT)
