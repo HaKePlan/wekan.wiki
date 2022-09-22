@@ -1,7 +1,7 @@
 
 ## WeKan Snap amd64 on WSL2
 
-1. At https://ubuntu.com/blog/ubuntu-wsl-enable-systemd read `How to enable systemd in Ubuntu WSL` to install WSL and SystemD.
+1. At https://ubuntu.com/blog/ubuntu-wsl-enable-systemd read `How to enable systemd in Ubuntu WSL` to install WSL2 and SystemD.
 
 2. `sudo snap install wekan --channel=latest/candidate`
 
