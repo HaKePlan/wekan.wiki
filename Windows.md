@@ -227,7 +227,7 @@ REM    edit "start-wekan.bat" to "cd" to correct bundle directory to run "node m
 ```
 ## g) Snap
 
-Sometime Snap could start working on WSL2, if all required options are enabled in Linux kernel included to Windows.
+[WSL](WSL)
 
 ## Related
 
