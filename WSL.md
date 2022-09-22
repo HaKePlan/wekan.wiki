@@ -1,9 +1,3 @@
-Related:
-- https://github.com/wekan/wekan/wiki/Offline
-
-- https://ubuntu.com/blog/ubuntu-wsl-enable-systemd
-
-- https://github.com/wekan/wekan-snap/wiki/Install
 
 ## WeKan Snap amd64 on WSL2
 
@@ -20,3 +14,10 @@ Related:
 6. For mobile devices, make PWA icon like https://github.com/wekan/wekan/wiki/PWA
 
 7. Optional: For SSL/TLS, look at Caddy/Apache/Nginx configs at https://github.com/wekan/wekan/wiki right menu, and https://github.com/wekan/wekan/wiki/Settings
+
+## Related
+
+- https://github.com/wekan/wekan/wiki/Offline
+- https://ubuntu.com/blog/ubuntu-wsl-enable-systemd
+- https://github.com/wekan/wekan-snap/wiki/Install
+- https://github.com/wekan/wekan/wiki/Windows
