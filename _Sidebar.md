@@ -93,9 +93,11 @@
 * [CAS](CAS) Please test
 * [SAML](SAML) Please test
 
-# <a name="Metrics"></a>Metrics
+# <a name="Logs"></a>Metrics, Logs, Stats
 
 * [Metrics](Metrics)
+* [Logs](Logs)
+* [Stats](Features#stats)
 
 # <a name="Integrations"></a>Integrations
 
@@ -134,11 +136,6 @@
 # <a name="Email"></a>Email
 
 * [Email](Troubleshooting-Mail)
-
-# <a name="Logs"></a>Logs and Stats
-
-* [Logs](Logs)
-* [Stats](Features#stats)
 
 # <a name="Settings"></a>Required Settings
 
