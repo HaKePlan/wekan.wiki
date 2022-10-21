@@ -1,4 +1,4 @@
-## Install WeKan for for OpenSuse
+## Install WeKan for OpenSuse amd64
 
 1) Install Snap:
 
