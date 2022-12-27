@@ -109,6 +109,7 @@ In Progress direct support without Rclone, if getting it working sometime.
 Meteor-Files currently uses official AWS-SDK that does not yet directly support custom endpoint like MinIO:
 - https://github.com/veliovgroup/Meteor-Files/issues/862
 - https://github.com/veliovgroup/Meteor-Files/blob/master/docs/aws-s3-integration.md
+- https://github.com/wekan/wekan/issues/142#issuecomment-1365249290
 
 MinIO code examples:
 - https://github.com/minio/minio-js/tree/master/examples
