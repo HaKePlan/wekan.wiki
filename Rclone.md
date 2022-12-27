@@ -82,3 +82,11 @@ Directories there are:
 /var/lib/docker/volumes/_data/attachments
 /var/lib/docker/volumes/_data/avatars
 ```
+## Development
+
+Storage path during developing WeKan, for example:
+```
+./rebuild-wekan.sh
+
+rclone mount minio:wekan/files /home/wekan/repos/wekan/.meteor/local/.build-garbage-uslyxi.uokel/programs --vfs-cache-mode minimal
+```
