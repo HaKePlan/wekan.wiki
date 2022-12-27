@@ -97,6 +97,11 @@ Meteor-Files currently uses official AWS-SDK that does not yet directly support 
 MinIO code examples:
 - https://github.com/minio/minio-js/tree/master/examples
 
+Related RocketChat docs about MinIO:
+- https://docs.rocket.chat/guides/administration/admin-panel/settings/file-upload/minio
+- https://github.com/RocketChat/Rocket.Chat/tree/develop/apps/meteor/app/file-upload
+- https://github.com/RocketChat/Rocket.Chat/pulls?q=is%3Apr+minio+is%3Aclosed
+
 Storage path during developing WeKan, for example:
 ```
 ./rebuild-wekan.sh
