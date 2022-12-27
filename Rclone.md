@@ -42,6 +42,8 @@ rclone ls minio:
 ```
 ## MinIO config
 
+https://min.io
+
 Create bucket, access key, secret key. Then connect them with `mc` command, here bucket wekan:
 ```
 mc config host add wekan http://192.168.0.100:9000 ACCESS-KEY-HERE SECRET-KEY-HERE
