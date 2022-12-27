@@ -114,6 +114,7 @@
 
 # <a name="Features"></a>Features
 
+* [Rclone: Store attachments to cloud storage like S3, MinIO, etc](Rclone)
 * [Python based features](Python)
 * [Burndown and Velocity Chart](Burndown-and-Velocity-Chart)
 * [Wait Spinners](Wait-Spinners)
