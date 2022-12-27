@@ -6,7 +6,7 @@ Newest WeKan has features to move files between MongoDB GridFS and filesystem.
 
 Instead of filesystem, Rclone mounted cloud filesystem directory can be used, like MinIO.
 
-## Screenshot 1: Moving to filesystem moves to cloud filesystem like MinIO. S3 button does not work yet.
+## Screenshot 1: Move to filesystem button moves to cloud filesystem like MinIO. S3 button does not work yet.
 
 <img src="https://wekan.github.io/rclone/wekan-admin-panel.png" width="100%" alt="Wekan Admin Panel file move" />
 
