@@ -8,6 +8,8 @@ Instead of filesystem, Rclone mounted cloud filesystem directory can be used, li
 
 ## Screenshot 1: Move to filesystem button moves to cloud filesystem like MinIO. S3 button does not work yet.
 
+Note: In some cases, only buttons "Move All" are visible. In some other cases, there is more visible, like moving all attachments of board, etc, maybe when some have been already moved.
+
 <img src="https://wekan.github.io/rclone/wekan-admin-panel.png" width="100%" alt="Wekan Admin Panel file move" />
 
 ## Screenshot 2: Files at MinIO after moving all to filesystem
