@@ -18,6 +18,9 @@ Windows Updates:
 
 - https://news.ycombinator.com/item?id=34019900
 
+3) Win7 Extended Security Updates Ending
+
+- https://news.ycombinator.com/item?id=34307029
 
 ***
 
