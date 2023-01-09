@@ -21,6 +21,9 @@ Windows Updates:
 3) Win7 Extended Security Updates Ending
 
 - https://news.ycombinator.com/item?id=34307029
+- How to create Win7.iso with all updates
+  - https://www.youtube.com/watch?v=l5ADP-VZMsw
+  - https://en.wikipedia.org/wiki/Windows_Update_MiniTool
 
 ***
 
