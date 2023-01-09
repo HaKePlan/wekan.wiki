@@ -3,6 +3,24 @@ Use these instructions instead: [Offline](Offline)
 
 ***
 
+Windows Updates:
+
+
+1) WuMgr: Windows Update but Not Automatic
+
+- https://github.com/DavidXanatos/wumgr
+
+- https://news.ycombinator.com/item?id=34175466
+
+2) Legacy Update
+
+- https://legacyupdate.net
+
+- https://news.ycombinator.com/item?id=34019900
+
+
+***
+
 
 ## OLD BELOW: a) Bundle with Windows Node+MongoDB
 
