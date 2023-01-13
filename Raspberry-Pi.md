@@ -27,8 +27,7 @@ WeKan only requires:
 ## Bundle files
 
 Windows and Linux versions at:
-
-https://github.com/wekan/wekan/releases
+- https://github.com/wekan/wekan/releases
 
 and also:
 - Linux amd64 https://releases.wekan.team filename wekan-VERSION.zip
