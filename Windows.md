@@ -25,6 +25,10 @@ Windows Updates:
   - https://www.youtube.com/watch?v=l5ADP-VZMsw
   - https://en.wikipedia.org/wiki/Windows_Update_MiniTool
 
+4) Snappy Driver installer
+
+https://sdi-tool.org
+
 ***
 
 
