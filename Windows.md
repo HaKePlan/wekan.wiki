@@ -27,7 +27,7 @@ Windows Updates:
 
 4) Snappy Driver installer
 
-https://sdi-tool.org
+- https://sdi-tool.org
 
 ***
 
