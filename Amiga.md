@@ -7,6 +7,9 @@ https://en.wikipedia.org/wiki/Amiga_models_and_variants
 New hardware: A500 Mini http://www.theamigamini.com
 - Note: Keyboard is really small and keys do not work! You plug real USB keyboard to type. This is A500 Mini, like C64 Mini, very small computer. AFAIK there is not yet A500 Maxi where keys work. There is C64 Maxi.
 - A500 mini is based on arm64 CPU and emulator. It has HDMI, USB etc ports, ready installed licensed games, etc. You can add more games as files.
+- Software:
+  - https://www.aminimiga.com
+  - https://github.com/emuchicken/pandory-a500
 - Reviews:
   - In English:
     - https://www.youtube.com/watch?v=YSQetuKeua8 A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator. That's why this reviewer will sell their Raspberry Pi 400 and only use A500 mini
