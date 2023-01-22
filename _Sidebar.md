@@ -155,6 +155,7 @@
 * [Nginx](Nginx-Webserver-Config)
 * [Apache](Apache)
 * [OpenLiteSpeed](https://github.com/wekan/wekan/issues/3334#issuecomment-723651328)
+* [Local self signed TLS](Local-self-signed-TLS)
 * [Let's Encrypt and Google Auth](Let's-Encrypt-and-Google-Auth)
 * [TLS with Node.js](https://github.com/wekan/wekan/issues/916)
 * [Traefik and self-signed SSL certs](Traefik-and-self-signed-SSL-certs)
