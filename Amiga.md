@@ -10,6 +10,10 @@ New hardware: A500 Mini http://www.theamigamini.com
 - Software:
   - https://www.aminimiga.com
   - https://github.com/emuchicken/pandory-a500
+  - AmiBerry: Amiga emulator distro for Raspberry Pi
+    - Try does newest AmiBerry on A500 mini bypass Linux 3.x kernel and access Internet directly like via USB Ethernet dongle, even when there are not drivers compiled into Linux kernel version, some forum post mentioned about that
+    - https://blitterstudio.com/amiberry/
+    - https://github.com/BlitterStudio/amiberry
 - Reviews:
   - In English:
     - https://www.youtube.com/watch?v=YSQetuKeua8 A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator. That's why this reviewer will sell their Raspberry Pi 400 and only use A500 mini
