@@ -87,7 +87,7 @@ yarn workspace proton-mail start
 ***
 
 
-# OLD TRANSLATION INFO BELOW, IGNORE
+# Old translation info below, ignore
 
 7. Install yarn package manager and ttag-cli translation converter, info from https://github.com/ProtonMail/WebClients/issues/281
 ```
