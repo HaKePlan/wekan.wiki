@@ -78,7 +78,7 @@ When installing to VirtualBox, set harddisk .vdi growable max size to 4000 MB / 
 6. Update: `update`
 7. Search: `search zip`
 
-https://fdnpkg.sourceforge.net
+Package management: https://fdnpkg.sourceforge.net
 
 update.bat
 ```
