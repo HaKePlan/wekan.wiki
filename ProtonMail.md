@@ -82,7 +82,7 @@ yarn install
 yarn workspace proton-mail start
 ```
 
-16. Login with your ProtonMail username with webbrowser at: http://localhost:8080/
+16. Login with your ProtonMail username, password, 2FA etc with webbrowser at: http://localhost:8080/
 
 
 
