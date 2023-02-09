@@ -53,6 +53,8 @@ sudo shutdown --reboot now
 
 ## FreeDOS
 
+When installing to VirtualBox, set harddisk .vdi growable max size to 4000 MB / 4 GB, because LiveCD + BonusCD could take nearly 2 GB total disk space.
+
 update.bat
 ```
 fdnpkg update
