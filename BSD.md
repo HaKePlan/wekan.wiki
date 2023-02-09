@@ -44,6 +44,21 @@ reboot.sh
 sudo shutdown --reboot now
 ```
 
+## FreeDOS
+
+update.bat
+```
+fdnpkg update
+```
+reboot.bat
+```
+reboot
+```
+shutdown.bat
+```
+shutdown
+```
+
 ## NetBSD
 
 Before these, change to root:
@@ -69,4 +84,31 @@ shutdown -p now
 reboot.sh
 ```
 shutdown -r now
+```
+
+## OpenBSD
+
+Before these, change to root:
+```
+su
+```
+update.sh
+```
+pkg_add -u
+```
+install.sh
+```
+pkg_add $1
+```
+uninstall.sh
+```
+pkg_delete $1
+```
+shutdown.sh
+```
+halt -p
+```
+reboot.sh
+```
+reboot
 ```
