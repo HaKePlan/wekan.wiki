@@ -1,4 +1,9 @@
-# Package managers for various OS
+# Package management for various OS
+
+- [Ubuntu](#Ubuntu)
+- [FreeDOS](#FreeDOS)
+- [NetBSD](#NetBSD)
+- [OpenBSD](#OpenBSD)
 
 ## Killing VirtualBox that is stuck
 
