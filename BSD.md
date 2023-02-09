@@ -55,6 +55,11 @@ sudo shutdown --reboot now
 
 When installing to VirtualBox, set harddisk .vdi growable max size to 4000 MB / 4 GB, because LiveCD + BonusCD could take nearly 2 GB total disk space.
 
+1. Install from LiveCD
+2. Boot from harddisk
+3. Insert BonusCD
+4. Update and install software
+
 update.bat
 ```
 fdnpkg update
