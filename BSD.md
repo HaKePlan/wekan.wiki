@@ -115,7 +115,7 @@ shutdown.sh
 ```
 halt -p
 ```
-reboot.sh
+reboot.sh (does now work well in newest VirtualBox, better to shutdown like above instead)
 ```
 reboot
 ```
