@@ -4,6 +4,13 @@
 2. Save and Exit: Ctrl-o Enter Ctrl-x Enter
 3. Make executeable: `chmod +x *.sh`
 
+## Killing VirtualBox that is stuck
+
+killvm.sh
+```
+killall VirtualBox VirtualBoxVM
+```
+
 ## Ubuntu
 
 more-package-managers.sh
