@@ -44,6 +44,8 @@ pip3 install pip --user --upgrade
 pip3 install -r requirements.txt --user
 
 python3 convert.py --input ../webapp.xliff --output ../fi_FI.json --locale fi_FI
+
+cd ..
 ```
 
 9. Clone ProtonMail WebClients
