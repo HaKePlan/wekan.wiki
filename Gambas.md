@@ -1,114 +1,44 @@
-# SW:Ubuntu Asahi Mesa
+# SW:Ubuntu Asahi Gambas
 
-## NOTE: This is not needed anymore, please use Asahi Ubuntu included binary packages instead.
+Tested on Ubuntu 22.10 Asahi on M1 Air.
 
-For accelerated graphics. Tested on Ubuntu 22.10 Asahi on M1 Air.
+https://gambas.sourceforge.net
 
-https://asahilinux.org/2022/12/gpu-drivers-now-in-asahi-linux/
-
-NOTE: Maybe this is not needed, if there is PPA or already installed here?
-- https://github.com/tobhe/ubuntu-asahi/issues/3
-- https://launchpad.net/~tobhe/+archive/ubuntu/asahi
-
-## 1) /etc/apt/sources.list
-
+Change to root during installing packages:
 ```
-## N.B. software from this repository is ENTIRELY UNSUPPORTED by the Ubuntu
-## team. Also, please note that software in universe WILL NOT receive any
-## review or updates from the Ubuntu security team.
-deb http://ports.ubuntu.com/ubuntu-ports/ kinetic multiverse main universe restricted
-deb-src http://ports.ubuntu.com/ubuntu-ports/ kinetic multiverse main universe restricted
-deb http://ports.ubuntu.com/ubuntu-ports/ kinetic-security main multiverse universe restricted
-deb-src http://ports.ubuntu.com/ubuntu-ports/ kinetic-security main multiverse universe restricted
-deb http://ports.ubuntu.com/ubuntu-ports/ kinetic-updates main multiverse universe restricted
-deb-src http://ports.ubuntu.com/ubuntu-ports/ kinetic-updates main multiverse universe restricted
-deb http://ports.ubuntu.com/ubuntu-ports/ kinetic-backports main multiverse universe restricted
-deb-src http://ports.ubuntu.com/ubuntu-ports/ kinetic-backports main multiverse universe restricted
+sudo su
+
+apt-get update && apt-get install -y build-essential \
+g++ automake autoconf libbz2-dev libzstd-dev \
+default-libmysqlclient-dev unixodbc-dev libpq-dev \
+libsqlite0-dev libsqlite3-dev libglib2.0-dev \
+libgtk2.0-dev libcurl4-gnutls-dev libgtkglext1-dev \
+libpcre3-dev libsdl-sound1.2-dev libsdl-mixer1.2-dev \
+libsdl-image1.2-dev libxml2-dev libxslt1-dev \
+librsvg2-dev libpoppler-dev libpoppler-glib-dev \
+libpoppler-private-dev libpoppler-cpp-dev libasound2-dev \
+libdirectfb-dev libxtst-dev libffi-dev libqt4-dev \
+libqtwebkit-dev libqt4-opengl-dev libglew-dev \
+libimlib2-dev libv4l-dev libsdl-ttf2.0-dev \
+libgdk-pixbuf2.0-dev linux-libc-dev libgstreamer1.0-dev \
+libgstreamer-plugins-base1.0-dev libcairo2-dev \
+libgsl-dev libncurses5-dev libgmime-2.6-dev \
+libalure-dev libgmp-dev libgtk-3-dev libsdl2-dev \
+libsdl2-mixer-dev libsdl2-ttf-dev libsdl2-image-dev \
+sane-utils libdumb1-dev libqt5opengl5-dev \
+libqt5svg5-dev libqt5webkit5-dev libqt5x11extras5-dev \
+qtbase5-dev qtwebengine5-dev libwebkit2gtk-4.0-dev \
+git libssl-dev
+
+exit
 ```
-
-## 2) Install dependencies
-
-Mesa code is from https://gitlab.freedesktop.org/asahi/mesa/-/tree/asahi/oq
-
+As normal user:
 ```
-sudo apt update
+./reconf-all
 
-sudo apt -y build-dep mesa
+./configure -C --disable-keyring
 
-sudo apt -y install linux-edge-asahi build-essential wget meson ninja-build mesa-utils
+make -j$(nproc)
 
-wget https://gitlab.freedesktop.org/asahi/mesa/-/archive/asahi/oq/mesa-asahi-oq.tar.gz
-
-tar -xzvf mesa-asahi-oq.tar.gz
-
-cd mesa-asahi-oq
-
-mkdir build
+sudo make install
 ```
-
-## 3) Build
-
-Building below with meson https://docs.mesa3d.org/meson.html without options mentioned at
-https://github.com/AsahiLinux/PKGBUILDs/blob/main/mesa-asahi-edge/PKGBUILD ,
-because with those options came some errors.
-
-```
-meson build/
-
-ninja -C build/
-
-ninja -C build/ install
-```
-
-## 4) Reboot
-
-```
-sudo reboot
-```
-
-## 5) Test with glxgears
-
-```
-$ glxgears
-Running synchronized to the vertical refresh.  The framerate should be
-approximately the same as the monitor refresh rate.
-302 frames in 5.0 seconds = 60.372 FPS
-```
-
-## 6) Test with glxinfo -B
-
-```
-$ glxinfo -B
-name of display: :0
-display: :0  screen: 0
-direct rendering: Yes
-Extended renderer info (GLX_MESA_query_renderer):
-    Vendor: Asahi (0xffffffff)
-    Device: Apple M1 (G13G B1) (0xffffffff)
-    Version: 23.0.0
-    Accelerated: yes
-    Video memory: 15702MB
-    Unified memory: yes
-    Preferred profile: compat (0x2)
-    Max core profile version: 0.0
-    Max compat profile version: 2.1
-    Max GLES1 profile version: 1.1
-    Max GLES[23] profile version: 2.0
-OpenGL vendor string: Asahi
-OpenGL renderer string: Apple M1 (G13G B1)
-OpenGL version string: 2.1 Mesa 23.0.0-devel
-OpenGL shading language version string: 1.20
-
-OpenGL ES profile version string: OpenGL ES 2.0 Mesa 23.0.0-devel
-OpenGL ES profile shading language version string: OpenGL ES GLSL ES 1.0.16
-```
-
-## 7) Test with SuperTuxKart
-
-For sound, used USB-C hub => USB3 port => USB wireless dongle => Jabra Link 380 Headset
-
-https://supertuxkart.net/Download / Linux Show / Full game (.tar.xz) ARM 64-bit
-```
-./run-game.sh
-```
-Options / Interface / [X] Display FPS
