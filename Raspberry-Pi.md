@@ -30,12 +30,9 @@ Windows and Linux versions at:
 - https://github.com/wekan/wekan/releases
 
 and also:
-- Linux amd64 https://releases.wekan.team filename wekan-VERSION.zip
+- Linux amd64 https://releases.wekan.team filename wekan-VERSION-amd64.zip
 - Linux arm64 https://releases.wekan.team/raspi3/
 - Linux [s390x](s390x) https://releases.wekan.team/s390x/
-
-Old versions, because there is not build server for ppc64el available anymore:
-- Linux [ppc64el](ppc) https://releases.wekan.team/ppc64le/
 
 ## Related wiki pages
 
