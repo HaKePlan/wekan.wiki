@@ -70,7 +70,7 @@
 
 * [Wekan Markdown](Wekan-Markdown)
 * [Emoji](Emoji)
-* [Mermaid Diagram](Mermaid-Diagram)
+* [Mermaid Diagram](Mermaid-Diagram) DOES NOT WORK ANYMORE
 * [Numbered text](Numbered-text)
 
 # <a name="LoginAuth"></a>Login Auth
