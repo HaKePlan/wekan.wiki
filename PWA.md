@@ -123,7 +123,6 @@ Related, for creating apps to other appstores: https://github.com/wekan/wekan/wi
 
 example.com {
         tls {
-                load /etc/caddy/certs
                 alpn http/1.1
         }
         header /.well-known/* Content-Type application/json
@@ -147,7 +146,6 @@ example.com {
 
 boards.example.com {
         tls {
-                load /etc/caddy/certs
                 alpn http/1.1
         }
         header /.well-known/* Content-Type application/json
