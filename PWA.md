@@ -81,7 +81,9 @@
 
 4. Follow the onscreen instructions to install.
 
-### Fullscreen Android app with Caddy and WeKan Server
+## Fullscreen Android app with Caddy and WeKan Server
+
+Related, for creating apps to other appstores: https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix
 
 1. https://www.pwabuilder.com to create Android app. When creating app, make your own signing key if you don't have one yet. Releasing Android app is at Play Console https://play.google.com/console/ .
 
