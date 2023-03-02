@@ -109,6 +109,8 @@ Related, for creating apps to other appstores: https://github.com/wekan/wekan/wi
 
 10. For figuring out Caddy 2 config, xet7 found related tips from Caddy forum https://caddy.community/t/well-known-file-location/16632/4
 
+`/etc/caddy/Caddyfile`
+
 ```
 # Redirecting http to https
 
