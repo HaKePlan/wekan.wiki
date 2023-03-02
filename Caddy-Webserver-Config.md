@@ -1,3 +1,5 @@
+[Caddy 2 .well-known/assetlinks.json config for WeKan Android Play Store app](../PWA#fullscreen-android-app-with-caddy-and-wekan-server)
+
 ## Caddy 2
 
 Install Caddy 2 stable release: https://caddyserver.com/docs/install#debian-ubuntu-raspbian
