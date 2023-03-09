@@ -108,10 +108,12 @@ I usually run that preconfigured Workbench 3.x
 - Windows: https://www.winuae.net
 - Linux etc: https://fs-uae.net
 
-## Newest Closed Source AmigaOS 3.2 for Classic Amiga 680x0
+## Newest Closed Source AmigaOS 3.2.2 update for Classic Amiga 680x0
 
 Can be bought here:
-https://www.hyperion-entertainment.com/index.php/news/1-latest-news/290-amigaos-42-for-all-classic-amigas-released-and-available 
+- Requires buying 3.2 CD from local Amiga dealer and using key from CD to download update. 
+- https://www.hyperion-entertainment.com/index.php/news/1-latest-news/290-amigaos-42-for-all-classic-amigas-released-and-available
+- https://www.hyperion-entertainment.com/index.php/news
 
 There are:
 - ROM chips for Classic Amiga 680x0 hardware
