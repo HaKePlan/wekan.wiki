@@ -8,8 +8,9 @@ New hardware: A500 Mini http://www.theamigamini.com
 - Note: Keyboard is really small and keys do not work! You plug real USB keyboard to type. This is A500 Mini, like C64 Mini, very small computer. AFAIK there is not yet A500 Maxi where keys work. There is C64 Maxi.
 - A500 mini is based on arm64 CPU and emulator. It has HDMI, USB etc ports, ready installed licensed games, etc. You can add more games as files.
 - Software:
-  - https://www.aminimiga.com
-  - https://github.com/emuchicken/pandory-a500
+  - aminimiga is unofficial 3rd party Amiga distro. It is not from manufacturers of A500 Mini. 
+    - https://www.aminimiga.com
+    - https://github.com/emuchicken/pandory-a500
   - AmiBerry: Amiga emulator distro for Raspberry Pi
     - Try does newest AmiBerry on A500 mini bypass Linux 3.x kernel and access Internet directly like via USB Ethernet dongle, even when there are not drivers compiled into Linux kernel version, some forum post mentioned about that
     - https://blitterstudio.com/amiberry/
