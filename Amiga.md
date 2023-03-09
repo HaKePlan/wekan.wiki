@@ -82,10 +82,15 @@ d) On paid [CrossOver Linux/Mac/CromeOS](https://www.codeweavers.com/):
 > ATTACHMENT: crossover-linux-license.zip
 > (type: application/zip; size: 615)
 
-2. Install IE8 with English etc default settings to WinXP 32bit bottle
+Edit startup script crossover.sh, there add:
+```
+/opt/cxoffice/bin/crossover
+```
+
+2. Install IE8 with English etc default settings to WinXP 32bit bottle. Do not check to install updates. Installers name fields can be left empty, and click next.
 3. Rename IE8 bottle to AmigaForever
-4. Change bottle wine configuration from WinXP to Win10
-5. To same bottle install Amiga Forever (and C64 Forever if you have that).
+4. Change bottle wine configuration from some settings tab from WinXP to Win10
+5. To same bottle install Amiga Forever .msi (and C64 Forever .msi if you have that).
 6. Copy Amiga 4000 PPC template to new name as AmigaOS4
 7. Edit AmigaOS4 PPC settings to boot from external install floppy or .iso from Hyperion Downloads.
 8. Create disk as 4 GB.
