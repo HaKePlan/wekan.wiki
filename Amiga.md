@@ -27,6 +27,7 @@ New hardware: A500 Mini http://www.theamigamini.com
 I currently have:
 - Amiga 500, my first computer from 1989
 - Amiga 1200
+- A500 mini
 
 But my Amiga monitor is small and display flickers (I don't have flicker fixes), and Amiga 1200 power supply is noisy, so I prefer to run Amiga Emulators on Linux.
 
