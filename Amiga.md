@@ -61,7 +61,35 @@ b) With wine: `sudo apt install wine` and `wine AmigaForever.exe`
 
 c) On Linux => [PlayOnLinux](https://www.playonlinux.com/en/) that has IE8 installed in same bottle so that Amiga Forever works => Amiga Forever
 
-d) On paid [CrossOver Linux/Mac/CromeOS](https://www.codeweavers.com/) => Install IE8 => To same bottle install Amiga Forever
+d) On paid [CrossOver Linux/Mac/CromeOS](https://www.codeweavers.com/):
+
+1. If using Qubes OS Standalone Debian PVM, better to install .bin installer, not .deb. At PVM options resize disk for example to 80GB both. If registration does not work, ask from linux-support at crossover dot codeweavers dot com about sending crossover-linux-license.zip , I got there this reply:
+
+> From: CrossOver Linux
+> Hi,
+> Thank you for writing us. If your credentials fail to register crossover, you can try another approach.
+> Completely quit CrossOver Download the license files attached.
+> Once the files are downloaded and unarchived go to the following directory either with terminal
+> or file explorer /opt/cxoffice/etc. Move the license files into that location.
+>
+> Relaunch crossover.
+>
+> If that also fails, try running the following command in terminal : sudo -H /opt/cxoffice/bin/cxregister
+> note with this command you may need a root password.
+> Regards,
+> Codeweavers Support
+>
+> ATTACHMENT: crossover-linux-license.zip
+> (type: application/zip; size: 615)
+
+2. Install IE8 with English etc default settings to WinXP 32bit bottle
+3. Rename IE8 bottle to AmigaForever
+4. Change bottle wine configuration from WinXP to Win10
+5. To same bottle install Amiga Forever (and C64 Forever if you have that).
+6. Copy Amiga 4000 PPC template to new name as AmigaOS4
+7. Edit AmigaOS4 PPC settings to boot from external install floppy or .iso from Hyperion Downloads.
+8. Create disk as 4 GB.
+9. ...
 
 I usually run that preconfigured Workbench 3.x
 
