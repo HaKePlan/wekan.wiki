@@ -15,6 +15,8 @@ New hardware: A500 Mini http://www.theamigamini.com
     - Try does newest AmiBerry on A500 mini bypass Linux 3.x kernel and access Internet directly like via USB Ethernet dongle, even when there are not drivers compiled into Linux kernel version, some forum post mentioned about that
     - https://blitterstudio.com/amiberry/
     - https://github.com/BlitterStudio/amiberry
+  - Linux kernel tree for cross-compiling modules for The A500 Mini
+    - https://github.com/oleavr/rgl-a500-mini-linux-3.10
 - Reviews:
   - In English:
     - https://www.youtube.com/watch?v=YSQetuKeua8 A500 mini is for easy portability with all-in-one package, easier than Raspberry Pi+wires+emulator. That's why this reviewer will sell their Raspberry Pi 400 and only use A500 mini
