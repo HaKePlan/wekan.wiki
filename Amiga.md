@@ -100,11 +100,11 @@ Install IE8 with English etc default settings to WinXP 32bit bottle. Do not chec
 
 ## How to install AmigaOS4 to AmigaForever on Windows or Mac=>Parallels=>Windows
 
-1. In AmigaForever, right clikc copy Amiga 4000 PPC template.
-2. Edit template to new name like AmigaOS4.
+1. In AmigaForever, right click copy Amiga 4000 PPC template.
+2. Rigght click rename template to new name like AmigaOS4.
 2. Note: Do NOT change machine type, like amount of RAM, etc. It works only with original settings of Amiga 4000 PPC, PicassoIV graphics 1024x768, CyberStormPPC, 68040, no JIT, predefined WinUAE 32bit. Some Amiga software is not designed for more amount of RAM. If you change settings, when booting you get red screen of death.
-2. Right click 
-7. Edit AmigaOS4 PPC settings to boot from external install floppy or .iso from Hyperion Downloads.
+2. Right click AmigaOS4 template. At Media tab, create new external .hdf hard disk file size 4000 MB (bigger would not work) to Shared/hdf directory. Add external os4.iso . Add some external Shared directory that is originally empty.
+3.7. Edit AmigaOS4 PPC settings to boot from external install floppy or .iso from Hyperion Downloads.
 8. Create disk as 4 GB.
 9. ...
 
