@@ -100,12 +100,14 @@ Install IE8 with English etc default settings to WinXP 32bit bottle. Do not chec
 
 ## How to install AmigaOS4 to AmigaForever on Windows or Mac=>Parallels=>Windows
 
-Note: Emulating AmigaOS only works with AmigaForever Amiga 4000 PPC. I did not get FS-UAE working, it does not have necessary PicassoIV, CyberStormPPC and other compatibility add-ons that AmigaForever has.
+Installing and testing what works and what does not did take 2 days from me. With below info, it will be less of trial and error for you.
+
+Note: Emulating AmigaOS only works with AmigaForeverAmiga 4000 PPC. I did not get FS-UAE working, it does not have necessary PicassoIV, CyberStormPPC and other compatibility add-ons that AmigaForever has.
 
 1. In AmigaForever, right click copy Amiga 4000 PPC template.
 2. Rigght click rename template to new name like AmigaOS4.
 2. Note: Do NOT change machine type, like amount of RAM, etc. It works only with original settings of Amiga 4000 PPC, PicassoIV graphics 1024x768, CyberStormPPC, 68040, no JIT, predefined WinUAE 32bit. Some Amiga software is not designed for more amount of RAM. If you change settings, when booting you get red screen of death.
-2. Right click AmigaOS4 template. At Media tab, create for DH0: new external .hdf hard disk file size 4000 MB (bigger would not work) to Shared/hdf directory. Add to CD0: external ClassicInstall-53.71.iso . Add to DH1: some external Shared directory that is originally empty, like C:/Users/Public/Documents/Amiga Files/Shared/AmigaOS4
+2. Right click AmigaOS4 template. At Media tab, create for DH0: new external .hdf hard disk file size 4000 MB (bigger would not work) to Shared/hdf directory. Add to CD0: external ClassicInstall-53.71.iso . Add to DH1: some external Shared directory that is originally empty, like C:\Users\Public\Documents\Amiga Files\Shared\AmigaOS4
 3. Play AmigaOS4 template, it boots from ClassicInstall-53.71.iso
 4. Edit harddisk: Use cyberstormppc.device, Add l:SmartFilesystem, change type as SFS and add that SFS type number that is in ClassicBootGuide.PDF file that is in same .lha file where ClassicInstall-53.71.iso was. Save to disk, and let it reboot.
 5. Change keyboard, language, time zone.
