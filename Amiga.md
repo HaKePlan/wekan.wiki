@@ -60,12 +60,12 @@ It is cheap, and includes many versions of original Amiga OS to version 3.1, etc
 
 Cloanto's Amiga Forever has .msi installer, and it can also create .iso for use at other Amiga emulators. Amiga Forever can be used these ways:
 
-## Works
+## Where AmigaForever Works
 
-- Works: Installed to PC that has Win11 or Win10
-- Works: On Mac (tested on M1 Air, macOS Ventura) => Parallels => Win11 arm64 (amd64 software also works). 
+- Works: Installed to PC that has Win11 or Win10. But Windows laptops are noisy, AmigaForever/AmigaOS keeps fans running full speed.
+- Works: On Mac (tested on M1 Air, macOS Ventura) => Parallels => Win11 arm64 (amd64 software also works). M1 Air is silent.
 
-## Not working: Wine/PlayOnLinux/CrossOverMac/CrossOverLinux
+## Where AmigaForever is NOT working: Wine/PlayOnLinux/CrossOverMac/CrossOverLinux
 
 - Not working: With wine: `sudo apt install wine` and `wine AmigaForever.exe`. Would require installing IE8, not tried.
 - Not working: on on Linux => [PlayOnLinux](https://www.playonlinux.com/en/) that has IE8 installed in same bottle so that Amiga Forever can be => Amiga Forever. AmigaForever starts, but display flickers too much or is blank when AmigaOS4 is running. 
