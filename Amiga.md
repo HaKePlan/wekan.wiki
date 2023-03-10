@@ -100,6 +100,8 @@ Install IE8 with English etc default settings to WinXP 32bit bottle. Do not chec
 
 ## How to install AmigaOS4 to AmigaForever on Windows or Mac=>Parallels=>Windows
 
+<img src="https://wekan.github.io/amigaos4/Lunduke-Locals-AmigaOS4.png" width="100%" alt="AmigaOS 4" />
+
 Installing and testing what works and what does not did take 2 days from me. With below info, it will be less of trial and error for you.
 
 After each big install or update step, I did copy amigaos4.hdf to backup files number like 01-amigaos4-after-install.hdf, 02-amigaos4-after-update1.hdf, etc. Because if I mess up some step, I can go back to previous step. My goal was working .hdf where everything is installed. Each install step can take time, with many reboots of AmigaOS4.
@@ -125,6 +127,7 @@ Note: Emulating AmigaOS only works with AmigaForeverAmiga 4000 PPC. I did not ge
 10. At AmigaOS4, install from directories 1, 2, 3 in that order those updates, and after each update and reboot run that fixfonts command if it recommends, write it down and remember to run it after each reboot.
 11. At bottom of AmigaForever window, insert ClassicInstall-53.71.iso . Install Extras software, if you like some.
 12. From https://www.ibrowse-dev.net download and install newest AmiSSL PPC and MUI, and reboot. AmigaForever includes older IBrowse webbrowser, so you can use that if you like, I did buy newest version. Other webbrowsers do not work well, they are not usable: OWB does not work with SSL, NetSurf is too slow, Odyssey from os4depot does not have enough RAM to start (AmigaForever Amiga 4000 PPC emulation does not work with more RAM or different settings).
+13. I download and installed shareware image etc datatypes from https://www.warpdt.co.uk/download.php and will later buy them, because I like viewing PNG, WebP etc with webbrowser etc.
 
 ## Other Amiga Emulators
 
