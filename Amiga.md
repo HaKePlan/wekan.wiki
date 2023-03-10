@@ -100,15 +100,25 @@ Install IE8 with English etc default settings to WinXP 32bit bottle. Do not chec
 
 ## How to install AmigaOS4 to AmigaForever on Windows or Mac=>Parallels=>Windows
 
+Note: Emulating AmigaOS only works with AmigaForever Amiga 4000 PPC. I did not get FS-UAE working, it does not have necessary PicassoIV, CyberStormPPC and other compatibility add-ons that AmigaForever has.
+
 1. In AmigaForever, right click copy Amiga 4000 PPC template.
 2. Rigght click rename template to new name like AmigaOS4.
 2. Note: Do NOT change machine type, like amount of RAM, etc. It works only with original settings of Amiga 4000 PPC, PicassoIV graphics 1024x768, CyberStormPPC, 68040, no JIT, predefined WinUAE 32bit. Some Amiga software is not designed for more amount of RAM. If you change settings, when booting you get red screen of death.
-2. Right click AmigaOS4 template. At Media tab, create new external .hdf hard disk file size 4000 MB (bigger would not work) to Shared/hdf directory. Add external os4.iso . Add some external Shared directory that is originally empty.
-3.7. Edit AmigaOS4 PPC settings to boot from external install floppy or .iso from Hyperion Downloads.
-8. Create disk as 4 GB.
-9. ...
-
-I usually run that preconfigured Workbench 3.x
+2. Right click AmigaOS4 template. At Media tab, create for DH0: new external .hdf hard disk file size 4000 MB (bigger would not work) to Shared/hdf directory. Add to CD0: external ClassicInstall-53.71.iso . Add to DH1: some external Shared directory that is originally empty, like C:/Users/Public/Documents/Amiga Files/Shared/AmigaOS4
+3. Play AmigaOS4 template, it boots from ClassicInstall-53.71.iso
+4. Edit harddisk: Use cyberstormppc.device, Add l:SmartFilesystem, change type as SFS and add that SFS type number that is in ClassicBootGuide.PDF file that is in same .lha file where ClassicInstall-53.71.iso was. Save to disk, and let it reboot.
+5. Change keyboard, language, time zone.
+6. Start install. Quick Format disk, disk name for example OS4 . Select PicassoIV graphics card. Keep floppy fix. Do not install IDEFix.
+7. At Windows, install 7zip , it is faster and more reliable for unarhiving .lha files that Amiga unarchivers.
+8. To Shared directory at Windows side, download with Firefox/Chrome to different directories 1, 2, 3:
+- To directory 1: AmigaOS 4.1 Final Edition Update 1
+- To directory 2: AmigaOS 4.1 Final Edition Update 2
+- To directory 3: AmigaOS 4.1 Final Edition Update 2 Hotfix
+9. Extract those .lha files in their directories 1, 2, 3
+10. At AmigaOS4, install from directories 1, 2, 3 in that order those updates, and after each update and reboot run that fixfonts command if it recommends, write it down and remember to run it after each reboot.
+11. At bottom of AmigaForever window, insert ClassicInstall-53.71.iso . Install Extras software, if you like some.
+12. From https://www.ibrowse-dev.net download and install newest AmiSSL PPC and MUI, and reboot. AmigaForever includes older IBrowse webbrowser, so you can use that if you like, I did buy newest version. Other webbrowsers do not work well, they are not usable: OWB does not work with SSL, NetSurf is too slow, Odyssey from os4depot does not have enough RAM to start (AmigaForever Amiga 4000 PPC emulation does not work with more RAM or different settings).
 
 ## Other Amiga Emulators
 
