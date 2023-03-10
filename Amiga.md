@@ -63,7 +63,7 @@ Cloanto's Amiga Forever has .msi installer, and it can also create .iso for use 
 ## Where AmigaForever Works
 
 - Works: Installed to PC that has Win11 or Win10. But Windows laptops are noisy, AmigaForever/AmigaOS keeps fans running full speed.
-- Works: On Mac (tested on M1 Air, macOS Ventura) => Parallels => Win11 arm64 (amd64 software also works). M1 Air is silent.
+- Works: On Mac (tested on M1 Air, macOS Ventura) => Parallels => Win11 arm64 where also amd64 software AmigaForever10.msi also works). M1 Air is silent.
 
 ## Where AmigaForever is NOT working: Wine/PlayOnLinux/CrossOverMac/CrossOverLinux
 
