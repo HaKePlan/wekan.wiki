@@ -50,25 +50,27 @@ More AROS distros here:
 
 - https://github.com/wekan/wekan/wiki/Friend
 
-## Emulating Original Amiga Closed Source OS: Amiga Forever
+## Emulating Original Amiga Closed Source OS: Amiga Forever, and where it works
 
 For Amiga: https://www.amigaforever.com
 
 For C64: https://www.c64forever.com
 
-It is cheap, and includes many versions of original Amiga OS to version 3.x, etc.
+It is cheap, and includes many versions of original Amiga OS to version 3.1, etc. 
 
 Cloanto's Amiga Forever has .msi installer, and it can also create .iso for use at other Amiga emulators. Amiga Forever can be used these ways:
 
-a) Installed to Win11
+## Works
 
-b) With wine: `sudo apt install wine` and `wine AmigaForever.exe`
+- Works: Installed to PC that has Win11 or Win10
+- Works: On Mac (tested on M1 Air, macOS Ventura) => Parallels => Win11 arm64 (amd64 software also works). 
 
-c) On Linux => [PlayOnLinux](https://www.playonlinux.com/en/) that has IE8 installed in same bottle so that Amiga Forever works => Amiga Forever
+## Not working: Wine/PlayOnLinux/CrossOverMac/CrossOverLinux
 
-d) On paid [CrossOver Linux/Mac/CromeOS](https://www.codeweavers.com/):
-
-1. If using Qubes OS Standalone Debian PVM, better to install .bin installer, not .deb. At PVM options resize disk for example to 80GB both. If registration does not work, ask from linux-support at crossover dot codeweavers dot com about sending crossover-linux-license.zip , I got there this reply:
+- Not working: With wine: `sudo apt install wine` and `wine AmigaForever.exe`. Would require installing IE8, not tried.
+- Not working: on on Linux => [PlayOnLinux](https://www.playonlinux.com/en/) that has IE8 installed in same bottle so that Amiga Forever can be => Amiga Forever. AmigaForever starts, but display flickers too much or is blank when AmigaOS4 is running. 
+- Not working: [CrossOver Linux/Mac/CromeOS](https://www.codeweavers.com/). Tested CrossOver Mac. Display flickers or is blank when AmigaOS running.
+- Not working: Qubes OS Standalone Debian PVM better to install .bin installer, not .deb. At PVM options resize disk for example to 80GB both. If registration does not work, ask from linux-support at crossover dot codeweavers dot com about sending crossover-linux-license.zip , I got there this reply:
 
 > From: CrossOver Linux
 > Hi,
@@ -91,12 +93,17 @@ Edit startup script crossover.sh, there add:
 ```
 /opt/cxoffice/bin/crossover
 ```
-
-2. Install IE8 with English etc default settings to WinXP 32bit bottle. Do not check to install updates. Installers name fields can be left empty, and click next.
+Install IE8 with English etc default settings to WinXP 32bit bottle. Do not check to install updates. Installers name fields can be left empty, and click next.
 3. Rename IE8 bottle to AmigaForever
 4. Change bottle wine configuration from some settings tab from WinXP to Win10
 5. To same bottle install Amiga Forever .msi (and C64 Forever .msi if you have that).
-6. Copy Amiga 4000 PPC template to new name as AmigaOS4
+
+## How to install AmigaOS4 to AmigaForever on Windows or Mac=>Parallels=>Windows
+
+1. In AmigaForever, right clikc copy Amiga 4000 PPC template.
+2. Edit template to new name like AmigaOS4.
+2. Note: Do NOT change machine type, like amount of RAM, etc. It works only with original settings of Amiga 4000 PPC, PicassoIV graphics 1024x768, CyberStormPPC, 68040, no JIT, predefined WinUAE 32bit. Some Amiga software is not designed for more amount of RAM. If you change settings, when booting you get red screen of death.
+2. Right click 
 7. Edit AmigaOS4 PPC settings to boot from external install floppy or .iso from Hyperion Downloads.
 8. Create disk as 4 GB.
 9. ...
