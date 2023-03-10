@@ -102,6 +102,10 @@ Install IE8 with English etc default settings to WinXP 32bit bottle. Do not chec
 
 Installing and testing what works and what does not did take 2 days from me. With below info, it will be less of trial and error for you.
 
+After each big install or update step, I did copy amigaos4.hdf to backup files number like 01-amigaos4-after-install.hdf, 02-amigaos4-after-update1.hdf, etc. Because if I mess up some step, I can go back to previous step. My goal was working .hdf where everything is installed. Each install step can take time, with many reboots of AmigaOS4.
+
+When AmigaOS4 is running, you can window bigger or smaller by dragging from AmigaForever window bottom right corner.
+
 Note: Emulating AmigaOS only works with AmigaForeverAmiga 4000 PPC. I did not get FS-UAE working, it does not have necessary PicassoIV, CyberStormPPC and other compatibility add-ons that AmigaForever has.
 
 1. In AmigaForever, right click copy Amiga 4000 PPC template.
