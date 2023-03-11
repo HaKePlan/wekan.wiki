@@ -72,3 +72,7 @@
   - https://github.com/gabe-on-github/tui-week
   - Fork https://github.com/xet7/tui-week
 
+## SQLite
+
+- BeeBase
+  - https://beebase.sourceforge.io/index.php
