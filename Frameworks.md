@@ -45,6 +45,12 @@
   - Repo https://github.com/azac/cobol-on-wheelchair
   - Fork https://github.com/xet7/cobol-on-wheelchair
 
+## WASM
+
+- Awesome WASM langs
+  - Repo https://github.com/appcypher/awesome-wasm-langs
+  - Fork https://github.com/xet7/awesome-wasm-langs
+
 ## Transpilers 
 
 - Wax: A tiny programming language that transpiles to C, C++, Java, TypeScript, Python, C#, Swift, Lua and WebAssembly 🚀
