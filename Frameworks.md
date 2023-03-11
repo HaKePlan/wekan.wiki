@@ -47,6 +47,9 @@
 - Sh.inatra: CGI shell script framework looks like sinatra
   - Repo https://github.com/emasaka/sh.inatra
   - Fork https://github.com/xet7/sh.inatra
+- Bash on Balls
+  - Repo https://github.com/jneen/balls
+  - Fork https://github.com/xet7/balls
 
 ## C
 
