@@ -1,0 +1,56 @@
+## Ruby
+
+- Ruby on Rails
+  - MIT license
+  - Website https://rubyonrails.org
+  - Repo https://github.com/rails/rails
+
+## Rust
+
+- Rust on Nails
+  - MIT license
+  - Website https://rust-on-nails.com
+  - Repo https://github.com/purton-tech/rust-on-nails
+  - Fork https://github.com/xet7/rust-on-nails
+- Rust serverless runtime
+  - https://github.com/tbillington/rust_serverless_runtime
+  - Fork https://github.com/xet7/rust_serverless_runtime
+
+## DOS and Bash
+
+- DOS on Dope
+  - License not found yet
+  - Website https://secretgeek.net/dod_intro
+  - Repo https://github.com/secretGeek/dod
+  - Fork https://github.com/xet7/dod
+- Cobol on Wheelchair
+  - Repo https://github.com/azac/cobol-on-wheelchair
+  - Fork https://github.com/xet7/cobol-on-wheelchair
+- Batch to bat and bash
+  - Repo https://github.com/batsh-dev-team/Batsh
+  - Fork https://github.com/batsh-dev-team/Batsh
+- Bash http server
+  - Repo https://github.com/emasaka/httpd.bash
+  - Fork https://github.com/xet7/httpd.bash
+- Lunatic
+  
+  - Fork https://github.com/xet7/lunatic
+
+## C
+
+- Checked C
+  - Repo https://github.com/microsoft/checkedc
+  - Fork https://github.com/xet7/checkedc
+
+## Transpilers 
+
+- Wax: A tiny programming language that transpiles to C, C++, Java, TypeScript, Python, C#, Swift, Lua and WebAssembly 🚀
+  - Repo https://github.com/LingDong-/wax
+  - Fork https://github.com/xet7/wax
+
+## TUI
+
+- TUI Week
+  - https://github.com/gabe-on-github/tui-week
+  - Fork https://github.com/xet7/tui-week
+
