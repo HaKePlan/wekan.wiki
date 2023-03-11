@@ -15,6 +15,9 @@
 - Rust serverless runtime
   - https://github.com/tbillington/rust_serverless_runtime
   - Fork https://github.com/xet7/rust_serverless_runtime
+- Lunatic
+  - https://github.com/lunatic-solutions/lunatic
+  - Fork https://github.com/xet7/lunatic
 
 ## DOS and Bash
 
@@ -23,24 +26,24 @@
   - Website https://secretgeek.net/dod_intro
   - Repo https://github.com/secretGeek/dod
   - Fork https://github.com/xet7/dod
-- Cobol on Wheelchair
-  - Repo https://github.com/azac/cobol-on-wheelchair
-  - Fork https://github.com/xet7/cobol-on-wheelchair
 - Batch to bat and bash
   - Repo https://github.com/batsh-dev-team/Batsh
   - Fork https://github.com/batsh-dev-team/Batsh
 - Bash http server
   - Repo https://github.com/emasaka/httpd.bash
   - Fork https://github.com/xet7/httpd.bash
-- Lunatic
-  
-  - Fork https://github.com/xet7/lunatic
 
 ## C
 
 - Checked C
   - Repo https://github.com/microsoft/checkedc
   - Fork https://github.com/xet7/checkedc
+
+## Cobol
+
+- Cobol on Wheelchair
+  - Repo https://github.com/azac/cobol-on-wheelchair
+  - Fork https://github.com/xet7/cobol-on-wheelchair
 
 ## Transpilers 
 
