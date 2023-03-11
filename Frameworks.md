@@ -1,5 +1,8 @@
 ## Basic
 
+- fbasic
+  - Repo https://github.com/TheGeekOnSkates/fbasic
+  - Fork https://github.com/xet7/fbasic
 - wwwbasic
   - Repo https://github.com/google/wwwbasic
   - Fork https://github.com/xet7/wwwbasic 
