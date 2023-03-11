@@ -41,6 +41,12 @@
 - Bash http server
   - Repo https://github.com/emasaka/httpd.bash
   - Fork https://github.com/xet7/httpd.bash
+- Shails: Bash on Rails
+  - Repo https://github.com/emasaka/shails
+  - Fork https://github.com/xet7/shails
+- Sh.inatra: CGI shell script framework looks like sinatra
+  - Repo https://github.com/emasaka/sh.inatra
+  - Fork https://github.com/xet7/sh.inatra
 
 ## C
 
