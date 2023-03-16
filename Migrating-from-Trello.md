@@ -1,3 +1,5 @@
+[Importing attachments from Trello](https://github.com/wekan/wekan/tree/master/trello)
+
 If you're already a Trello user, migrating to Wekan is easy:
 
 1. install Wekan
