@@ -26,8 +26,13 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ kinetic-backports main multiverse 
 
 ## 2) Install dependencies
 
-Mesa code is from https://gitlab.freedesktop.org/asahi/mesa/-/tree/asahi/oq
+> Old Mesa code is from https://gitlab.freedesktop.org/asahi/mesa/-/tree/asahi/oq and
+> https://gitlab.freedesktop.org/asahi/mesa/-/archive/asahi/oq/mesa-asahi-oq.tar.gz
+> tar -xzvf mesa-asahi-oq.tar.gz
+> cd mesa-asahi-oq
 
+
+Below building newest from official repo:
 ```
 sudo apt update
 
@@ -35,11 +40,9 @@ sudo apt -y build-dep mesa
 
 sudo apt -y install linux-edge-asahi build-essential wget meson ninja-build mesa-utils
 
-wget https://gitlab.freedesktop.org/asahi/mesa/-/archive/asahi/oq/mesa-asahi-oq.tar.gz
+git clone --depth 1 --branch main https://gitlab.freedesktop.org/asahi/mesa/mesa.git
 
-tar -xzvf mesa-asahi-oq.tar.gz
-
-cd mesa-asahi-oq
+cd mesa
 
 mkdir build
 ```
