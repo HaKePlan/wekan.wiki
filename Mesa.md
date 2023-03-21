@@ -26,12 +26,6 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ kinetic-backports main multiverse 
 
 ## 2) Install dependencies
 
-> Old Mesa code is from https://gitlab.freedesktop.org/asahi/mesa/-/tree/asahi/oq and
-> https://gitlab.freedesktop.org/asahi/mesa/-/archive/asahi/oq/mesa-asahi-oq.tar.gz
-> tar -xzvf mesa-asahi-oq.tar.gz
-> cd mesa-asahi-oq
-
-
 Below building newest from official repo:
 ```
 sudo apt update
@@ -69,6 +63,16 @@ sudo reboot
 
 ## 5) Test with glxgears
 
+2023-03-21
+```
+$ glxgears
+7208 frames in 5.0 seconds = 1441.540 FPS
+7564 frames in 5.0 seconds = 1512.677 FPS
+7339 frames in 5.0 seconds = 1467.652 FPS
+7567 frames in 5.0 seconds = 1513.253 FPS
+```
+
+2023-02-15
 ```
 $ glxgears
 Running synchronized to the vertical refresh.  The framerate should be
@@ -78,6 +82,52 @@ approximately the same as the monitor refresh rate.
 
 ## 6) Test with glxinfo -B
 
+2023-03-21
+```
+$ glxinfo -B
+name of display: :0
+display: :0  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: Mesa (0xffffffff)
+    Device: llvmpipe (LLVM 15.0.6, 128 bits) (0xffffffff)
+    Version: 23.1.0
+    Accelerated: no
+    Video memory: 15701MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.5
+    Max compat profile version: 4.5
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 63 MB, largest block: 63 MB
+    VBO free aux. memory - total: 12615 MB, largest block: 12615 MB
+    Texture free memory - total: 63 MB, largest block: 63 MB
+    Texture free aux. memory - total: 12615 MB, largest block: 12615 MB
+    Renderbuffer free memory - total: 63 MB, largest block: 63 MB
+    Renderbuffer free aux. memory - total: 12615 MB, largest block: 12615 MB
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 4294836239 MB
+    Total available memory: 4294851940 MB
+    Currently available dedicated video memory: 63 MB
+OpenGL vendor string: Mesa
+OpenGL renderer string: llvmpipe (LLVM 15.0.6, 128 bits)
+OpenGL core profile version string: 4.5 (Core Profile) Mesa 23.1.0-devel (git-92ea49edcb)
+OpenGL core profile shading language version string: 4.50
+OpenGL core profile context flags: (none)
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 4.5 (Compatibility Profile) Mesa 23.1.0-devel (git-92ea49edcb)
+OpenGL shading language version string: 4.50
+OpenGL context flags: (none)
+OpenGL profile mask: compatibility profile
+
+OpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.1.0-devel (git-92ea49edcb)
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+```
+
+2023-02-15
 ```
 $ glxinfo -B
 name of display: :0
@@ -113,3 +163,13 @@ https://supertuxkart.net/Download / Linux Show / Full game (.tar.xz) ARM 64-bit
 ./run-game.sh
 ```
 Options / Interface / [X] Display FPS
+
+
+----
+
+# OLD:
+
+> Old Mesa code is from https://gitlab.freedesktop.org/asahi/mesa/-/tree/asahi/oq and
+> https://gitlab.freedesktop.org/asahi/mesa/-/archive/asahi/oq/mesa-asahi-oq.tar.gz
+> tar -xzvf mesa-asahi-oq.tar.gz
+> cd mesa-asahi-oq
