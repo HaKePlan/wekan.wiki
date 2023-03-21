@@ -9,6 +9,7 @@ https://asahilinux.org/2023/03/road-to-vulkan/
 https://asahilinux.org/2022/12/gpu-drivers-now-in-asahi-linux/
 
 NOTE: Maybe this is not needed, if there is PPA or already installed here?
+- https://github.com/AsahiLinux/docs/issues/60
 - https://github.com/tobhe/ubuntu-asahi/issues/3
 - https://launchpad.net/~tobhe/+archive/ubuntu/asahi
 
