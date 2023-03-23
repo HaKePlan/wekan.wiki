@@ -25,7 +25,7 @@ Reorder with drag drop:
 
 - Swimlanes
 - Lists
-- MiniCards (MiniCard is card, that is not click opened to view card contents)
-- Checklists
-- Checklist Items
+- MiniCards. MiniCard is card, that is not click opened to view card contents.
+- Opened Card: Checklists
+- Opened Card: Checklist Items
 
