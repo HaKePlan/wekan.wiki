@@ -1,3 +1,7 @@
+## Roles
+
+It depends on role of user what drag drop is allowed https://github.com/wekan/wekan/wiki/REST-API-Role
+
 ## Mobile Drag Drop
 
 1. Click `Drag Handle Enabled/Disabled` button to enable drag handles
