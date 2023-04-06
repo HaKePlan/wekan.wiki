@@ -111,6 +111,7 @@
 * [Time Tracking](Time-Tracking)
 * [Gantt Chart](Gantt)
 * [Due Date](Due-Date)
+* [Day of week start](Day-of-week-start)
 
 # <a name="Features"></a>Features
 
