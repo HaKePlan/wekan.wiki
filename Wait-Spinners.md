@@ -44,7 +44,7 @@ sudo snap set wekan-gantt-gpl wait-spinner='Bounce'
 
 # Non-English Translations, done at web only
 
-https://transifex.com/wekan/wekan
+https://app.transifex.com/wekan/
 
 # Original English source
 

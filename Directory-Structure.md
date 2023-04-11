@@ -161,7 +161,7 @@ Other files:
   * **[.meteor](https://github.com/wekan/wekan/tree/master/.meteor)**;
 * Translation:
   * **[i18n](https://github.com/wekan/wekan/tree/master/i18n)** directory has one .json file for each supported language
-  * **[.tx](https://github.com/wekan/wekan/tree/master/.tx)**: configuration for [Transifex](https://www.transifex.com/) tool used to manage translation;
+  * **[.tx](https://github.com/wekan/wekan/tree/master/.tx)**: configuration for [Transifex](https://app.transifex.com/wekan/) tool used to manage translation;
 * Text editors:
   * **[.vscode](https://github.com/wekan/wekan/tree/master/.vscode)**: [Visual Studio Code Editor](https://code.visualstudio.com/docs/getstarted/settings);
   * **[.editorconfig](https://github.com/wekan/wekan/tree/master/.editorconfig)**: [EditorConfig](http://EditorConfig.org) provides consistent coding styles between different editors and IDEs;

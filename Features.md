@@ -178,7 +178,7 @@ ElasticSearch / Kibana (ELK)](https://github.com/wekan/wekan-logstash)
 
 ## Translations
 
-* [Translate Wekan at Transifex](https://www.transifex.com/wekan/wekan/)
+* [Translate Wekan at Transifex](https://app.transifex.com/wekan/)
 
 ![Wekan translations screenshot](https://wekan.github.io/screenshot-change-language.png)
 

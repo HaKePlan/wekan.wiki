@@ -36,7 +36,7 @@ GitHub Username | Feature | Status | Sponsor
 [xet7](https://github.com/xet7) | [Wekan <=> MongoDB <=> ToroDB => MySQL read-only mirroring](https://github.com/torodb/stampede/issues/203) | Not started yet. There is [PosgreSQL version](https://github.com/wekan/wekan-postgresql) already. |
 [xet7](https://github.com/xet7) | Update wiki to have newest Features, Integrations, Team etc info | Not started yet. |
 [xet7](https://github.com/xet7) | [Copy URL of card](https://github.com/wekan/wekan/issues/1188) | At Sandstorm: Not started yet. |
-[xet7](https://github.com/xet7) | A bot that responds to translation pull requests with link to [translations at Transifex](https://www.transifex.com/wekan/wekan), etc documentation. Also other maintainer routine tasks. | Not started yet. |
+[xet7](https://github.com/xet7) | A bot that responds to translation pull requests with link to [translations at Transifex](https://app.transifex.com/wekan/), etc documentation. Also other maintainer routine tasks. | Not started yet. |
 
 Also see [other bounties at Bountysource](https://www.bountysource.com/teams/wekan)
 

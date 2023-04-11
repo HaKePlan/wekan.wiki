@@ -17,7 +17,7 @@ that by providing one-click installation on various platforms.
 
 - Wekan is used in [most countries of the world](https://snapcraft.io/wekan).
 - Wekan largest user has 13k users using Wekan in their company.
-- Wekan has been [translated](https://transifex.com/wekan/wekan) to about 50 languages.
+- Wekan has been [translated](https://app.transifex.com/wekan/) to about 50 languages.
 - [Features](Features): Wekan has real-time user interface.
 - [Platforms](Platforms): Wekan supports many platforms.
   Wekan is critical part of new platforms Wekan is currently being integrated to.

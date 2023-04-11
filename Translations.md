@@ -2,7 +2,7 @@
 
 You are encouraged to translate (or improve the translation of) Wekan in your
 locale language. For that purpose we rely on
-[Transifex](https://www.transifex.com/projects/p/wekan). So the first step is to
+[Transifex](https://app.transifex.com/wekan/). So the first step is to
 create a Transifex account if you don’t have one already. You can then send a
 request to join one of the translation teams. If there we will create a new one.
 
