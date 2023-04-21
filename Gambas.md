@@ -8,6 +8,10 @@ https://gambas.sourceforge.net
 
 https://gambaswiki.org/wiki/install?nh&l=en
 
+## Related links, code and install info
+
+https://github.com/wekan/hx/tree/main/prototypes/ui/gambas
+
 ## Compiling for Ubuntu
 
 Change to root during installing packages:
