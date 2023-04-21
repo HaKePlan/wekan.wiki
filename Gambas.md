@@ -4,6 +4,12 @@ Tested on Ubuntu 22.10 Asahi on M1 Air.
 
 https://gambas.sourceforge.net
 
+## Compiling for other distros
+
+https://gambaswiki.org/wiki/install?nh&l=en
+
+## Compiling for Debian/Ubuntu
+
 Change to root during installing packages:
 ```
 sudo su
