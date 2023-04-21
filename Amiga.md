@@ -195,6 +195,7 @@ Old Amiga 680x0 software:
     - https://web.archive.org/web/20220512042131/https://lunduke.substack.com/p/turbo-rascal-pascal-compiler-and?s=r
   - Lazarus/FreePascal
     - Other platforms
+      - CrossCompiling https://github.com/LongDirtyAnimAlf/fpcupdeluxe/releases
       - https://www.lazarus-ide.org
       - https://www.freepascal.org
       - https://wiki.freepascal.org 
