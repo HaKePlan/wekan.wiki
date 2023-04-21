@@ -8,7 +8,7 @@ https://gambas.sourceforge.net
 
 https://gambaswiki.org/wiki/install?nh&l=en
 
-## Compiling for Debian/Ubuntu
+## Compiling for Ubuntu
 
 Change to root during installing packages:
 ```
