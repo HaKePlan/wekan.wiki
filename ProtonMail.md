@@ -79,7 +79,7 @@ yarn install
 
 15. Run web clients by running proton-<package-name> . Example: proton mail web client
 ```
-yarn workspace proton-mail start
+NODE_ENV=development yarn workspace proton-mail start
 ```
 
 16. Login with your ProtonMail username, password, 2FA etc with webbrowser at: http://localhost:8080/
