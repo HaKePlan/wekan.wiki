@@ -16,12 +16,27 @@ install Wekan on your own computer or server. In fact we encourage you to do
 that by providing one-click installation on various platforms.
 
 - Wekan is used in [most countries of the world](https://snapcraft.io/wekan).
-- Wekan largest user has 13k users using Wekan in their company.
-- Wekan has been [translated](https://app.transifex.com/wekan/) to about 50 languages.
+- Wekan largest user has 30k users using Wekan in their company.
+- Wekan has been [translated](https://app.transifex.com/wekan/) to about 70+ languages.
 - [Features](Features): Wekan has real-time user interface.
 - [Platforms](Platforms): Wekan supports many platforms.
   Wekan is critical part of new platforms Wekan is currently being integrated to.
 - [Integrations](Integrations): Current possible integrations and future plans.
+
+## About niche of WeKan
+
+It's a very specific niche, with limited amount competitors, with all of this applied combined:
+
+- Kanban with very many features, polish and usability
+- Permissive MIT license (if some other changes to GPL, Open Core, has https://sso.tax , is propietary etc, it's not in same niche anymore)
+- Self-hosted (or SaaS)
+- All code and docs Open Source
+- Available for many OS and CPU platforms
+- Translated to 70+ languages
+- Has optional affordable Commercial Support for Features/Fixes/Support available https://wekan.team/commercial-support/ that funds development of WeKan
+- Is actively maintained with major features and fixes being added
+- Does not include any enabled telemetry or externally loaded dependencies by default, it does not ping home. Only Snap platform has number of servers per country counted by Canonical that provides Snap store https://snapcraft.io/wekan , not any more specific details.
+- Alternative to Enterprise software that can cost 500k euro per year
 
 ## Requirements
 
