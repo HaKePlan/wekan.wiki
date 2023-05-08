@@ -31,7 +31,7 @@ It's a very specific niche, with limited amount competitors, with all of this ap
 - Permissive MIT license (if some other changes to GPL, Open Core, has https://sso.tax , is propietary etc, it's not in same niche anymore)
 - Self-hosted (or SaaS)
 - All code https://github.com/wekan/wekan and docs https://github.com/wekan/wekan/wiki Open Source
-- Available for many OS and CPU platforms, listed at download/install secrion of https://wekan.github.io
+- Available for many OS and CPU platforms, listed at download/install section of https://wekan.github.io
 - Translated to 70+ languages at https://app.transifex.com/wekan
 - Has optional affordable Commercial Support for Features/Fixes/Support/Hosting available https://wekan.team/commercial-support/ that funds development of WeKan. Commercial Support provides private support chat with maintainer of WeKan.
 - Is actively maintained with major features and fixes being added
