@@ -31,7 +31,7 @@ volta install node@18
 npm -g install yarn
 ```
 
-8. At https://crowdin.com/project/protonmail/fi Click: 1 Mail / Proton Mail Web Application.xcliff / [...] / Download. It downloads `webapp.xcliff` file, save it to `~/repos/`, convert it to JSON with newest translation converter https://github.com/ProtonMail/WebClients/issues/285#issuecomment-1422801160
+8. At https://crowdin.com/project/protonmail/fi Click: 1 Mail / Proton Mail Web Application / File / **Download**. Note: **Click Download. Do NOT click Export XLIFF !!!** It downloads `webapp.xcliff` file, save it to `~/repos/`, convert it to JSON with newest translation converter https://github.com/ProtonMail/WebClients/issues/285#issuecomment-1422801160
 ```
 git clone https://github.com/dhoko/xliff-to-JSON-ttag
 
