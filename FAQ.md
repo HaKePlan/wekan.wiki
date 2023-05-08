@@ -30,10 +30,10 @@ It's a very specific niche, with limited amount competitors, with all of this ap
 - Kanban with very many features, polish and usability
 - Permissive MIT license (if some other changes to GPL, Open Core, has https://sso.tax , is propietary etc, it's not in same niche anymore)
 - Self-hosted (or SaaS)
-- All code and docs Open Source
-- Available for many OS and CPU platforms
-- Translated to 70+ languages
-- Has optional affordable Commercial Support for Features/Fixes/Support available https://wekan.team/commercial-support/ that funds development of WeKan
+- All code https://github.com/wekan/wekan and docs https://github.com/wekan/wekan/wiki Open Source
+- Available for many OS and CPU platforms, listed at download/install secrion of https://wekan.github.io
+- Translated to 70+ languages at https://app.transifex.com/wekan
+- Has optional affordable Commercial Support for Features/Fixes/Support/Hosting available https://wekan.team/commercial-support/ that funds development of WeKan. Commercial Support provides private support chat with maintainer of WeKan.
 - Is actively maintained with major features and fixes being added
 - Does not include any enabled telemetry or externally loaded dependencies by default, it does not ping home. Only Snap platform has number of servers per country counted by Canonical that provides Snap store https://snapcraft.io/wekan , not any more specific details.
 - Alternative to Enterprise software that can cost 500k euro per year
