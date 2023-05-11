@@ -44,7 +44,15 @@ At 2023-05-10 Ladybird crashes on 10 MB of Javascript of Meteor WeKan https://we
 so it's only possible to use Multiverse WeKan https://github.com/wekan/php with Ladybird, or WeKan for Bash https://github.com/wekan/wedos at SerenityOS terminal.
 
 At 2023-05-10 Ladybird does not yet have HTML Form option dropdown, so used option boxes instead in Multiverse WeKan
-https://github.com/wekan/php/blob/main/page/sign-in1.php#L58
+https://github.com/wekan/php/blob/main/page/sign-in1.php#L58 .
+
+## TODO
+
+- Currently Win95, IE3 still has some extra characters, so that should be fixed sometime. Trying to make Multiverse WeKan login page look similar like Meteor WeKan (in middle bottom) in all additional webbrowsers (like NetSurf, Ladybird, etc) to be compatible with RISC OS NetSurf, Redox OS NetSurf, AmigaOS AWeb and IBrowse, FreeDOS Dillo, Lynx/Links/ELinks/w3m, etc.
+
+- Currently on Redox OS NetSurf uploading file is not implemeted by Redox OS or NetSurf. Try newer versions of Redox OS sometime.
+
+- Add more features to Multiverse WeKan, and WeKan for DOS and Bash.
 
 <img src="https://wekan.github.io/amigaos4/manybrowser-wekan-multiverse.png" width="100%" alt="Wekan logo" />
 
