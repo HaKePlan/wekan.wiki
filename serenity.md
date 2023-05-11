@@ -14,7 +14,6 @@ https://github.com/SerenityOS/serenity/blob/master/Ports/AvailablePorts.md
 
 ```
 sudo apt -y install gettext
-
 cd ~/repos/serenity/Ports/bash
 ./package.sh
 cd ~/repos/serenity/Ports/git
