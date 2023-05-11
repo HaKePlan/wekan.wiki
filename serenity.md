@@ -21,10 +21,6 @@ cd ~/repos/serenity/Ports/git
 ./package.sh
 cd ~/repos/serenity/Ports/sqlite
 ./package.sh
-cd ~/repos/serenity/Ports/curl
-./package.sh
-cd ~/repos/serenity/Ports/file
-./package.sh
 ```
 
 Optional, maybe to be used in future:
@@ -47,6 +43,43 @@ Other optional:
 - readline: is this needed?
 - rsync
 - neofetch: show hardware, software and OS info.
+
+```
+cd ~/repos/serenity/Ports/curl
+./package.sh
+cd ~/repos/serenity/Ports/file
+./package.sh
+cd ~/repos/serenity/Ports/gettext
+./package.sh
+cd ~/repos/serenity/Ports/jq
+./package.sh
+cd ~/repos/serenity/Ports/sed
+./package.sh
+cd ~/repos/serenity/Ports/less
+./package.sh
+cd ~/repos/serenity/Ports/md4c
+./package.sh
+cd ~/repos/serenity/Ports/nano
+./package.sh
+cd ~/repos/serenity/Ports/dialog
+./package.sh
+cd ~/repos/serenity/Ports/gcc
+./package.sh
+cd ~/repos/serenity/Ports/gdb
+./package.sh
+cd ~/repos/serenity/Ports/ninja
+./package.sh
+cd ~/repos/serenity/Ports/p7zip
+./package.sh
+cd ~/repos/serenity/Ports/gzip
+./package.sh
+cd ~/repos/serenity/Ports/readline
+./package.sh
+cd ~/repos/serenity/Ports/rsync
+./package.sh
+cd ~/repos/serenity/Ports/neofetch
+./package.sh
+```
 
 dosbox:
 ```
@@ -85,6 +118,3 @@ https://github.com/wekan/php/blob/main/page/sign-in1.php#L58 .
 - Add more features to Multiverse WeKan, and WeKan for DOS and Bash.
 
 <img src="https://wekan.github.io/amigaos4/manybrowser-wekan-multiverse.png" width="100%" alt="Wekan logo" />
-
-
-
