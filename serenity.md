@@ -10,19 +10,20 @@ https://github.com/SerenityOS/serenity/blob/master/Documentation/BuildInstructio
 
 https://github.com/SerenityOS/serenity/blob/master/Ports/README.md
 
+https://github.com/SerenityOS/serenity/blob/master/Ports/AvailablePorts.md
+
 ```
 sudo apt -y install gettext
 
 cd ~/repos/serenity/Ports/bash
-
 ./package.sh
-
 cd ~/repos/serenity/Ports/git
-
 ./package.sh
-
 cd ~/repos/serenity/Ports/sqlite
-
+./package.sh
+cd ~/repos/serenity/Ports/curl
+./package.sh
+cd ~/repos/serenity/Ports/file
 ./package.sh
 ```
 
@@ -46,6 +47,13 @@ Other optional:
 - readline: is this needed?
 - rsync
 - neofetch: show hardware, software and OS info.
+
+dosbox:
+```
+sudo apt -y install python3-docutils meson
+cd ~/repos/serenity/Ports/dosbox-staging
+./package.sh
+```
 
 ## Installing WeKan for Bash inside SerenityOS
 
