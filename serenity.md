@@ -8,6 +8,10 @@ Do to step building toolchain, but not step to start SerenityOS yet that is afte
 
 https://github.com/SerenityOS/serenity/blob/master/Documentation/BuildInstructions.md
 
+```
+Meta/serenity.sh rebuild-toolchain
+```
+
 ## Installing Ports outside of SerenityOS, at host OS
 
 https://github.com/SerenityOS/serenity/blob/master/Ports/README.md
