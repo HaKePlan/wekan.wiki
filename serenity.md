@@ -24,10 +24,14 @@ cd ~/repos/serenity/Ports/git
 cd ~/repos/serenity/Ports/sqlite
 
 ./package.sh
+
+cd ~/repos/serenity/Ports/curl
+
+./package.sh
 ```
 ## Installing WeKan for Bash inside SerenityOS
 
-Requires above Git, Bash and SQLite.
+Requires above Git, Bash, SQLite and curl.
 ```
 git clone https://github.com/wekan/wedos
 
