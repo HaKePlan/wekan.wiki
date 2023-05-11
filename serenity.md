@@ -4,6 +4,8 @@ https://serenityos.org
 
 ## Building
 
+Do to step building toolchain, but not step to start SerenityOS yet that is after installing below software:
+
 https://github.com/SerenityOS/serenity/blob/master/Documentation/BuildInstructions.md
 
 ## Installing Ports outside of SerenityOS, at host OS
@@ -85,6 +87,10 @@ dosbox:
 sudo apt -y install python3-docutils meson
 cd ~/repos/serenity/Ports/dosbox-staging
 ./package.sh
+```
+Start SerenityOS:
+```
+Meta/serenity.sh run
 ```
 
 ## Installing WeKan for Bash inside SerenityOS
