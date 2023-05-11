@@ -24,14 +24,32 @@ cd ~/repos/serenity/Ports/git
 cd ~/repos/serenity/Ports/sqlite
 
 ./package.sh
-
-cd ~/repos/serenity/Ports/curl
-
-./package.sh
 ```
+
+Optional, maybe to be used in future:
+- curl: downloading/uploading files, posting to forms
+- file: detecting file type
+- gettext: translations
+- jq: using JSON files
+- sed: search replace text
+- less: paginating page
+- md4c: markdown for C
+- nano: text editor in terminal
+
+Other optional:
+- dialog: selection dialogs at shell
+- gcc: compiling C code
+- gdb: debugging C code
+- ninja: building C code
+- p7zip: 7z archives
+- gzip: unarchive
+- readline: is this needed?
+- rsync
+- neofetch: show hardware, software and OS info.
+
 ## Installing WeKan for Bash inside SerenityOS
 
-Requires above Git, Bash, SQLite and curl.
+Requires above Git, Bash and SQLite.
 ```
 git clone https://github.com/wekan/wedos
 
