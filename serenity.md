@@ -11,6 +11,13 @@ https://github.com/SerenityOS/serenity/blob/master/Documentation/BuildInstructio
 
 # Required additional dependencies to build Ports
 
+## All
+```
+Toolchain/BuildRuby.sh
+
+sudo apt -y install python3-docutils meson
+```
+
 ## Ruby
 ```
 Toolchain/BuildRuby.sh
