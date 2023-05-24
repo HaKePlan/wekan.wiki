@@ -4,9 +4,9 @@ Also see: [Windows](Windows)
 
 1. Download wekan-VERSION-amd64-windows.zip from https://github.com/wekan/wekan/releases or https://releases.wekan.team/windows/
 
-2. Check required compatible version of Node.js from https://wekan.github.io Download section and Download that version node.exe for Windows 64bit from https://nodejs.org/dist/
+2. Check required compatible version of Node.js from https://wekan.github.io `Install WeKan ® Server` section and Download that version node.exe for Windows 64bit from https://nodejs.org/dist/
 
-3. Check required compatible version of MongoDB from https://wekan.github.io Download section and Download that version Windows MongoDB .msi installer from https://www.mongodb.com/try/download/community
+3. Check required compatible version of MongoDB from https://wekan.github.io `Install WeKan ® Server` section and Download that version Windows MongoDB .msi installer from https://www.mongodb.com/try/download/community
 
 4. Download [start-wekan.bat](https://raw.githubusercontent.com/wekan/wekan/master/start-wekan.bat)
 
