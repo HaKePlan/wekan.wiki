@@ -2,6 +2,8 @@ Also see: [Windows](Windows)
 
 ## a) Wekan Windows 64bit version offline
 
+REQUIRED TO READ: [HOW TO SET CORRECT SETTINGS](https://github.com/wekan/wekan/issues/4932)
+
 1. Download wekan-VERSION-amd64-windows.zip from https://github.com/wekan/wekan/releases or https://releases.wekan.team/windows/
 
 2. Check required compatible version of Node.js from https://wekan.github.io `Install WeKan ® Server` section and Download that version node.exe for Windows 64bit from https://nodejs.org/dist/
