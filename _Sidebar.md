@@ -40,7 +40,7 @@
 * [From Trello](Migrating-from-Trello)
 * [From Jira](Jira)
 * [From Asana](Asana)
-* [From Zenkit](https://github.com/wekan/wekan/discussions/4487)
+* [From Zenkit](ZenKit)
 * [From old Wekan manually](Migrating-from-old-Wekan-manually)
 * [Converting Meteor Stylus to CSS](Converting-Meteor-Stylus-to-CSS)
 
