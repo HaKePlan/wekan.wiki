@@ -1,4 +1,6 @@
-[Importing attachments from Trello](https://github.com/wekan/wekan/tree/master/trello)
+Importing attachments from Trello:
+- https://github.com/wekan/wekan/tree/master/trello
+- https://github.com/wekan/trello-board-exporter
 
 If you're already a Trello user, migrating to Wekan is easy:
 
