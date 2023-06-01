@@ -165,6 +165,7 @@
 
 # <a name="API"></a>REST API Docs
 
+* [REST API Code](REST-API-Code)
 * [Login](REST-API)
 * [User](REST-API-User)
 * [Role](REST-API-Role)
@@ -175,7 +176,6 @@
 * [Swimlanes](REST-API-Swimlanes)
 * [Custom Fields](REST-API-Custom-Fields)
 * [Integrations](REST-API-Integrations)
-* [REST API Code](REST-API-Code)
 
 # <a name="api-issue"></a>REST API issue
 
