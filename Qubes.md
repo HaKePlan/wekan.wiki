@@ -10,7 +10,7 @@ https://www.qubes-os.org
 
 https://www.qubes-os.org/news/2023/05/26/fedora-38-templates-available/
 
-## Fedora upgrad
+## Fedora upgrade
 
 ```
 sudo dnf upgrade
