@@ -175,6 +175,7 @@
 * [Swimlanes](REST-API-Swimlanes)
 * [Custom Fields](REST-API-Custom-Fields)
 * [Integrations](REST-API-Integrations)
+* [REST API Code](REST-API-Code)
 
 # <a name="api-issue"></a>REST API issue
 
