@@ -129,6 +129,7 @@
 * [Custom Logo](Custom-Logo)
 * [Subtasks](Subtasks) <== Has fix
 * [Templates](Templates)
+* [Cover](Cover)
 * [Archive and Delete](Archive-and-Delete)
 * [Custom Fields](Custom-Fields)
 * [Fix Export board menu not visible on some boards](https://github.com/wekan/wekan/issues/1060)
