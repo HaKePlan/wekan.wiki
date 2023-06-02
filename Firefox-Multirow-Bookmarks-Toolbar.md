@@ -4,10 +4,12 @@ Below URL bar can be shown Bookmarks Toolbar, but it is only one row of bookmark
 
 ## What webbrowser to use?
 
-Works in Firefox based browsers, like:
+Works in Firefox based browsers, like maybe:
 
 - Firefox
-- Waterfox, privacy focused webbrowser https://www.waterfox.net
+- Waterfox https://www.waterfox.net , privacy focused webbrowserm, that I used for testing this, works
+- LibreWolf https://librewolf.net https://appimage.github.io/LibreWolf/ , privacy focused webbrowser
+- Mypal for 32bit ReactOS, WinXP, Win7 etc https://releases.wekan.team/mypal/
 
 ## Where this info is from?
 
