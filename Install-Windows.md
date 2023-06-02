@@ -41,3 +41,10 @@ Try adding some Windows Registry keys:
 https://blogs.oracle.com/virtualization/post/install-microsoft-windows-11-on-virtualbox
 
 2.5. Boot from USB Instal Windows stick, usually after power on F8 key is boot menu, or F12
+
+2.6. If using same license key at dual boot:
+
+- Win11
+- Ubuntu host, VirtualBox Win11 Guest
+
+If some activation phone call asks in how many computers you use license at, answer 1.
