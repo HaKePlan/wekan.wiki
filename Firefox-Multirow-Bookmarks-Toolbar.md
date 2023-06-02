@@ -19,7 +19,7 @@ Works in Firefox based browsers, like maybe:
 ## Install
 
 1. At your webbrowser, go to URL `about:support`
-2. Click Application Basics / Profile Directory / Open Directory. It opens directory like `abcde.default-default`
+2. Click `Application Basics / Profile Directory / Open Directory`. It opens directory like `abcde.default-default`
 3. In File Manager, create directory `chrome`
 4. Copy Paste below code to that directory `chrome` to textfile `userChrome.css`
 5. Close webbrowser
