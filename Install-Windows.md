@@ -4,7 +4,11 @@
 
 1.2. Download Rufus https://rufus.ie (or BalenaEtcher https://etcher.balena.io)
 
-1.3. Download some live distro, for example newest Linux Mint Mate https://linuxmint.com
+1.3. Download some live distro, for example:
+
+- newest Linux Mint Mate https://linuxmint.com , .iso size about 4 GB
+- UPupBB https://sourceforge.net/projects/zestypup/files/ , .iso size about 340 MB
+- Puppy Linux https://puppylinux-woof-ce.github.io/ , .iso small download about 400 MB
 
 1.4. With Rufus of BalenaEtcher, write .iso to USB stick
 
@@ -20,7 +24,7 @@ sudo cat /sys/firmware/acpi/tables/MSDM | tail -1
 
 2.1. Download Rufus https://rufus.ie
 
-2.2. Download Windows
+2.2. Download Windows, big download
 
 https://www.microsoft.com/software-download/windows11
 
