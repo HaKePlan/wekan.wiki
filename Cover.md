@@ -1,15 +1,11 @@
 ## Description
 
-- Cover image = Image that you see first at not yet opened minicard, magazine, or book.
+- Cover image = Image that you see first at not yet opened minicard, book, or magazine.
 - Minicard = At board, small card, that you have not yet clicked to open card.
 - Thumbnail Image = Small Picture of Attachment Image, like at Minicard and Card.
 - At opened card, when you click thumbnail, it opens big picture slideshow.
 
-## Minicard Cover Image
+## Minicard Cover Image and Count of attachments
 
-<img src="https://wekan.github.io/cover/minicard-cover.png" width="30%" alt="Minicard Cover" />
-
-## Card Attachment ☰ Menu: Set Cover Image
-
-<img src="https://wekan.github.io/cover/set-cover.png" width="30%" alt="Set Cover" />
+<img src="https://wekan.github.io/cover/cover-and-attachment.png" width="30%" alt="Minicard Cover Image and Count of attachments" />
 
