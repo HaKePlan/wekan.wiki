@@ -1,6 +1,6 @@
 ## 1. Get Windows 8/10/11 key, if there is no key sticker
 
-1.1. Get USB stick that is 8 GB or a little bigger (not too big like 128 GB)
+1.1. Get USB stick (USB2 works better than USB3) that is 8 GB or a little bigger (not too big like 128 GB)
 
 1.2. Download Rufus https://rufus.ie (or BalenaEtcher https://etcher.balena.io)
 
