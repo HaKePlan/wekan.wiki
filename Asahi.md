@@ -29,8 +29,11 @@ sudo pacman -Syuu
 
 ```
 sudo pacman -S git unp zip unzip p7zip qemu-desktop virt-manager remmina libreoffice-fresh \
-base-devel gimp inkscape keepassxc lazarus haxe zig godot
+base-devel gimp inkscape keepassxc lazarus haxe zig godot nodejs-lts-fermium
 ```
 base-devel is like build-essential on Debian.
+
+Node.js 14.x version https://wiki.archlinux.org/title/node.js
+
 
 
