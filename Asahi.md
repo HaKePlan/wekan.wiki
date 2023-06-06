@@ -36,5 +36,8 @@ base-devel is like build-essential on Debian.
 
 Node.js 14.x version https://wiki.archlinux.org/title/node.js
 
+## Installing Meteor.js on arm64
+
+https://github.com/meteor/meteor/pull/12160#issuecomment-1483260406
 
 
