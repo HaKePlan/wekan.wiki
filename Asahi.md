@@ -28,7 +28,8 @@ sudo pacman -Syuu
 ## Installing development software
 
 ```
-sudo pacman -S git unp zip unzip p7zip qemu-desktop virt-manager remmina libreoffice-fresh base-devel
+sudo pacman -S git unp zip unzip p7zip qemu-desktop virt-manager remmina libreoffice-fresh \
+base-devel gimp inkscape keepassxc lazarus haxe zig godot
 ```
 base-devel is like build-essential on Debian.
 
