@@ -40,6 +40,8 @@ nano .zshrc
 To bottom add:
 ```
 export EDITOR=nano
+
+export PATH=~/.meteor:$PATH
 ```
 Close and reopen terminal (like Konsole).
 
