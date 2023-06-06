@@ -30,7 +30,7 @@ sudo pacman -Syuu
 ```
 sudo pacman -S git unp zip unzip p7zip qemu-desktop virt-manager remmina libreoffice-fresh \
 base-devel gimp inkscape keepassxc lazarus haxe zig godot nodejs-lts-fermium \
-sqlite3 curl wget
+sqlite3 curl wget mlocate
 ```
 base-devel is like build-essential on Debian.
 
