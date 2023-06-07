@@ -79,6 +79,8 @@ locate filename
 ```
 ## Installing Meteor.js on arm64
 
+Note: This did not work, got some errors.
+
 Originally from https://github.com/meteor/meteor/pull/12160#issuecomment-1483260406
 ```
 sudo npm -g install @mapbox/node-pre-gyp
