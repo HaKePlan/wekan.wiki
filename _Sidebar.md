@@ -185,6 +185,7 @@
 
 * [Example: New card with Python3 and REST API](New-card-with-Python3-and-REST-API)
 * [Python client to REST API](https://github.com/wekan/wekan-python-api-client)
+* [Go client to REST API](https://github.com/wekan/wego)
 * [Java](Java)
 * [Wekan Sandstorm cards to CSV using Python](Wekan-Sandstorm-cards-to-CSV-using-Python)
 * [Excel and VBA](Excel-and-VBA)
