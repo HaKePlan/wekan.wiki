@@ -24,7 +24,7 @@ libxen-dev liblzo2-dev valgrind xfslibs-dev \
 libnfs-dev libiscsi-dev flex bison meson \
 qemu-utils virt-manager
 
-git clone https://gitlab.com/qemu-project/qemu.git
+git clone --branch master --depth 1 https://gitlab.com/qemu-project/qemu.git
 
 cd qemu
 
@@ -32,7 +32,7 @@ git submodule init
 
 git submodule update
 
-git clone https://gitlab.freedesktop.org/slirp/libslirp
+git clone --branch master --depth 1 https://gitlab.freedesktop.org/slirp/libslirp
 
 cd libslirp
 
