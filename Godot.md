@@ -14,9 +14,7 @@ pkg-config libx11-dev libxcursor-dev libxinerama-dev \
 libgl1-mesa-dev libglu-dev libasound2-dev \
 libpulse-dev libudev-dev libxi-dev libxrandr-dev
 
-git clone https://github.com/godotengine/godot.git
-
-git checkout remotes/origin/3.5
+git clone --branch remotes/origin/3.5 --depth 1 https://github.com/godotengine/godot.git
 
 cd godot
 
