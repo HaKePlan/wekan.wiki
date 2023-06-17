@@ -209,3 +209,7 @@ qemu-system-i386 -cdrom haiku-r1beta4-x86_gcc2h-anyboot.iso -vga virtio \
 -display gtk -full-screen -hda haiku.img -smp 2 -boot c -m 1024 \
 -net nic,model=rtl8139 -net user
 ```
+
+## Emulating PPC64 inside Docker
+
+https://blog.michael.kuron-germany.de/2023/06/emulating-ppc64-inside-docker/
