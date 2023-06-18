@@ -54,7 +54,7 @@ Edit file `wekan/packages/markdown/src-integration.js` and add using that new pa
 
 For example:
 ```
-meteor --port 4000
+WRITABLE_PATH=.. meteor --port 4000
 ```
 And then [register and login](Adding-users) at http://localhost:4000
 
