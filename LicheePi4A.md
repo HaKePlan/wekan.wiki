@@ -1,5 +1,9 @@
 ## RISC-V LicheePi4A
 
+https://sipeed.com/licheepi4a
+
+I have model that is 8+8 GB, that means 8 GB RAM and 8 GB internal storage. I was confused when buying this, 8+8 does NOT mean 16 GB RAM.
+
 I downloaded newest manufacturer provided Debian 12 Gnome RISC-V from Mega, and installed it to internal 8 GB disk of LicheePi 4A, with this multi-step process, using my M1 Air, LicheePi 4A USB-C connected to USB3 port of M1 Air extender:
 
 https://wiki.sipeed.com/hardware/en/lichee/th1520/lpi4a/4_burn_image.html
