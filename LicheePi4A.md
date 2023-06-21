@@ -35,7 +35,9 @@ In this image, from top left:
 At bottom:
 - Full size HDMI, connected to my 43" TV, using 3840x2160 resolution at 60 Hz
 
-Currently I'm typing to Firefox running on this LicheePi 4A, logged into Locals. Also compiling TSC https://secretchronicles.org/ and Godot.
+<img src="https://wekan.github.io/LicheePi4A/LicheePi4A.jpg" width="100%" alt="LicheePi 4A" />
+
+Currently I'm typing to Firefox running on this LicheePi 4A, logged into Locals.Lunduke.com . Also compiling TSC https://secretchronicles.org/ and Godot.
 
 ## Do not install updates to internal drive
 
