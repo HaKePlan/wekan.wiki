@@ -101,7 +101,9 @@ npm -g install yarn ttag-cli
 npx ttag po2json webapp-fi.po --format=compact -p > fi_FI.json
 ```
 
-## Changes to enable login
+***
+
+# How to login
 
 From ZeroTricks from
 - https://github.com/ProtonMail/WebClients/issues/304#issuecomment-1613650919
