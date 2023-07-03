@@ -52,6 +52,8 @@ Using https://nexdock.com 360, Amiga 500 Mini laptop with working touchscreen, t
 
 I recommend trying to shutdown properly, from AmigaOS top menus back to A500 main menu, and there at bottom shutdown menus. Because sometimes FAT32 gets corrupted, shows errors, and needs reinstall.
 
+Keyboard backlight can be turned on with Fn-F11. Fn is near bottom left corner of keyboard, and F11 is near top right of keyboard.
+
 <img src="https://wekan.github.io/nexdock/nexdock-a500mini.jpg" width="100%" alt="NexDock 360 with A500 mini" />
 
 ### Wires at A500 mini, from left to right
