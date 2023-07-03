@@ -107,3 +107,7 @@ Keyboard backlight can be turned on with Fn-F11. Fn is near bottom left corner o
 11. LG 43" LED TV.
 
 12. At front, mouse pad at desk.
+
+### Speed: SysInfo 4.4
+
+<img src="https://wekan.github.io/nexdock/nexdock-a500mini-sysinfo.jpg" width="100%" alt="NexDock 360 with A500 mini, Speed with SysInfo 4.4" />
