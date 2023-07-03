@@ -91,3 +91,15 @@ At NexDock, from left to right:
 7. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
 
 8. Wall socket to USB-C power at Nexdock right side near screen.
+
+Kind of unrelated, at photo is also:
+
+9. Bigger green and smaller orange 3D printed OpenBSD mascot Puffy. Color depends on what color is used to print 3D object. For more info, see:
+- https://www.thingiverse.com/thing:228761
+- https://www.thingiverse.com/thing:5247459
+- https://www.openbsd.org/lyrics.html
+- https://www.openbsd.org/artwork.html
+
+10. A penguin carrying a small penguin with binoculars on its head in a life ring. I do not remember where I got this.
+
+11. LG 43" LED TV.
