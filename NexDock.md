@@ -1,4 +1,4 @@
-## NexDock 360 with RasPi4 at December 30, 2021
+## NexDock 360 with RasPi4 at 2021-12-30
 
 I today got Nexdock 360 from https://nexdock.com/ . It did take about 10 days to deliver from Netherlands to Finland. I'm thinking Nexdock to be kind of a version of stateless laptop https://blog.invisiblethings.org/papers/2015/state_harmful.pdf .
 
@@ -39,5 +39,5 @@ I am very happy with Nexdock, it is excellent for my developer use, and complete
 But is this portable? No way, RasPi4 is very power hungry, and look at the amount of wires! This is dongle world like Apple style! But for single-board computers use, changing microSD cards, etc, it is huge improvement in usability.
 I did not get Nexdock working with my smartphones yet. I will try Nexdock with my other devices too.
 
-## NexDock 360 with A500 Mini at July 3, 2023
+## NexDock 360 with A500 Mini at 2023-07-03
 
