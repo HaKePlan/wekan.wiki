@@ -65,16 +65,18 @@ b) Amiga Emulator software supported override that maybe would work without comp
 
 2.3) Wired USB gamepad, came with A500 Mini. (A500 Mini also came with wired USB mouse).
 
-2.4) USB3 from A500 mini to USB-C at NexDock right side top corner, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
+2.4) USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
+
+3. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
+
+4. Wall socket to USB-C power at A500 Mini. Actually, that power wire is from socket USB to 3 different power cables: USB-C, iPhone and microUSB, but here is only to USB-C used to power A500 Mini.
 
 
-. Wall socket to USB-C power to Nexdock right side back.
-
-2. Wall socket to USB-C power at A500 Mini.
+4. Wall socket to USB-C power to Nexdock right side back.
 
 
 
-5. A500 HDMI to NexDock miniHDMI at left side front (or whatever that midsize hdmi is called, cable included with Nexdock).
+
 
 
 5. RasPi4 USB2 to my external USB wired mouse
