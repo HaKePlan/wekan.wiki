@@ -80,7 +80,7 @@ Keyboard backlight can be turned on with Fn-F11. Fn is near bottom left corner o
 
   3.2. AmigaForever Workbench 3.1 adf and kickstart files. At USB stick directory AMiNIMiga/Hardfolders/Shared I added files with these names: Workbench31.adf, Extras31.adf, Storage31.adf, Install31.adf, Fonts31.adf . At directory AMiNIMiga/Hardfolders/Shared/roms, I have files like amiga-boot-a1000.rom, and others I copied from AmigaForever. When starting AMiNIMiga, it reads these files to setup all correctly, and finally starts AmigaOS.
 
-  3.3. Pandory https://github.com/TeamPandory/pandory500
+  3.3. Pandory https://github.com/TeamPandory/pandory500 . Panodyry requires A500 Mini update version 1.1.1 from https://retrogames.biz/support/thea500-mini/upgrade/ , that update is also compatible with AMiNIMiga.
 
 4. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
 
