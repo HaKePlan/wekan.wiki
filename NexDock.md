@@ -103,3 +103,5 @@ Kind of unrelated, at photo is also:
 10. A penguin carrying a small penguin with binoculars on its head in a life ring. I do not remember where I got this.
 
 11. LG 43" LED TV.
+
+12. At front, mouse pad at desk.
