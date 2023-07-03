@@ -48,7 +48,7 @@ I did not get Nexdock working with my smartphones yet. I will try Nexdock with m
 
 Date: 2023-07-03
 
-Using https://nexdock.com 360, Amiga 500 Mini laptop with working touchscreen, touchpad, and backlit keyboard, running AmigaOS 3.1 680x0. A500 Mini has arm64 hardware similar to RasPi3, has boot menu to some included Amiga games, and USB icon where from FAT32 formatted USB stick it's possible to run .adf files, or start custom distro like AMiNIMiga or Pandory.
+Using https://nexdock.com 360, Amiga 500 Mini laptop with working touchscreen, touchpad, and backlit keyboard, running AmigaOS 3.1 680x0. A500 Mini has arm64 hardware similar to RasPi3, has boot menu to some included Amiga games, and USB icon where from FAT32 formatted USB stick it's possible to run .adf files, or start custom distro like AMiNIMiga or Pandory (links below image at step 3). More info about Amiga in general at https://github.com/wekan/wekan/wiki/Amiga .
 
 <img src="https://wekan.github.io/nexdock/nexdock-a500mini.jpg" width="100%" alt="NexDock 360 with A500 mini" />
 
