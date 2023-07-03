@@ -2,7 +2,7 @@
 
 Date: 2021-12-30
 
-I today got Nexdock 360 from https://nexdock.com/ . It did take about 10 days to deliver from Netherlands to Finland. I'm thinking Nexdock to be kind of a version of stateless laptop https://blog.invisiblethings.org/papers/2015/state_harmful.pdf .
+I today got Nexdock 360 from https://nexdock.com . It did take about 10 days to deliver from Netherlands to Finland. I'm thinking Nexdock to be kind of a version of stateless laptop https://blog.invisiblethings.org/papers/2015/state_harmful.pdf .
 
 Anyway, here is RasPi4 that has 4 GB RAM, and now with Nexdock added, it is touchscreen laptop with keyboard backlight, touchpad, extra microSD slot, extra USB-C input with adapter USB-C to USB. I did draw text "Lunduke" directly to touchscreen at Inkscape. I can pinch-zoom Inkscape "paper", change size of that text, move windows with touch, etc.
 
@@ -47,7 +47,7 @@ I did not get Nexdock working with my smartphones yet. I will try Nexdock with m
 
 Date: 2023-07-03
 
-Working touchscreen, touchpad, keyboard backlit, Amiga 500 mini Laptop, running AmigaOS https://www.aminimiga.com
+Using https://nexdock.com 360, Amiga 500 Mini laptop with working touchscreen, touchpad, and backlit keyboard, running AmigaOS 3.1 680x0. A500 Mini has arm64 hardware similar to RasPi3, has boot menu to some included Amiga games, and USB icon where from FAT32 formatted USB stick it's possible to run .adf files, or start custom distro like AMiNIMiga or Pandory.
 
 Wires at A500 mini, from left to right:
 
@@ -67,16 +67,24 @@ b) Amiga Emulator software supported override that maybe would work without comp
 
 2.4) USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
 
-3. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
+3. USB3 128 GB stick where is:
 
-4. Wall socket to USB-C power at A500 Mini. Actually, that power wire is from socket USB to 3 different power cables: USB-C, iPhone and microUSB, but here is only to USB-C used to power A500 Mini.
+3.1) AMiNIMiga distro from https://www.aminimiga.com
+
+3.2) AmigaForever Workbench 3.1 adf and kickstart files. At USB stick directory AMiNIMiga/Hardfolders/Shared I added files with these names: Workbench31.adf, Extras31.adf, Storage31.adf, Install31.adf, Fonts31.adf . At directory AMiNIMiga/Hardfolders/Shared/roms, I have files like amiga-boot-a1000.rom, and others I copied from AmigaForever. When starting AMiNIMiga, it reads these files to setup all correctly, and finally starts AmigaOS.
+
+3.3) Pandory https://github.com/TeamPandory/pandory500
+
+4. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
+
+5. Wall socket to USB-C power at A500 Mini. Actually, that power wire is from socket USB to 3 different power cables: USB-C, iPhone and microUSB, but here is only to USB-C used to power A500 Mini.
 
 At NexDock, from left to right:
 
-5. USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
+6. USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
 
-6. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
+7. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
 
-7. Wall socket to USB-C power at Nexdock right side near screen.
+8. Wall socket to USB-C power at Nexdock right side near screen.
 
 <img src="https://wekan.github.io/nexdock/nexdock-a500mini.jpg" width="100%" alt="NexDock 360 with A500 mini" />
