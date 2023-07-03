@@ -1,4 +1,6 @@
-## NexDock 360 with RasPi4 at 2021-12-30
+## NexDock 360 with RasPi4
+
+Date: 2021-12-30
 
 I today got Nexdock 360 from https://nexdock.com/ . It did take about 10 days to deliver from Netherlands to Finland. I'm thinking Nexdock to be kind of a version of stateless laptop https://blog.invisiblethings.org/papers/2015/state_harmful.pdf .
 
@@ -30,6 +32,8 @@ Wires:
 
 6. RasPi4 USB3 to Nexdock USB-C at right side back, with my own cable that I use for charging Android phone. This does make Nexdock touchscreen, backlit keyboard, touchpad, microSD port at right side back, USB-C port at right side front work. Included is USB-C to USB adapter for mouse, USB storage etc.
 
+<img src="https://wekan.github.io/nexdock/nexdock-raspi4.jpg" width="100%" alt="NexDock 360 with RasPi4" />
+
 I prefer typing when I have turned backlit keyboard on, and touchpad off.
 
 Touchscreen works in Raspberry Pi OS. Touchscreen does not work at RISC OS Direct, so there I use my wired USB mouse.
@@ -39,5 +43,43 @@ I am very happy with Nexdock, it is excellent for my developer use, and complete
 But is this portable? No way, RasPi4 is very power hungry, and look at the amount of wires! This is dongle world like Apple style! But for single-board computers use, changing microSD cards, etc, it is huge improvement in usability.
 I did not get Nexdock working with my smartphones yet. I will try Nexdock with my other devices too.
 
-## NexDock 360 with A500 Mini at 2023-07-03
+## NexDock 360 with A500 Mini
 
+Date: 2023-07-03
+
+Working touchscreen, touchpad, keyboard backlit, Amiga 500 mini Laptop, running AmigaOS https://www.aminimiga.com
+
+Wires at A500 mini, from left to right:
+
+1. A500 mini USB to Ethernet adapter. Currently not working yet, would need:
+
+a) Linux kernel driver added (try to find some forum post about it that I read previously, precompiled one and order compatible model USB to Ethernet adapter, or compile driver for this USB Ethernet adapter)
+
+b) Amiga Emulator software supported override that maybe would work without compiling Linux Kernel driver (there was some news about this somewhere).
+
+2. At A500 mini USB2 port, USB3 hub to:
+
+2.1) Wireless dongles to my wireless keyboard MX Keys, that I use sometimes. MX Keys can connect to 3 devices: 2 bluetooth and 1 USB dongle. 
+
+2.2) Wireless dongle to my MX Master 3S mouse, that can use 3 devices: 2 bluetooth and 1 USB dongle.
+
+2.3) Wired USB gamepad, came with A500 Mini. (A500 Mini also came with wired USB mouse).
+
+2.4) USB3 from A500 mini to USB-C at NexDock right side top corner, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
+
+
+. Wall socket to USB-C power to Nexdock right side back.
+
+2. Wall socket to USB-C power at A500 Mini.
+
+
+
+5. A500 HDMI to NexDock miniHDMI at left side front (or whatever that midsize hdmi is called, cable included with Nexdock).
+
+
+5. RasPi4 USB2 to my external USB wired mouse
+
+6. RasPi4 USB3 to Nexdock USB-C at right side back, with my own cable that I use for charging Android phone. This does make Nexdock touchscreen, backlit keyboard, touchpad, microSD port at right side back, USB-C port at right side front work. Included is USB-C to USB adapter for mouse, USB storage etc.
+
+
+<img src="https://wekan.github.io/nexdock/nexdock-a500mini.jpg" width="100%" alt="NexDock 360 with A500 mini" />
