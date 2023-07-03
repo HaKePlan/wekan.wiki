@@ -54,7 +54,7 @@ I recommend trying to shutdown properly, from AmigaOS top menus back to A500 mai
 
 <img src="https://wekan.github.io/nexdock/nexdock-a500mini.jpg" width="100%" alt="NexDock 360 with A500 mini" />
 
-Wires at A500 mini, from left to right:
+### Wires at A500 mini, from left to right
 
 1. A500 mini USB to Ethernet adapter. Currently not working yet, would need:
 
@@ -84,7 +84,7 @@ Wires at A500 mini, from left to right:
 
 5. Wall socket to USB-C power at A500 Mini. Actually, that power wire is from socket USB to 3 different power cables: USB-C, iPhone and microUSB, but here is only to USB-C used to power A500 Mini.
 
-At NexDock, from left to right:
+### At NexDock 360, from left to right
 
 6. USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
 
@@ -92,7 +92,7 @@ At NexDock, from left to right:
 
 8. Wall socket to USB-C power at Nexdock right side near screen.
 
-Kind of unrelated, at photo is also:
+### Kind of unrelated, at photo is also
 
 9. Bigger green and smaller orange 3D printed OpenBSD mascot Puffy. Color depends on what color is used to print 3D object. For more info, see:
 - https://www.thingiverse.com/thing:228761
