@@ -18,6 +18,9 @@ Add to bottom:
 
 dtoverlay=dwc2,dr_mode=host
 ```
+
+<img src="https://wekan.github.io/nexdock/nexdock-raspi4.jpg" width="100%" alt="NexDock 360 with RasPi4" />
+
 Wires:
 
 1. Wall socket to USB-C power to Nexdock right side back
@@ -31,8 +34,6 @@ Wires:
 5. RasPi4 USB2 to my external USB wired mouse
 
 6. RasPi4 USB3 to Nexdock USB-C at right side back, with my own cable that I use for charging Android phone. This does make Nexdock touchscreen, backlit keyboard, touchpad, microSD port at right side back, USB-C port at right side front work. Included is USB-C to USB adapter for mouse, USB storage etc.
-
-<img src="https://wekan.github.io/nexdock/nexdock-raspi4.jpg" width="100%" alt="NexDock 360 with RasPi4" />
 
 I prefer typing when I have turned backlit keyboard on, and touchpad off.
 
@@ -48,6 +49,8 @@ I did not get Nexdock working with my smartphones yet. I will try Nexdock with m
 Date: 2023-07-03
 
 Using https://nexdock.com 360, Amiga 500 Mini laptop with working touchscreen, touchpad, and backlit keyboard, running AmigaOS 3.1 680x0. A500 Mini has arm64 hardware similar to RasPi3, has boot menu to some included Amiga games, and USB icon where from FAT32 formatted USB stick it's possible to run .adf files, or start custom distro like AMiNIMiga or Pandory.
+
+<img src="https://wekan.github.io/nexdock/nexdock-a500mini.jpg" width="100%" alt="NexDock 360 with A500 mini" />
 
 Wires at A500 mini, from left to right:
 
@@ -86,5 +89,3 @@ At NexDock, from left to right:
 7. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
 
 8. Wall socket to USB-C power at Nexdock right side near screen.
-
-<img src="https://wekan.github.io/nexdock/nexdock-a500mini.jpg" width="100%" alt="NexDock 360 with A500 mini" />
