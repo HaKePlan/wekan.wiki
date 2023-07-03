@@ -56,13 +56,13 @@ I recommend trying to shutdown properly, from AmigaOS top menus back to A500 mai
 
 Wires at A500 mini, from left to right:
 
-1. A500 mini USB to Ethernet adapter. Currently not working yet, would need:
+1) A500 mini USB to Ethernet adapter. Currently not working yet, would need:
 
-a) Linux kernel driver added (try to find some forum post about it that I read previously, precompiled one and order compatible model USB to Ethernet adapter, or compile driver for this USB Ethernet adapter)
+1a) Linux kernel driver added (try to find some forum post about it that I read previously, precompiled one and order compatible model USB to Ethernet adapter, or compile driver for this USB Ethernet adapter)
 
-b) Amiga Emulator software supported override that maybe would work without compiling Linux Kernel driver (there was some news about this somewhere).
+1b) Amiga Emulator software supported override that maybe would work without compiling Linux Kernel driver (there was some news about this somewhere).
 
-2. At A500 mini USB2 port, USB3 hub to:
+2) At A500 mini USB2 port, USB3 hub to:
 
 2.1) Wireless dongles to my wireless keyboard MX Keys, that I use sometimes. MX Keys can connect to 3 devices: 2 bluetooth and 1 USB dongle. 
 
@@ -72,7 +72,7 @@ b) Amiga Emulator software supported override that maybe would work without comp
 
 2.4) USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
 
-3. USB3 128 GB stick where is:
+3) USB3 128 GB stick where is:
 
 3.1) AMiNIMiga distro from https://www.aminimiga.com
 
@@ -80,28 +80,28 @@ b) Amiga Emulator software supported override that maybe would work without comp
 
 3.3) Pandory https://github.com/TeamPandory/pandory500
 
-4. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
+4) A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
 
-5. Wall socket to USB-C power at A500 Mini. Actually, that power wire is from socket USB to 3 different power cables: USB-C, iPhone and microUSB, but here is only to USB-C used to power A500 Mini.
+5) Wall socket to USB-C power at A500 Mini. Actually, that power wire is from socket USB to 3 different power cables: USB-C, iPhone and microUSB, but here is only to USB-C used to power A500 Mini.
 
 At NexDock, from left to right:
 
-6. USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
+6) USB3 from A500 mini to USB-C at NexDock left side near screen, so that works touchscreen and touchpad to move mouse pointer, and backlit keyboard to type.
 
-7. A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
+7) A500 Mini "HDMI" to NexDock "miniHDMI" at left side front (or whatever that midsize HDMI is called, cable included with Nexdock).
 
-8. Wall socket to USB-C power at Nexdock right side near screen.
+8) Wall socket to USB-C power at Nexdock right side near screen.
 
 Kind of unrelated, at photo is also:
 
-9. Bigger green and smaller orange 3D printed OpenBSD mascot Puffy. Color depends on what color is used to print 3D object. For more info, see:
+9) Bigger green and smaller orange 3D printed OpenBSD mascot Puffy. Color depends on what color is used to print 3D object. For more info, see:
 - https://www.thingiverse.com/thing:228761
 - https://www.thingiverse.com/thing:5247459
 - https://www.openbsd.org/lyrics.html
 - https://www.openbsd.org/artwork.html
 
-10. A penguin carrying a small penguin with binoculars on its head in a life ring. I do not remember where I got this.
+10) A penguin carrying a small penguin with binoculars on its head in a life ring. I do not remember where I got this.
 
-11. LG 43" LED TV.
+11) LG 43" LED TV.
 
-12. At front, mouse pad at desk.
+12) At front, mouse pad at desk.
