@@ -71,6 +71,10 @@ Keyboard backlight can be turned on with Fn-F11. Fn is near bottom left corner o
 
   b) Amiga Emulator software supported override that maybe would work without compiling Linux Kernel driver (there was some news about this somewhere).
 
+- https://blitterstudio.com/amiberry/
+- https://github.com/BlitterStudio/amiberry/releases
+
+
 2. At A500 mini USB2 port, USB3 hub to:
 
   2.1. Wireless dongles to my wireless keyboard MX Keys, that I use sometimes. MX Keys can connect to 3 devices: 2 bluetooth and 1 USB dongle. 
