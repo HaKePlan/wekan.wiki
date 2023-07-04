@@ -62,6 +62,13 @@ Keyboard backlight can be turned on with Fn-F11. Fn is near bottom left corner o
 
   a) Linux kernel driver added (try to find some forum post about it that I read previously, precompiled one and order compatible model USB to Ethernet adapter, or compile driver for this USB Ethernet adapter)
 
+- Some precompiled USB Ethernet driver https://thec64community.online/post/11547/thread
+- https://thec64community.online/board/51/thea500-general
+- Kernel source https://github.com/oleavr/rgl-a500-mini-linux-3.10/
+- Some tools https://github.com/oleavr/thea500-tools
+- Maybe something related https://github.com/CommodoreOS
+- https://github.com/BlitterStudio/host-run
+
   b) Amiga Emulator software supported override that maybe would work without compiling Linux Kernel driver (there was some news about this somewhere).
 
 2. At A500 mini USB2 port, USB3 hub to:
