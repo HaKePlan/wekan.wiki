@@ -1,6 +1,8 @@
 Also see: [Windows](Windows)
 
-## a) Wekan Windows 64bit version offline
+[Other CPU/OS On-Premise WeKan install](https://github.com/wekan/wekan/wiki/Raspberry-Pi)
+
+## a) Wekan Windows 64bit version On-Premise
 
 REQUIRED TO READ: [HOW TO SET CORRECT SETTINGS](https://github.com/wekan/wekan/issues/4932)
 
