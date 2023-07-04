@@ -62,9 +62,9 @@ Keyboard backlight can be turned on with Fn-F11. Fn is near bottom left corner o
 
   a) Linux kernel driver added (try to find some forum post about it that I read previously, precompiled one and order compatible model USB to Ethernet adapter, or compile driver for this USB Ethernet adapter)
 
-- Some precompiled USB Ethernet driver https://thec64community.online/post/11547/thread
+- This precompiled USB Ethernet driver [ipv4.ko](https://wekan.github.io/nexdock/ipv4.ko) from https://thec64community.online/post/11547/thread, related [serialusb.zip](https://wekan.github.io/nexdock/serialusb.zip)
 - https://thec64community.online/board/51/thea500-general
-- Kernel source https://github.com/oleavr/rgl-a500-mini-linux-3.10/
+- Kernel source https://github.com/oleavr/rgl-a500-mini-linux-3.10/ and related kernel config [config.THEA500](https://wekan.github.io/nexdock/config.THEA500)
 - Some tools https://github.com/oleavr/thea500-tools
 - Maybe something related https://github.com/CommodoreOS
 - https://github.com/BlitterStudio/host-run
