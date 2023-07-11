@@ -1,3 +1,5 @@
+[Optimizing Nested Imports](https://zodern.me/posts/nested-imports/)
+
 ## Scaling [Wekan Snap with Automatic Updates](https://github.com/wekan/wekan-snap/wiki/Install)
 
 Recommended specs:
