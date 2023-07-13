@@ -1,6 +1,6 @@
 ## Amiga Internet with NexDock 360 with A500 mini
 
-1. Extract 1) AmiNIMiga and 2) Pandory to SanDisk Ultra USB stick. Let Pandory owerwrite that one file from AmiNIMiga. More info below at topic `NexDock with A500 Mini`. Note: This does not require NexDock. This only requires A500 mini and USB Ethernet adapter like at step 3.
+1. Extract 1) AmiNIMiga and 2) Optionally Pandory to SanDisk Ultra USB stick. Pandory is not required, but if you add it, let Pandory owerwrite that one file from AmiNIMiga. More info below at topic `NexDock with A500 Mini`. Note: This does not require NexDock. This only requires A500 mini and USB Ethernet adapter like at step 3.
 
 2. Edit USB stick directory `Extra CFGS/*.uae` all .uae textfiles, search from there `bsdsocket` , there change it to `bsdsocket_emu=true` and save. This enables Internet.
 
