@@ -10,6 +10,10 @@
 
 <img src="https://wekan.github.io/nexdock/nexdock-a500mini-internet.jpg" width="100%" alt="NexDock 360 with A500 mini, Internet" />
 
+***
+Related: https://github.com/wekan/wekan/wiki/Amiga
+***
+
 ## NexDock 360 with A500 Mini
 
 Date: 2023-07-03
