@@ -2,7 +2,7 @@
 
 1. Extract 1) AmiNIMiga and 2) Pandory to SanDisk Ultra USB stick. Let Pandory owerwrite that one file from AmiNIMiga. More info below at topic `NexDock with A500 Mini`. Note: This does not require NexDock. This only requires A500 mini and USB Ethernet adapter like at step 3.
 
-2. Edit USB stick directory `Extra CFGS/*.uae` all .uae textfiles, search from there `bsdsocket`, there change it to `bsdsocket_emu=true` . This enables Internet.
+2. Edit USB stick directory `Extra CFGS/*.uae` all .uae textfiles, search from there `bsdsocket` , there change it to `bsdsocket_emu=true` and save. This enables Internet.
 
 3. Connect USB Ethernet adapter to A500 Mini. For example, I have `TP-Link Model UE300 USB 3.0 to Gigabit Ethernet Adapter` but it's possible it works with others too.
 
