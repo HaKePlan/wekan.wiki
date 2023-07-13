@@ -5,6 +5,7 @@ https://en.wikipedia.org/wiki/Amiga
 https://en.wikipedia.org/wiki/Amiga_models_and_variants
 
 New hardware: A500 Mini http://www.theamigamini.com
+- A500 mini, connect to Internet: https://github.com/wekan/wekan/wiki/NexDock
 - Note: Keyboard is really small and keys do not work! You plug real USB keyboard to type. This is A500 Mini, like C64 Mini, very small computer. AFAIK there is not yet A500 Maxi where keys work. There is C64 Maxi.
 - A500 mini is based on arm64 CPU and emulator. It has HDMI, USB etc ports, ready installed licensed games, etc. You can add more games as files.
 - Software:
