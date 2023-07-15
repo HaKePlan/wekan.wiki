@@ -1,4 +1,8 @@
-## Amiga Internet with NexDock 360 with A500 mini
+## Amiga Internet with NexDock 360 with A500 mini, does not work yet?
+
+UPDATE 2023-07-15: When I tried again, it looks like IBrowse loaded aminet webpage from cache. When I tried some other links, they did not work, showed some errors. Maybe I am wrong? I try to figure out how to load kernel module, or to get this working.
+
+Does not work yet:
 
 1. Extract 1) AmiNIMiga and 2) Optionally Pandory to SanDisk Ultra USB stick. Pandory is not required, but if you add it, let Pandory owerwrite that one file from AmiNIMiga. More info below at topic `NexDock with A500 Mini`. Note: This does not require NexDock. This only requires A500 mini and USB Ethernet adapter like at step 3.
 
