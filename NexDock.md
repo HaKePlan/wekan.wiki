@@ -1,6 +1,6 @@
 ## Amiga Internet with NexDock 360 with A500 mini, does not work yet?
 
-UPDATE 2023-07-15: When I tried again, it looks like IBrowse loaded aminet webpage from cache. When I tried some other links, they did not work, showed some errors. Maybe I am wrong? I try to figure out how to load kernel module, or to get this working.
+UPDATE 2023-07-15: When I tried again, it looks like IBrowse loaded aminet webpage from cache. When I tried some other links, they did not work, showed some errors about DNS. But looking at local network webpage with just IP address did not work. Maybe I am wrong? I try to figure out how to load kernel module, or to get this working.
 
 Does not work yet:
 
