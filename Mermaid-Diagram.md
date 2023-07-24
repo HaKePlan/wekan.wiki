@@ -1,5 +1,7 @@
 ## DOES NOT WORK ANYMORE
 
+https://github.com/wekan/wekan/issues/4841
+
 As of newest Mermaid 10.0.0, Mermaid does not work in WeKan anymore, so Mermaid was removed in WeKan v6.76. xet7 did maintain https://www.npmjs.com/package/@wekanteam/markdown-it-mermaid but after updating to Mermaid 10.0.0 using Mermaid on WeKan card description etc did not work anymore.
 
 ## Source
@@ -14,6 +16,8 @@ As of newest Mermaid 10.0.0, Mermaid does not work in WeKan anymore, so Mermaid 
 ## About examples
 
 - Below examples and more at https://mermaid-js.github.io/mermaid/#/examples
+- https://jessems.com/posts/2023-07-22-the-unreasonable-effectiveness-of-sequence-diagrams-in-mermaidjs
+- https://news.ycombinator.com/item?id=36845714
 
 ## Howto
 
