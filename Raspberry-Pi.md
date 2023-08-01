@@ -41,9 +41,7 @@ and also:
 
 ## Installing Node.js
 
-Newest required versions are listed at https://wekan.github.io Download section.
-
-Download from https://nodejs.org/dist/latest-v14.x/
+Download from https://github.com/wekan/node-v14-esm/releases/tag/v14.21.4
 
 ## Installing MongoDB Snap for amd64/arm64/ppc64el/s390x
 
