@@ -136,6 +136,7 @@
 * [RAM usage](https://github.com/wekan/wekan/issues/1088#issuecomment-311843230)
 * [Demo](https://wekan.indie.host/b/t2YaGmyXgNkppcFBq/wekan-fork-roadmap)
 * [Swimlane Documentation](Swimlanes)
+* [Customize Translations](Customize-Translations)
 
 # <a name="Email"></a>Email
 
