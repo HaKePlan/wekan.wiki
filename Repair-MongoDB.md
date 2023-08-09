@@ -1,6 +1,20 @@
 ## Repair Snap WeKan
 
-https://github.com/wekan/wekan/issues/5073#issuecomment-1671408238
+```
+sudo su
+
+snap stop wekan
+
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/snap/wekan/current/lib/x86_64-linux-gnu
+
+export PATH="/snap/wekan/current/bin:$PATH"
+
+mongod --dbpath "/var/snap/wekan/common" --repair >> /root/repairlog.txt
+
+snap start wekan
+
+exit
+```
 
 ## Repair Docker WeKan
 
