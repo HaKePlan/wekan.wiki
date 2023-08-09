@@ -112,7 +112,7 @@ For [Wekan Platforms](Platforms), it means these choices:
 
 There are alternative ways to have your feature implemented:
 
-a) [Commercial Support or Bounties](https://wekan.team)
+a) [Commercial Support](https://wekan.team/commercial-support/)
 
 b) Pay someone from your company or some other developer to code feature and submit as pull request
 
