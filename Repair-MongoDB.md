@@ -1,3 +1,9 @@
+## Repair Snap WeKan
+
+https://github.com/wekan/wekan/issues/5073#issuecomment-1671408238
+
+## Repair Docker WeKan
+
 Some customer of [WeKan Commercial Support](https://wekan.team/commercial-support/) ordered restore and repair of WeKan MongoDB database at UCS appliance. This was needed when changing back to previous UCS 4.x major version, when in new major UCS 5.x version Docker containers were all the time crashing and restarting, or something else got broken. Here are commands that were used while repairing.
 
 Similarly, MongoDB may require repair, if:
