@@ -7,6 +7,7 @@
 * [Forgot Password](Forgot-Password)
 * [About](https://github.com/wekan/wekan/wiki)
 * [Test Edge](Test-Edge)
+* [WeKan Design Principles](Design-Principles)
 * [FAQ](FAQ)
 * [IRC FAQ](IRC-FAQ) - answers to questions asked at IRC
 * [Roadmap](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license) - board at Wekan demo
