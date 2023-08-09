@@ -17,6 +17,7 @@
 - All the use cases of WeKan feature/fix contributors
 - Cross-platform. Support many CPU/OS/Browsers for Desktop and Mobile. Add support for more.
   - https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix
+  - https://github.com/wekan/wekan/wiki/PWA
   - https://github.com/wekan/wekan/wiki/Offline
   - https://github.com/wekan/wekan/wiki/Mac
   - https://github.com/wekan/wekan/wiki/Raspberry-Pi
