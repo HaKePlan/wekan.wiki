@@ -16,6 +16,10 @@ snap start wekan
 exit
 ```
 
+Logs from Snap:
+
+https://github.com/wekan/wekan/issues/5073
+
 ## Repair Docker WeKan
 
 At step 12 below is actual repair MongoDB command.
