@@ -20,7 +20,7 @@ REQUIRED TO READ: [HOW TO SET CORRECT SETTINGS](https://github.com/wekan/wekan/i
 
 7. Unzip wekan-VERSION.zip and copy it's bundle directory files `node.exe` and `start-wekan.bat`
 
-8. Edit `start-wekan.bat` with Notepad. There add windows computer IP address etc, like this, then Wekan will be at http://192.168.100/sign-in
+8. Edit `start-wekan.bat` with Notepad. There add windows computer IP address etc, like this, then Wekan will be at http://192.168.100/sign-in . Add there wekan server computer IP address, not localhost.
 ```
 REM # Writable path required to exist and be writable for attachments to migrate and work correctly
 SET WRITABLE_PATH=..
