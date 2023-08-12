@@ -8,7 +8,7 @@ REQUIRED TO READ: [HOW TO SET CORRECT SETTINGS](https://github.com/wekan/wekan/i
 
 1. Download wekan-VERSION-amd64-windows.zip from https://github.com/wekan/wekan/releases or https://releases.wekan.team/windows/
 
-2. Download newest Node.js https://github.com/wekan/node-v14-esm/releases/download/v14.21.4/node-v14.21.4-win-x64.exe
+2. Download newest Node.js https://github.com/wekan/node-v14-esm/releases/download/v14.21.4/node-v14.21.4-win-x64.exe . (Other release info is here https://github.com/wekan/node-v14-esm/releases/tag/v14.21.4 ). Please check you are running correct version with command `node -v`, it should show `14.21.4` .
 
 3. Check required compatible version of MongoDB from https://wekan.github.io `Install WeKan ® Server` section and Download that version Windows MongoDB .msi installer from https://www.mongodb.com/try/download/community
 
