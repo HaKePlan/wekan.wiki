@@ -22,12 +22,18 @@ REQUIRED TO READ: [HOW TO SET CORRECT SETTINGS](https://github.com/wekan/wekan/i
 
 8. Edit `start-wekan.bat` with Notepad. There add windows computer IP address etc, like this, then Wekan will be at http://192.168.100/sign-in
 ```
+REM # Writable path required to exist and be writable for attachments to migrate and work correctly
+SET WRITABLE_PATH=..
+
 SET ROOT_URL=http://192.168.0.100
 
 SET PORT=80
 ```
 Or other port:
 ```
+REM # Writable path required to exist and be writable for attachments to migrate and work correctly
+SET WRITABLE_PATH=..
+
 SET ROOT_URL=http://192.168.0.100:2000
 
 SET PORT=2000
