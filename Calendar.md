@@ -23,3 +23,10 @@ https://user-images.githubusercontent.com/70445835/184324324-b4bd466e-6873-4eef-
 * [Time Tracking](Time-Tracking)
 * [Gantt Chart](Gantt)
 * [Calendar issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+calendar+label%3AFeature%3ACalendar-view)
+
+## Partially funded features
+
+- [Drag date at calendar to affect due date etc](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-r-open-source-kanban-board-with-mit-license/StEkHFEEbhJoATg8N)
+  - https://github.com/wekan/wekan/issues/2601
+  - https://github.com/wekan/wekan/issues/2562
+  - https://github.com/wekan/wekan/issues/2567
