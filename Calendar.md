@@ -1,4 +1,4 @@
-# <a name="Time"></a>Time
+## <a name="Time"></a>Time
 
 * [Time Tracking](Time-Tracking)
 * [Gantt Chart](Gantt)
