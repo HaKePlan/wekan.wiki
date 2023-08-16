@@ -113,6 +113,7 @@
 * [Gantt Chart](Gantt)
 * [Due Date](Due-Date)
 * [Day of week start](Day-of-week-start)
+* [Calendar](Calendar)
 
 # <a name="Features"></a>Features
 
