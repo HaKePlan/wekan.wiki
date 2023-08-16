@@ -16,8 +16,8 @@ https://user-images.githubusercontent.com/70445835/184324324-b4bd466e-6873-4eef-
 * [Due Date](Due-Date)
 * [Day of week start](Day-of-week-start)
 
-## Not implemented yet
+## What features are missing
 
+* [Calendar issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+calendar+label%3AFeature%3ACalendar-view)
 * [Time Tracking](Time-Tracking)
 * [Gantt Chart](Gantt)
-* [Calendar issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+calendar+label%3AFeature%3ACalendar-view)
