@@ -1,10 +1,3 @@
-## <a name="Time"></a>Time
-
-* [Time Tracking](Time-Tracking)
-* [Gantt Chart](Gantt)
-* [Due Date](Due-Date)
-* [Day of week start](Day-of-week-start)
-
 ## Calendar
 
 ### Create card
@@ -19,3 +12,14 @@ https://user-images.githubusercontent.com/70445835/184324324-b4bd466e-6873-4eef-
 - How it works https://github.com/wekan/wekan/issues/2687#issuecomment-1545235649
 - Fix for Calendar View Create Card https://github.com/wekan/wekan/pull/5019
 - Calendar view logic https://github.com/wekan/wekan/issues/4511
+
+## <a name="Time"></a>Time
+
+* [Due Date](Due-Date)
+* [Day of week start](Day-of-week-start)
+
+## Not implemented yet
+
+* [Time Tracking](Time-Tracking)
+* [Gantt Chart](Gantt)
+* [Calendar issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+calendar+label%3AFeature%3ACalendar-view)
