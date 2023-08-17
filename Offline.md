@@ -4,7 +4,9 @@ Also see: [Windows](Windows)
 
 ## a) Wekan Windows 64bit version On-Premise
 
-REQUIRED TO READ: [HOW TO SET CORRECT SETTINGS](https://github.com/wekan/wekan/issues/4932)
+REQUIRED TO READ, HOW TO SET CORRECT SETTINGS:
+- Windows 2022 server example https://github.com/wekan/wekan/issues/5084
+- Other settings example https://github.com/wekan/wekan/issues/4932
 
 1. Download wekan-VERSION-amd64-windows.zip from https://github.com/wekan/wekan/releases or https://releases.wekan.team/windows/
 
