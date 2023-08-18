@@ -69,6 +69,8 @@ Docker
 
 ## Install from Source
 
+TODO: Update install info
+
 ### 1. Setup new Ubuntu 16.04 64bit server or VM
 
 Install script currently works only on Ubuntu 16.04 (and similar Xubuntu 16.04 64bit etc).
