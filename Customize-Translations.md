@@ -1,5 +1,11 @@
 In WeKan v7.08 and newer.
 
+## Description
+
+WeKan has default translations from English to other languages at https://explore.transifex.com/wekan/wekan/
+
+With this feature, you can override some default translation string with custom string, your modified new version of translation text, with GUI at Admin Panel, and changes are immediately in use in WeKan.
+
 ## Admin Panel / Translation
 
 - Language: https://github.com/wekan/wekan/blob/master/imports/i18n/languages.js
