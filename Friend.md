@@ -10,7 +10,7 @@ Not in use currently: IRC at Freenode #friendup
 
 ## Website
 
-[Friend Website](https://friendos.com)
+https://friendos.com
 
 ## Video
 
@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=SB4dNC7u2MU
 
 ## Roadmap
 
-It's possible to use Wekan with Friend and [there will be more Wekan integration to Friend](https://github.com/wekan/wekan/milestone/60) so [now 2019-06-30 that Wekan also works at RasPi3](Raspberry-Pi) like Friend already works, it makes possible local RasPi3-only network.
+It's possible to use Wekan with Friend and there will be more Wekan integration to Friend https://github.com/wekan/wekan/milestone/60 so [now 2019-06-30 that Wekan also works at RasPi3](Raspberry-Pi) like Friend already works, it makes possible local RasPi3-only network.
 
 Then on local network you can use RasPi3 Cromium or Friend mobile/tablet Android/iOS app to connect to local network Friend desktop, also possible without connection to Internet.
 
@@ -34,11 +34,11 @@ Wekan Friend development version at Friend Desktop. Not released to Friend Store
 
 ## Source code
 
-[Friend Server source code at GitHub](https://github.com/FriendUPCloud/friendup). Mobile apps are not at GitHub yet.
+Friend Server source code at GitHub https://github.com/FriendUPCloud/friendup . Mobile apps are not at GitHub yet.
 
-[Friend Apps source code at GitHub](https://github.com/FriendUPCloud/friend-applications)
+Friend Apps source code at GitHub https://github.com/FriendUPCloud/friend-applications
 
-[Wekan FriendUPApp source code at GitHub](https://github.com/wekan/FriendUPApp)
+Wekan FriendUPApp source code at GitHub https://github.com/wekan/FriendUPApp
 
 Friend repos:
 
@@ -57,23 +57,23 @@ Docker
 
 ## News about Friend
 
-[Video of Friend Desktop walkthrough](https://www.youtube.com/watch?v=PX-74ooqino)
+Video of Friend Desktop walkthrough https://www.youtube.com/watch?v=PX-74ooqino
 
-[Friend Network and Friend Store questions answered](https://medium.com/friendupcloud/friend-network-and-friend-store-questions-answered-56fefff5506a)
+Friend Network and Friend Store questions answered https://medium.com/friendupcloud/friend-network-and-friend-store-questions-answered-56fefff5506a
 
-[How Friend Store unifies Blockchain projects](https://medium.com/friendupcloud/how-friend-store-unifies-blockchain-projects-d3a889874bec)
+How Friend Store unifies Blockchain projects https://medium.com/friendupcloud/how-friend-store-unifies-blockchain-projects-d3a889874bec
 
-[Video of Friend Talk at Blockchangers Event - Oslo 2018](https://www.youtube.com/watch?v=7AsSlFenRwQ)
+Video of Friend Talk at Blockchangers Event - Oslo 2018 https://www.youtube.com/watch?v=7AsSlFenRwQ
 
-[Video of Friend talk at DeveloperWeek 2018](https://medium.com/friendupcloud/video-of-our-talk-at-developerweek-2018-e9b10246a92f)
+Video of Friend talk at DeveloperWeek 2018 https://medium.com/friendupcloud/video-of-our-talk-at-developerweek-2018-e9b10246a92f
 
-[Video review about Friend ICO](https://www.youtube.com/watch?v=LP7r_jrVfXQ), video has note that some corrections to that video details are at Friend website.
+Video review about Friend ICO https://www.youtube.com/watch?v=LP7r_jrVfXQ , video has note that some corrections to that video details are at Friend website.
 
-[FriendUp Launches TGE, Meeting Norwegian Values of Ethical Business and Transparency](https://www.coinspeaker.com/2018/02/23/friendup-launches-tge-meeting-norwegian-values-ethical-business-transparency/)
+FriendUp Launches TGE, Meeting Norwegian Values of Ethical Business and Transparency https://www.coinspeaker.com/2018/02/23/friendup-launches-tge-meeting-norwegian-values-ethical-business-transparency/
 
-[Friend announces partnership with Hove Medical Systems AS](https://friendup.cloud/friend-hove-medical-partnership/)
+Friend announces partnership with Hove Medical Systems AS https://friendup.cloud/friend-hove-medical-partnership/
 
-[Friend interview at FLOSS450](https://twit.tv/shows/floss-weekly/episodes/450)
+Friend interview at FLOSS450 https://twit.tv/shows/floss-weekly/episodes/450
 
 ***
 
