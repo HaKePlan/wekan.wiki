@@ -48,6 +48,7 @@ Friend repos:
 
 Docker
 - https://github.com/primesoftnz/friendos-docker
+- https://github.com/wekan/friendos-docker
 - https://github.com/wekan/docker-friendup
 
 ## News about upcoming Wekan at Friend
