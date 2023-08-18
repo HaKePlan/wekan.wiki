@@ -51,7 +51,9 @@ Friend repos:
 - https://github.com/FriendSoftwareLabs/
 - https://github.com/FriendUPCloud/
 
-[Docker: In progress](https://github.com/wekan/docker-friendup)
+Docker
+- https://github.com/primesoftnz/friendos-docker
+- https://github.com/wekan/docker-friendup
 
 ## Demo
 
