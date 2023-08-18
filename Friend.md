@@ -49,22 +49,6 @@ Docker
 - https://github.com/primesoftnz/friendos-docker
 - https://github.com/wekan/docker-friendup
 
-## Demo
-
-Sign Up to Friend:
-
-- https://go.friendup.cloud/
-
-Old:
-
-- [New development v1.2rc1 Friend demo](https://my.friendup.cloud)
-
-- [Old Friend demo](https://friendsky.cloud)
-
-## Bounties
-
-[Friend bounties](https://friendup.tech/page/bounties.html)
-
 ## News about upcoming Wekan at Friend
 
 [Friend Software Labs Releases FriendUP v1.2 Release Candidate](https://medium.com/friendupcloud/friend-software-labs-releases-friendup-v1-2-release-candidate-637d7bf800d4)
