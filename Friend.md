@@ -1,4 +1,6 @@
-[Wekan integration to Friend TODO list, In Progress](https://github.com/FriendUPCloud/friendup/issues/114)
+## TODO
+
+Wekan integration to Friend TODO list https://github.com/FriendUPCloud/friendup/issues/114
 
 Friend Cloud OS: Secure encrypted skinnable fast Open Source desktop in webbrowser/mobile/desktop app. Wekan as one app at Friend.
 
@@ -18,11 +20,13 @@ https://www.youtube.com/watch?v=SB4dNC7u2MU
 
 ## Roadmap
 
-It's possible to use Wekan with Friend and there will be more Wekan integration to Friend https://github.com/wekan/wekan/milestone/60 so [now 2019-06-30 that Wekan also works at RasPi3](Raspberry-Pi) like Friend already works, it makes possible local RasPi3-only network.
+It's possible to use Wekan with Friend. Now 2019-06-30 that Wekan also works at [Raspberry Pi](Raspberry-Pi) like Friend already works, it makes possible local RasPi-only network.
 
-Then on local network you can use RasPi3 Cromium or Friend mobile/tablet Android/iOS app to connect to local network Friend desktop, also possible without connection to Internet.
+Then on local network you can use RasPi Cromium or Friend mobile/tablet Android/iOS app to connect to local network Friend desktop, also possible without connection to Internet.
 
-If using RasPi4 with 4 GB RAM instead, it's possible to run Wekan+Friend+Desktop etc on same RasPi4, servers+client webbrowser.
+If using RasPi4 with 4 GB RAM or more, it's possible to run Wekan+Friend+Desktop etc on same RasPi4, servers+client webbrowser.
+
+Alternative to RasPi is Orange Pi 5 that can have 16 GB RAM http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html
 
 ## Screenshot
 
