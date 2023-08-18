@@ -16,7 +16,7 @@ Not in use currently: IRC at Freenode #friendup
 
 ## Website
 
-[Friend Website](https://friendup.cloud)
+[Friend Website](https://friendos.com)
 
 ## Video
 
