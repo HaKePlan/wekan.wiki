@@ -1,5 +1,9 @@
 [Custom Fields issue](https://github.com/wekan/wekan/issues/807)
 
+## To translators, about the word Custom
+
+See other feature for description of Custom https://github.com/wekan/wekan/wiki/Customize-Translations
+
 ## 1) Click: Board hamburger menu / Custom Fields
 
 <img src="https://wekan.github.io/custom-field-1.png" width="50%" alt="Custom Field Step 1" />
