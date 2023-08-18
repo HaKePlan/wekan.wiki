@@ -2,15 +2,9 @@
 
 Friend Cloud OS: Secure encrypted skinnable fast Open Source desktop in webbrowser/mobile/desktop app. Wekan as one app at Friend.
 
-## Contributor Agreement
-
-Sign [Contributor Agreement](https://friendup.cloud/contributors/) and come to build secure encrypted Open Source Friend Cloud OS that has Wekan app.
-
-Also looking for partners, please come to developer chat at Discord, link below.
-
 ## Chat
 
-[Friend developer chat at Discord](https://discord.gg/HQ93NFG) - [direct link](https://discordapp.com/channels/459616484369498123/459616484369498131). At Chat above also looking for new contributors to sign [Contributor Agreement](https://friendup.cloud/contributors/) and partners (making press release with m0ns00n).
+Discord link at https://friendos.com/en/developers/
 
 Not in use currently: IRC at Freenode #friendup
 
