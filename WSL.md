@@ -29,7 +29,7 @@ There have for example this, CloudFlare nameserver:
 ```
 nameserver 1.1.1.1
 ```
-Then edit Windows Intener network settings. There:
+Then edit Windows Internet network settings. There:
 - Have only IPv4 enabled (not IPv6)
 - DNS: 1.1.1.1 with HTTPS Automatic encryption settings.
 
