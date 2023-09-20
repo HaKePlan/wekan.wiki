@@ -10,7 +10,27 @@ To fix it:
 meteor run --exclude-archs web.browser.legacy,web.cordova --port 4000 --extra-packages bundle-visualizer --production  2>&1 | tee ../log.txt
 ```
 3. Make dependencies smaller. For example, use only required files, and do not include all dependencies: https://github.com/wekan/wekan/commit/23e5e1e3bd081699ce39ce5887db7e612616014d . In that commit, package was forked to packages directory, then renamed, and added with `meteor add packagename`, where package name does not have character `:`
-4. Use Browserstack.com to see errors at browser / inspect / console, or use iOS or other device emulators, to see error messages. Testing at real device is more important, because they could work differently than emulators, emulators sometimes do not emulate all same features. Those error messages have file where error happened, and line number, like `something.js:301` . From there, scroll up a little, look at what function or what package dependency it is where it happened. If possible, try to move that package serverside, like at step 1. Or alternatively, look is it possible to remove or change to some other compatible dependency. 
+4. Use Browserstack.com to see errors at browser / inspect / console, or use iOS or other device emulators, to see error messages. Testing at real device is more important, because they could work differently than emulators, emulators sometimes do not emulate all same features. Those error messages have file where error happened, and line number, like `something.js:301` . From there, scroll up a little, look at what function or what package dependency it is where it happened. If possible, try to move that package serverside, like at step 1. Or alternatively, look is it possible to remove or change to some other compatible dependency.
+5. See what are the dependencies at your Meteor based software, compared to WeKan dependencies that are usually already upgraded to newest Meteor, is there any differences where changing to correct dependencies could help you to upgrade to newest Meteor:
+  - https://github.com/wekan/wekan/blob/master/package.json
+  - https://github.com/wekan/wekan/blob/master/.meteor/packages
+  - https://github.com/wekan/wekan/blob/master/.meteor/versions
+  - https://github.com/wekan/wekan/blob/master/.meteor/release
+5. If you get some errors, search are those same already fixed in WeKan/Meteor/RocketChat, could you fix them same way:
+  - https://github.com/wekan/wekan/blob/master/CHANGELOG.md
+  - https://github.com/wekan/wekan/issues
+  - https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aclosed
+  - https://github.com/meteor/meteor/issues
+  - https://github.com/meteor/meteor/issues?q=is%3Aissue+is%3Aclosed
+  - https://github.com/RocketChat/Rocket.Chat/issues
+  - https://github.com/RocketChat/Rocket.Chat/issues?q=is%3Aissue+is%3Aclosed
+6. If you have some webserver providing SSL/TLS, check that you have websockets enabled:
+  - https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
+  - https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config
+  - https://github.com/wekan/wekan/wiki/Apache
+  - OpenLiteSpeed https://github.com/wekan/wekan/issues/3334#issuecomment-723651328
+  - https://github.com/wekan/wekan/wiki/Local-self-signed-TLS
+  - https://github.com/wekan/wekan/wiki/Traefik-and-self-signed-SSL-certs
 
 ## OLD: TODO
 
