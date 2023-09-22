@@ -55,6 +55,12 @@ AmiBase, mount Friend disk:
 - https://github.com/steffest/AmiBase/blob/master/plugins/friend/friend.js
 - https://www.stef.be/video/AmiBase_Friend_Filesystem.mp4
 
+Other Web Desktops:
+- Puavo, based on Debian, for schools https://github.com/puavo-org
+- Win11 React https://github.com/xet7/win11
+- Win11 Svelte https://github.com/xet7/win11-svelte
+
+
 ## News about Wekan at Friend
 
 - Friend Software Labs Releases FriendUP v1.2 Release Candidate https://medium.com/friendupcloud/friend-software-labs-releases-friendup-v1-2-release-candidate-637d7bf800d4
