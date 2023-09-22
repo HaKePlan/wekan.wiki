@@ -3,7 +3,8 @@
 # <a name="General"></a>General
 
 * [Deep Dive Into WeKan](Deep-Dive-Into-WeKan)
-* [WeKan Multiverse Roadmap](https://github.com/wekan/wekan/wiki/WeKan-Multiverse-Roadmap)
+* [Meteor WeKan Roadmap](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license) - board at Wekan demo
+* [Multiverse WeKan Roadmap](https://github.com/wekan/wekan/wiki/WeKan-Multiverse-Roadmap)
 * [Docs/Manual](https://github.com/wekan/wekan/discussions/4522)
 * [Change Language](https://github.com/wekan/wekan/issues/4518#issuecomment-1133763518)
 * [Forgot Password](Forgot-Password)
@@ -12,7 +13,6 @@
 * [WeKan Design Principles](Design-Principles)
 * [FAQ](FAQ)
 * [IRC FAQ](IRC-FAQ) - answers to questions asked at IRC
-* [Roadmap](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license) - board at Wekan demo
 * [Team](Team)
 * [Press](Press)
 * [Blog](https://blog.wekan.team)
