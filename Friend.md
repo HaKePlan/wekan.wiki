@@ -51,6 +51,10 @@ Docker
 - https://github.com/wekan/friendos-docker
 - https://github.com/wekan/docker-friendup
 
+AmiBase, mount Friend disk:
+- https://github.com/steffest/AmiBase/blob/master/plugins/friend/friend.js
+- https://www.stef.be/video/AmiBase_Friend_Filesystem.mp4
+
 ## News about Wekan at Friend
 
 - Friend Software Labs Releases FriendUP v1.2 Release Candidate https://medium.com/friendupcloud/friend-software-labs-releases-friendup-v1-2-release-candidate-637d7bf800d4
