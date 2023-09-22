@@ -97,6 +97,7 @@
 - Brute Force Accounts Lockout https://github.com/wekan/wekan/wiki/Accounts-Lockout
 - Optimizing and Debugging Meteor, reducing size https://github.com/wekan/wekan/wiki/Debugging
 - Markdown, Emoji, MathML, sanitizing https://github.com/wekan/wekan/blob/master/packages/markdown/src/template-integration.js
+- Many security fixes from Responsible Disclosure https://wekan.github.io/hall-of-fame/
 
 ## Upcoming Features
 
