@@ -1,7 +1,7 @@
 ## Why this wiki page?
 
 - This Week in MeteorJS: 22 September 2023 https://www.youtube.com/watch?v=UWVL1xUP9r0
-- There Jan Dvorak IV https://github.com/StorytellerCZ commented chat: "We should do deep dive into WeKan!
+- There Jan Dvorak IV https://github.com/StorytellerCZ commented chat: "We should do deep dive into WeKan!"
 - So here is The Deep Dive!
 - Questions for upcoming "This Week in MeteorJS", some already mentioned to be upcoming:
   - How to upgrade dependencies to Meteor 3.0 ? Some answer was to mention Meteor version at package dependency:
