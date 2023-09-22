@@ -8,7 +8,8 @@
 - Translated to 70+ languages https://explore.transifex.com/wekan/wekan/
 - Used in most countries of the world https://snapcraft.io/wekan
 - Biggest user have about 30k users, using many pods at Kubernetes
-- Commercial Support at https://wekan.team/commercial-support/
+- Changelog https://github.com/wekan/wekan/blob/master/CHANGELOG.md
+- Commercial Support at https://wekan.team/commercial-support/ . Currently looking who could sponsor more of maintenance and development.
 
 ## How much effort to create Meteor WeKan, in COCOMO model
 
