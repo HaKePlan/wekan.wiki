@@ -2,7 +2,7 @@
 
 ### FOSS Kanban
 
-- WeKan (MIT, Node.js/MongoDB/Meteor) is maintained, major features added
+- WeKan (MIT, Node.js/MongoDB/Meteor) is maintained, major features being added, see https://github.com/wekan/wekan/wiki/Deep-Dive-Into-WeKan
 - RestyaBoard (OSL-3.0, PHP/Python/Java/JS) is not developed anymore, there is no commits after Mar 12, 2022: https://github.com/RestyaPlatform/board/issues/4426
 - Kanboard (MIT, PHP) is at maintenance mode, no major new feature development. There is still security fixes etc. https://github.com/kanboard/kanboard
 - NextCloud said at NextCloud Conference https://www.youtube.com/watch?v=H8KHXnH4NKs , that Deck (AGPL-3.0, PHP) https://github.com/nextcloud/deck is for being lightweight kanban, and to not have full Project Management features like OpenProject (GPL-3.0, RoR) https://github.com/opf/openproject
