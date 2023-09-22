@@ -32,8 +32,7 @@
 ## Meteor WeKan Browser support
 
 - Javascript enabled Desktop and Mobile Safari/Chromium/Firefox based browsers
-- Apps at Play Store, Windows Microsoft Store, Ubuntu Touch OpenStore
-- https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix
+- Apps at Play Store, Windows Microsoft Store, Ubuntu Touch OpenStore https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix
 - Alternatively, for self-hosted WeKan, create PWA icon https://github.com/wekan/wekan/wiki/PWA
 - Using WeKan with big touchscreen https://github.com/wekan/wekan/wiki/Touch-Screen-support
 
