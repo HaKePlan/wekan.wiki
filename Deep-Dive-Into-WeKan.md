@@ -4,6 +4,9 @@
 - Translated to 70+ languages https://explore.transifex.com/wekan/wekan/
 - Used in most countries of the world https://snapcraft.io/wekan
 - Biggest user have about 30 000 users, using many pods at Kubernetes
+- About 300 contributors
+- Since December 2016, maintainer xet7 has added and removed about 4M lines of code https://github.com/wekan/wekan/graphs/contributors ,
+Commercial Support at https://wekan.team/commercial-support/
 
 ## Browser support
 
