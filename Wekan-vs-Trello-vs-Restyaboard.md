@@ -2,15 +2,25 @@
 
 ### FOSS Kanban
 
+MIT:
+
 - WeKan (MIT, Node.js/MongoDB/Meteor) is maintained, major features being added, see https://github.com/wekan/wekan/wiki/Deep-Dive-Into-WeKan
+- Kanboard (MIT, PHP) is at maintenance mode, no major new feature development. There is still security fixes etc. https://github.com/kanboard/kanboard
+- 4gaBoards (MIT, Node.js/Sails.js/PostgreSQL) https://github.com/RARgames/4gaBoards is maintained fork of Planka
+
+- Godello (MIT, Godot) https://github.com/alfredbaudisch/Godello can save locally, maybe no multi-user support yet
+- Rust TUI kanban (MIT, Rust) https://github.com/yashs662/rust_kanban is maintained
+
+GPL/AGPL:
+
 - OpenProject (GPL-3.0, RoR) https://github.com/opf/openproject is maintained
 - Leantime (AGPL-3.0, PHP8/MySQL) https://github.com/Leantime/leantime is maintained
-- Rust TUI kanban (MIT, Rust) https://github.com/yashs662/rust_kanban is maintained
 - NextCloud said at NextCloud Conference https://www.youtube.com/watch?v=H8KHXnH4NKs , that Deck (AGPL-3.0, PHP) https://github.com/nextcloud/deck is for being lightweight kanban, and to not have full Project Management features like OpenProject (GPL-3.0, RoR) https://github.com/opf/openproject
+- Planka (AGPL-3.0, Node.js/Sails.js/PostgreSQL) https://github.com/plankanban/planka changed from MIT to AGPL-3.0, so there is MIT fork at https://github.com/RARgames/4gaBoards
+
+Not maintained:
+
 - RestyaBoard (OSL-3.0, PHP/Python/Java/JS) is not developed anymore, there is no commits after Mar 12, 2022: https://github.com/RestyaPlatform/board/issues/4426
-- Kanboard (MIT, PHP) is at maintenance mode, no major new feature development. There is still security fixes etc. https://github.com/kanboard/kanboard
-- Planka (AGPL-3.0, Node.js/PostgreSQL/Sails.js) https://github.com/plankanban/planka changed from MIT to AGPL-3.0, so there is MIT fork at https://github.com/RARgames/4gaBoards
-- Godello (MIT, Godot) https://github.com/alfredbaudisch/Godello can save locally, maybe no multi-user support yet
 
 ### Propietary kanban
 
