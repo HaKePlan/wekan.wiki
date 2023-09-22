@@ -1,4 +1,8 @@
-## Description
+## Screenshot of Meteor WeKan
+
+<img src="https://wekan.github.io/wekan-dark-mode.png" width="100%" alt="Meteor WeKan screenshot" />
+
+## Description of Meteor WeKan
 
 - WeKan Open Source kanban with MIT license.
 - Translated to 70+ languages https://explore.transifex.com/wekan/wekan/
@@ -7,7 +11,7 @@
 
 Commercial Support at https://wekan.team/commercial-support/
 
-## How much effort to create WeKan, in COCOMO model
+## How much effort to create Meteor WeKan, in COCOMO model
 
 - WeKan 134k lines of code: 34 years of effort, 316 contributors https://openhub.net/p/wekan
 - Meteor.js, 224k lines of code: 59 years of effort, 819 contributors https://openhub.net/p/meteor-js
