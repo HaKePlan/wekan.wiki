@@ -95,6 +95,7 @@
 - Custom LDAP
   - LDAP https://github.com/wekan/wekan/wiki/LDAP
   - LDAP AD Simple Auth https://github.com/wekan/wekan/wiki/LDAP-AD-Simple-Auth
+- Default board for users https://github.com/wekan/wekan/pull/5098
 - Brute Force Accounts Lockout https://github.com/wekan/wekan/wiki/Accounts-Lockout
 - Optimizing and Debugging Meteor, reducing size https://github.com/wekan/wekan/wiki/Debugging
 - Markdown, Emoji, MathML, sanitizing https://github.com/wekan/wekan/blob/master/packages/markdown/src/template-integration.js
