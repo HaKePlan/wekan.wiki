@@ -65,3 +65,13 @@ Commercial Support at https://wekan.team/commercial-support/
 - Admin Panel:
   - Organizations/Teams/People. Impersonate User, logged to database when someone uses that feature.
   - Customize Translations https://github.com/wekan/wekan/wiki/Customize-Translations
+
+## Video
+
+- Creator of WeKan, mquandalle (Maxime Quandalle) https://www.youtube.com/watch?v=N3iMLwCNOro
+- https://github.com/wekan/wekan/wiki/FAQ#what-was-wekan-fork--wefork
+- Maintainer of WeKan since December 2016, xet7 (Lauri Ojansivu), about WeKan Multiverse at EU NGI Dapsi https://www.youtube.com/watch?v=BPPjiZHVeyM
+
+## WeKan Multiverse
+
+- Dillo Webbrowser at FreeDOS https://github.com/wekan/wekan/issues/4578#issuecomment-1248525591
