@@ -1,6 +1,6 @@
 ## Description
 
-- Open Source kanban with MIT license.
+- WeKan Open Source kanban with MIT license.
 - Translated to 70+ languages https://explore.transifex.com/wekan/wekan/
 - Used in most countries of the world https://snapcraft.io/wekan
 - Biggest user have about 30 000 users, using many pods at Kubernetes
