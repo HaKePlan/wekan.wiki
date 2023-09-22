@@ -50,7 +50,8 @@
 - At top of current board:
   - Filter cards, by user etc
   - Multi-Selection, checkmark and drag many cards at once
-  - Sort current board 
+  - Sort current board
+- Python and PHP based additional features https://github.com/wekan/wekan/wiki/Python
 - Admin Panel:
   - Organizations/Teams/People. Impersonate User, logged to database when someone uses that feature.
   - Customize Translations https://github.com/wekan/wekan/wiki/Customize-Translations
