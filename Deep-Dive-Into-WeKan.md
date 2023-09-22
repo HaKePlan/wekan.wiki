@@ -74,3 +74,35 @@
 - Creator of WeKan, mquandalle (Maxime Quandalle) https://www.youtube.com/watch?v=N3iMLwCNOro
 - https://github.com/wekan/wekan/wiki/FAQ#what-was-wekan-fork--wefork
 - Maintainer of WeKan since December 2016, xet7 (Lauri Ojansivu), about WeKan Multiverse at EU NGI Dapsi https://www.youtube.com/watch?v=BPPjiZHVeyM
+
+## Technical details
+
+- Reactive Cache
+  - mfilser tested speed improvement for half a year, and finally made huge PR to make all of WeKan use Reactive cache https://github.com/wekan/wekan/pull/5014
+  - Reactive Cache Repo https://github.com/wekan/meteor-reactive-cache , xet7 updated dependencies
+  - Big performance improvements https://github.com/wekan/wekan/issues/5000
+  - Using same style of API for client and serverside
+  - Use more ReactiveCache than MiniMongo
+- Custom OIDC/OAuth2 login
+  - Repo https://github.com/wekan/wekan/tree/master/packages/wekan-oidc
+  - Features:
+    - At Admin Panel, you can change text of login page button `Login with OIDC`
+    - Auth0 https://github.com/wekan/wekan/wiki/OAuth2#auth0 . This did take about half year to implement by xet7, was not available anywhere else for Meteor.
+    - Oracle OIM. https://github.com/wekan/wekan/wiki/Oracle-OIM . For this, customer provided some code. xet7 added fix to make login work even when some login field was missing data, by taking data from other field, all this while xet7 did not have access to customers Oracle OIM, just guessing about what code to add, and it worked. 
+    - GitLab https://github.com/wekan/wekan/wiki/OAuth2#gitlab-providing-oauth2-login-to-wekan
+    - RocketChat https://github.com/wekan/wekan/wiki/OAuth2#rocketchat-providing-oauth2-login-to-wekan
+    - Nextcloud https://github.com/wekan/wekan/wiki/Nextcloud
+    - ADFS 4.0 using OAuth2 and OpenID https://github.com/wekan/wekan/wiki/ADFS
+    - Azure https://github.com/wekan/wekan/wiki/Azure
+    - Keycloak https://github.com/wekan/wekan/wiki/Keycloak
+    - Google login https://github.com/wekan/wekan/wiki/Google-login
+- Custom LDAP
+  - LDAP https://github.com/wekan/wekan/wiki/LDAP
+  - LDAP AD Simple Auth https://github.com/wekan/wekan/wiki/LDAP-AD-Simple-Auth
+- Brute Force Accounts Lockout https://github.com/wekan/wekan/wiki/Accounts-Lockout
+- Optimizing and Debugging Meteor, reducing size https://github.com/wekan/wekan/wiki/Debugging
+
+## Upcoming Features
+
+- CAS https://github.com/wekan/wekan/wiki/CAS
+- SAML https://github.com/wekan/wekan/wiki/SAML
