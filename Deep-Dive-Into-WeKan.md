@@ -89,6 +89,7 @@
   - Big performance improvements https://github.com/wekan/wekan/issues/5000
   - Using same style of API for client and serverside
   - Use more ReactiveCache than MiniMongo
+- Optimizing and Debugging Meteor, reducing size, links to WeKan dependencies https://github.com/wekan/wekan/wiki/Debugging
 - Custom OIDC/OAuth2 login
   - Repo https://github.com/wekan/wekan/tree/master/packages/wekan-oidc
   - Features:
@@ -107,7 +108,6 @@
   - LDAP AD Simple Auth https://github.com/wekan/wekan/wiki/LDAP-AD-Simple-Auth
 - Default board for users https://github.com/wekan/wekan/pull/5098
 - Brute Force Accounts Lockout https://github.com/wekan/wekan/wiki/Accounts-Lockout
-- Optimizing and Debugging Meteor, reducing size https://github.com/wekan/wekan/wiki/Debugging
 - Markdown, Emoji, MathML, sanitizing https://github.com/wekan/wekan/blob/master/packages/markdown/src/template-integration.js
 - Many security fixes from Responsible Disclosure https://wekan.github.io/hall-of-fame/
 
