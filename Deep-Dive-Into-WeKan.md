@@ -39,7 +39,7 @@
 
 ## Meteor WeKan Server
 
-- Meteor.js 2.x, Node.js 14.x, MongoDB 6.x
+- Meteor.js 2.x, Node.js 14.x https://github.com/wekan/node-v14-esm/releases/tag/v14.21.4 , MongoDB 6.x
 - CPU: amd64, arm64, s390x, Source Bundle at https://github.com/wekan/wekan/wiki/Raspberry-Pi
 - Windows On-Premise: https://github.com/wekan/wekan/wiki/Offline
 - Mac: Docker, or at https://github.com/wekan/wekan/wiki/Mac
