@@ -79,7 +79,7 @@
 
 From https://github.com/wekan/wekan/issues/4578#issuecomment-1407769397
 
-- Support more databases, like SQLite and PostgreSQL, and support migrations between them
+- Support more databases, like SQLite and PostgreSQL, and support migrations between databases
 - For browsers that have Javascript, use Javascript to add drag-drop etc Javascript features, and hide UI elements like buttons etc that are for non-Javascript
 - Work without Websockets (maybe with long poll, or other way), for internal corporate networks where websockets are not allowed
 - Work at browsers that do not support Javascript, or have Javascript is disabled for security reasons:
