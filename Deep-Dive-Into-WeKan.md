@@ -6,7 +6,8 @@
 - Questions for upcoming "This Week in MeteorJS", some already mentioned to be upcoming:
   - How to upgrade dependencies to Meteor 3.0 ? Some answer was to mention Meteor version at package dependency:
     <img src="https://wekan.github.io/upgrade-meteor3-new.png" width="100%" alt="Meteor 3.0 upgrading dependencies" />
-  - But what if adding dependency adds some more error messages? Probably that depends on error message.
+  - But what if adding dependency adds some more error messages? Probably that depends on error message, like here when
+    trying to upgrade to Meteor 3.0 alpha 15: https://github.com/wekan/wekan/issues/5142
 
 ## Screenshot of Meteor WeKan
 
