@@ -1,3 +1,18 @@
+## Update 2023-09-23
+
+### FOSS Kanban
+
+- WeKan (MIT, Node.js/MongoDB/Meteor) is maintained, major features added
+- RestyaBoard (OSL-3.0, PHP/Python/Java/JS) is not developed anymore, there is no commits after Mar 12, 2022: https://github.com/RestyaPlatform/board/issues/4426
+- Kanboard (MIT, PHP) is at maintenance mode, no major new feature development. There is still security fixes etc. https://github.com/kanboard/kanboard
+- NextCloud said at NextCloud Conference https://www.youtube.com/watch?v=H8KHXnH4NKs , that Deck (AGPL-3.0, PHP) https://github.com/nextcloud/deck is for being lightweight kanban, and to not have full Project Management features like OpenProject (GPL-3.0, RoR) https://github.com/opf/openproject
+- Planka https://github.com/plankanban/planka changed from MIT to AGPL-3.0, so there is MIT fork at https://github.com/RARgames/4gaBoards
+
+### Propietary kanban
+
+- Atlassian is retiring self-managed server offerings https://www.atlassian.com/blog/platform/atlassian-server-is-going-away-next-steps
+
+
 ## Please [search from ChangeLog page](https://github.com/wekan/wekan/blob/master/CHANGELOG.md) instead
 
 Please [search from ChangeLog page](https://github.com/wekan/wekan/blob/master/CHANGELOG.md) instead about does Wekan have some feature.
