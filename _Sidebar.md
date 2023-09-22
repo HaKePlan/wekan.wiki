@@ -3,6 +3,7 @@
 # <a name="General"></a>General
 
 * [Deep Dive Into WeKan](Deep-Dive-Into-WeKan)
+* [WeKan Multiverse Roadmap](https://github.com/wekan/wekan/wiki/WeKan-Multiverse-Roadmap)
 * [Docs/Manual](https://github.com/wekan/wekan/discussions/4522)
 * [Change Language](https://github.com/wekan/wekan/issues/4518#issuecomment-1133763518)
 * [Forgot Password](Forgot-Password)
