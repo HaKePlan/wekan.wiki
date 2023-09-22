@@ -25,6 +25,7 @@
 
 - [WeKan Design Principles](https://github.com/wekan/wekan/wiki/Design-Principles)
 - Realtime UI. When someone makes change, like drag card or add text, everyone will see changes immediately. This is because Meteor listens to MongoDB change stream, and updates UI. For some rare cases, there needs to be reload of page, those need to be fixed.
+- Whitelabel: Change product name and product image at login screen and board left top corner. Not changing favicon, because there are 100+ favicons for different devices.
 - Drag Drop at Desktop and Mobile:
   - Board Icons, Swimlanes, Lists, Cards, Checklists, Checklist Items
   - Drag handles, per screen https://github.com/wekan/wekan/wiki/Drag-Drop
@@ -50,5 +51,6 @@
   - Filter cards, by user etc
   - Multi-Selection, checkmark and drag many cards at once
   - Sort current board 
-- Whitelabel: Change product name and product image at login screen and board left top corner. Not changing favicon, because there are 100+ favicons for different devices.
-
+- Admin Panel:
+  - Organizations/Teams/People. Impersonate User, logged to database when someone uses that feature.
+  - Customize Translations https://github.com/wekan/wekan/wiki/Customize-Translations
