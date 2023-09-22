@@ -70,16 +70,10 @@
   - Organizations/Teams/People. Impersonate User, logged to database when someone uses that feature.
   - Customize Translations https://github.com/wekan/wekan/wiki/Customize-Translations
 
-## Video
-
-- Creator of WeKan, mquandalle (Maxime Quandalle) https://www.youtube.com/watch?v=N3iMLwCNOro
-- https://github.com/wekan/wekan/wiki/FAQ#what-was-wekan-fork--wefork
-- Maintainer of WeKan since December 2016, xet7 (Lauri Ojansivu), about WeKan Multiverse at EU NGI Dapsi https://www.youtube.com/watch?v=BPPjiZHVeyM
-
 ## Technical details
 
 - Reactive Cache
-  - mfilser tested speed improvement for half a year, and finally made huge PR to make all of WeKan use Reactive cache https://github.com/wekan/wekan/pull/5014
+  - mfilser tested speed improvement for half a year, and finally made huge PR to WeKan v7.00 to make all of WeKan use Reactive cache https://github.com/wekan/wekan/pull/5014
   - Reactive Cache Repo https://github.com/wekan/meteor-reactive-cache , xet7 updated dependencies
   - Big performance improvements https://github.com/wekan/wekan/issues/5000
   - Using same style of API for client and serverside
@@ -108,3 +102,9 @@
 
 - CAS https://github.com/wekan/wekan/wiki/CAS
 - SAML https://github.com/wekan/wekan/wiki/SAML
+
+## Video
+
+- Creator of WeKan, mquandalle (Maxime Quandalle) https://www.youtube.com/watch?v=N3iMLwCNOro
+- https://github.com/wekan/wekan/wiki/FAQ#what-was-wekan-fork--wefork
+- Maintainer of WeKan since December 2016, xet7 (Lauri Ojansivu), about WeKan Multiverse at EU NGI Dapsi https://www.youtube.com/watch?v=BPPjiZHVeyM . More about Multiverse at https://github.com/wekan/wekan/wiki/WeKan-Multiverse-Roadmap
