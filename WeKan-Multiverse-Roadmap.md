@@ -1,3 +1,9 @@
+## Future
+
+- Will this happen? With what tech?
+- You can comment at https://github.com/wekan/wekan/issues/4578
+- You can help by sending PR to any prototype repo mentioned below
+
 ## Screenshot
 
 Supporting many more webbrowsers:
