@@ -75,7 +75,7 @@
 - https://github.com/wekan/wekan/wiki/FAQ#what-was-wekan-fork--wefork
 - Maintainer of WeKan since December 2016, xet7 (Lauri Ojansivu), about WeKan Multiverse at EU NGI Dapsi https://www.youtube.com/watch?v=BPPjiZHVeyM
 
-## Goal of upcoming WeKan Multiverse
+## WeKan Multiverse Roadmap
 
 From https://github.com/wekan/wekan/issues/4578#issuecomment-1407769397
 
