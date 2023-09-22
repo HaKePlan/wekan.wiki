@@ -1,7 +1,17 @@
+## Screenshot
+
+Supporting many more webbrowsers:
+
+<img src="https://wekan.github.io/manybrowser.png" width="100%" alt="Multiverse WeKan screenshot" />
+
+## Talks
+
 - Maintainer of WeKan since December 2016, xet7 (Lauri Ojansivu), about WeKan Multiverse at EU NGI Dapsi https://www.youtube.com/watch?v=BPPjiZHVeyM
 - https://dapsi.ngi.eu/20-new-solutions-to-bring-the-power-of-data-back-to-peoples-hands/
 - https://dapsi.ngi.eu/hall-of-fame/multiverse/
 - WeKan Open Source kanban: add multiple Import/Export/Sync options and UI Designer, making it possible to create any app.
+
+## Roadmap
 
 From https://github.com/wekan/wekan/issues/4578#issuecomment-1407769397
 
