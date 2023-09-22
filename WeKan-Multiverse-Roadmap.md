@@ -29,6 +29,10 @@ From https://github.com/wekan/wekan/issues/4578#issuecomment-1407769397
   - Netscape, IE, etc all browsers at all OS/CPU
   - FreeDOS: Dillo, Arachne
   - Text based browsers: Lynx, Links, w3m (sudo apt-get install w3m w3m-img)
+- Graphics:
+  - Raphael JS, supports also many legacy browsers, with VML and SVG graphics https://dmitrybaranovskiy.github.io/raphael/ 
+  - Related forked repos for various graphics at https://github.com/raphaeljsorg
+  - Or alternatively, just use HTML4, images, imagemaps etc to be compatible to non-Javascript browsers
 - Programming language alternatives:
   - Optionally, use some transpiler:
     - Haxe https://haxe.org
