@@ -7,6 +7,7 @@
 - Kanboard (MIT, PHP) is at maintenance mode, no major new feature development. There is still security fixes etc. https://github.com/kanboard/kanboard
 - NextCloud said at NextCloud Conference https://www.youtube.com/watch?v=H8KHXnH4NKs , that Deck (AGPL-3.0, PHP) https://github.com/nextcloud/deck is for being lightweight kanban, and to not have full Project Management features like OpenProject (GPL-3.0, RoR) https://github.com/opf/openproject
 - Planka (Node.js/PostgreSQL/Sails.js) https://github.com/plankanban/planka changed from MIT to AGPL-3.0, so there is MIT fork at https://github.com/RARgames/4gaBoards
+- Godello (Godot) https://github.com/alfredbaudisch/Godello can save locally, maybe no multi-user support yet
 
 ### Propietary kanban
 
