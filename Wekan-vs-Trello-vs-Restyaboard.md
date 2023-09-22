@@ -21,6 +21,8 @@ Not maintained:
 
 - RestyaBoard (OSL-3.0, PHP/Python/Java/JS) is not developed anymore, there is no commits after Mar 12, 2022: https://github.com/RestyaPlatform/board/issues/4426
 
+Other kanbans maybe listed at https://github.com/KanRule
+
 ### Propietary kanban
 
 - Atlassian is retiring self-managed server offerings https://www.atlassian.com/blog/platform/atlassian-server-is-going-away-next-steps
