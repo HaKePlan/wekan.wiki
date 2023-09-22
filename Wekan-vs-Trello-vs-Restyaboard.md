@@ -7,7 +7,6 @@ MIT:
 - WeKan (MIT, Node.js/MongoDB/Meteor) is maintained, major features being added, see https://github.com/wekan/wekan/wiki/Deep-Dive-Into-WeKan
 - Kanboard (MIT, PHP) is at maintenance mode, no major new feature development. There is still security fixes etc. https://github.com/kanboard/kanboard
 - 4gaBoards (MIT, Node.js/Sails.js/PostgreSQL) https://github.com/RARgames/4gaBoards is maintained fork of Planka
-
 - Godello (MIT, Godot) https://github.com/alfredbaudisch/Godello can save locally, maybe no multi-user support yet
 - Rust TUI kanban (MIT, Rust) https://github.com/yashs662/rust_kanban is maintained
 
