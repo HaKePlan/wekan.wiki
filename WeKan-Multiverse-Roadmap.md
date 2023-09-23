@@ -43,7 +43,9 @@ Are you fed up? Need some therapy? Write a webbrowser!
 - Maybe with long poll, or other way to live update
 - For internal corporate networks where websockets are not allowed
 
-## Browsers that do not support Javascript, or have Javascript disabled for security reasons
+## Browsers that do not support Javascript
+
+or have Javascript disabled for security reasons.
 
 - Netsurf https://www.netsurf-browser.org/downloads/ , Development Builds https://ci.netsurf-browser.org/builds/
   - RISC OS https://www.riscosopen.org/content/downloads , https://www.riscosdev.com/direct/
