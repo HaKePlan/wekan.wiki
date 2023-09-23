@@ -32,7 +32,7 @@ Are you fed up? Need some therapy? Write a webbrowser!
   - https://news.ycombinator.com/item?id=37608580
 - Ladybird
   - https://www.ladybird.dev
-  - https://github.com/SerenityOS/serenity/tree/master/Ladybird
+  - Repo https://github.com/SerenityOS/serenity/tree/master/Ladybird
 
 ## Browsers that have Javascript
 
