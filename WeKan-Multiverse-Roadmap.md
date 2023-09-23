@@ -64,6 +64,7 @@ or have Javascript disabled for security reasons.
 - PostgreSQL
 - Migrations between databases
 - Using many databases at the same time
+- Offline https://news.ycombinator.com/item?id=37584049
 
 ## Graphics
 
