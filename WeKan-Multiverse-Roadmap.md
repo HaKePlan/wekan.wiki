@@ -21,40 +21,68 @@ Supporting many more webbrowsers:
 
 From https://github.com/wekan/wekan/issues/4578#issuecomment-1407769397
 
-- Support more databases, like SQLite and PostgreSQL, and support migrations between databases
-- For browsers that have Javascript, use Javascript to add drag-drop etc Javascript features, and hide UI elements like buttons etc that are for non-Javascript
-- Work without Websockets (maybe with long poll, or other way), for internal corporate networks where websockets are not allowed
-- Work at browsers that do not support Javascript, or have Javascript is disabled for security reasons:
-  - Netsurf https://www.netsurf-browser.org/downloads/ , Development Builds https://ci.netsurf-browser.org/builds/
-    - RISC OS https://www.riscosopen.org/content/downloads , https://www.riscosdev.com/direct/
-    - ReactOS https://reactos.org , https://github.com/howinfo/howinfo/wiki/ReactOS
-    - Redox OS https://www.redox-os.org
-    - Haiku, Linux, Windows, Amiga, Atari etc       
-  - Amiga: AWeb, iBrowse
-  - Dillo Webbrowser at FreeDOS https://github.com/wekan/wekan/issues/4578#issuecomment-1248525591
-  - Netscape, IE, etc all browsers at all OS/CPU
-  - FreeDOS: Dillo, Arachne
-  - Text based browsers: Lynx, Links, w3m (sudo apt-get install w3m w3m-img)
-- Graphics:
-  - Raphael JS, supports also many legacy browsers, with VML and SVG graphics https://dmitrybaranovskiy.github.io/raphael/ 
-  - Related forked repos for various graphics at https://github.com/raphaeljsorg
-  - Or alternatively, just use HTML4, images, imagemaps etc to be compatible to non-Javascript browsers
-- Programming language alternatives:
-  - Optionally, use some transpiler:
-    - Haxe https://haxe.org
-    - Wax https://github.com/xet7/wax
-    - Nim https://nim-lang.org
-    - V https://vlang.io
-  - Cross-platform C89 code for 30+ OS/CPU like at https://github.com/xet7/darkesthour
-  - Embedded webserver, for example:
-    - C https://github.com/wekan/hx/blob/main/prototypes/code/webserver/works/c/server.c
-    - Sandstorm https://sandstorm.io , https://github.com/sandstorm-io/sandstorm
-      - Rust https://github.com/dwrensha/sandstorm-rawapi-example-rust
-      - C++ https://github.com/dwrensha/sandstorm-rawapi-example
-- Benchmarks, for selecting programming language:
-  - https://github.com/wekan/hx/tree/main/prototypes/code/webserver
-  - https://www.techempower.com/benchmarks/
-  - https://github.com/TechEmpower/FrameworkBenchmarks/tree/master/frameworks
+## Support more databases
+
+- SQLite
+- PostgreSQL
+- Migrations between databases
+- Using many databases at the same time
+
+## Graphics
+- Raphael JS, supports also many legacy browsers, with VML and SVG graphics https://dmitrybaranovskiy.github.io/raphael/ 
+- Related forked repos for various graphics at https://github.com/raphaeljsorg
+- Or alternatively, just use HTML4, images, imagemaps etc to be compatible to non-Javascript browsers
+
+## Programming language alternatives
+- Optionally, use some transpiler:
+  - Haxe https://haxe.org
+  - Wax https://github.com/xet7/wax
+  - Nim https://nim-lang.org
+  - V https://vlang.io
+- Cross-platform C89 code for 30+ OS/CPU like at https://github.com/xet7/darkesthour
+- Embedded webserver, for example:
+  - C https://github.com/wekan/hx/blob/main/prototypes/code/webserver/works/c/server.c
+  - Sandstorm https://sandstorm.io , https://github.com/sandstorm-io/sandstorm
+  - Rust https://github.com/dwrensha/sandstorm-rawapi-example-rust
+    - C++ https://github.com/dwrensha/sandstorm-rawapi-example
+
+## Benchmarks, for selecting programming language:
+- https://github.com/wekan/hx/tree/main/prototypes/code/webserver
+- https://www.techempower.com/benchmarks/
+- https://github.com/TechEmpower/FrameworkBenchmarks/tree/master/frameworks
+
+## Browsers that have Javascript
+
+- Use Javascript to add drag-drop etc Javascript features, and hide UI elements like buttons etc that are for non-Javascript
+
+## Work in browsers without Websockets
+
+- Maybe with long poll, or other way
+- For internal corporate networks where websockets are not allowed
+
+## Browsers that do not support Javascript, or have Javascript disabled for security reasons
+
+- Netsurf https://www.netsurf-browser.org/downloads/ , Development Builds https://ci.netsurf-browser.org/builds/
+  - RISC OS https://www.riscosopen.org/content/downloads , https://www.riscosdev.com/direct/
+  - ReactOS https://reactos.org , https://github.com/howinfo/howinfo/wiki/ReactOS
+  - Redox OS https://www.redox-os.org
+  - Haiku, Linux, Windows, Amiga, Atari etc       
+- Amiga: AWeb, iBrowse
+- Dillo Webbrowser at FreeDOS https://github.com/wekan/wekan/issues/4578#issuecomment-1248525591
+- Netscape, IE, etc all browsers at all OS/CPU
+- FreeDOS: Dillo, Arachne
+- Text based browsers: Lynx, Links, w3m (sudo apt-get install w3m w3m-img)
+
+## Browsers developed for therapy reasons
+
+- Gosub Browser
+  - https://adayinthelifeof.nl/2023/09/22/browsers.html
+  - Repo https://github.com/jaytaph/gosub-browser
+  - https://codemusings.nl/@jaytaph/p/MQpHToAx8c1KXyU98Auip4
+  - https://news.ycombinator.com/item?id=37608580
+- Ladybird
+  - https://www.ladybird.dev
+  - https://github.com/SerenityOS/serenity/tree/master/Ladybird
 
 ## Screenshot of Multiverse WeKan at FreeDOS Dillo
 
