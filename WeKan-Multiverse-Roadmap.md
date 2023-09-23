@@ -57,6 +57,9 @@ or have Javascript disabled for security reasons.
 - Netscape, IE, etc all browsers at all OS/CPU
 - FreeDOS: Dillo, Arachne
 - Text based browsers: Lynx, Links, w3m (sudo apt-get install w3m w3m-img)
+- Ancient browsers:
+  - http://9p.sdf.org/who/tweedy/ancient_browsers/
+  - https://news.ycombinator.com/item?id=34981257
 
 ## Browsers that are programmable
 
