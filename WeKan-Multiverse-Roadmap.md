@@ -25,7 +25,7 @@ From https://github.com/wekan/wekan/issues/4578#issuecomment-1407769397
 
 Are you fed up? Need some therapy? Write a webbrowser!
 
-- Gosub Browser
+- Gosub
   - https://adayinthelifeof.nl/2023/09/22/browsers.html
   - Repo https://github.com/jaytaph/gosub-browser
   - https://codemusings.nl/@jaytaph/p/MQpHToAx8c1KXyU98Auip4
