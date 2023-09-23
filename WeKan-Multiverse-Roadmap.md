@@ -58,6 +58,11 @@ or have Javascript disabled for security reasons.
 - FreeDOS: Dillo, Arachne
 - Text based browsers: Lynx, Links, w3m (sudo apt-get install w3m w3m-img)
 
+## Browsers that are programmable
+
+- Nyxt
+  - https://github.com/atlas-engineer/nyxt
+
 ## Support more databases
 
 - SQLite
