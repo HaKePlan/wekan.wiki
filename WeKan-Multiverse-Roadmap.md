@@ -38,9 +38,9 @@ Are you fed up? Need some therapy? Write a webbrowser!
 
 - Use Javascript to add drag-drop etc Javascript features, and hide UI elements like buttons etc that are for non-Javascript
 
-## Work in browsers without Websockets
+## Browsers without using Websockets
 
-- Maybe with long poll, or other way
+- Maybe with long poll, or other way to live update
 - For internal corporate networks where websockets are not allowed
 
 ## Browsers that do not support Javascript, or have Javascript disabled for security reasons
