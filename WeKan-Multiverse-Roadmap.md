@@ -26,6 +26,7 @@ From https://github.com/wekan/wekan/issues/4578#issuecomment-1407769397
 - Web Sustainability Guidelines (WSG) 1.0 at a Glance
   - https://w3c.github.io/sustyweb/glance.html
   - Minimize size, support all devices https://w3c.github.io/sustyweb/#benefits-90
+- Other standards? https://news.ycombinator.com/item?id=36675451
 
 ## Browsers developed for therapy reasons
 
