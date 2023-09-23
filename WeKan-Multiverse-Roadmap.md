@@ -84,6 +84,8 @@ or have Javascript disabled for security reasons.
   - Sandstorm https://sandstorm.io , https://github.com/sandstorm-io/sandstorm
   - Rust https://github.com/dwrensha/sandstorm-rawapi-example-rust
     - C++ https://github.com/dwrensha/sandstorm-rawapi-example
+- Try to avoin strange NPM packages
+  - https://marvinh.dev/blog/speeding-up-javascript-ecosystem-part-6/
 
 ## Benchmarks, for selecting programming language:
 
