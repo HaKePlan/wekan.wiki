@@ -108,6 +108,7 @@ or have Javascript disabled for security reasons.
 ## Benchmarks, for selecting programming language:
 
 - https://github.com/wekan/hx/tree/main/prototypes/code/webserver
+- https://forums.meteor.com/t/performance-tests-between-meteor-3-meteor-2-help-on-format/60458
 - https://www.techempower.com/benchmarks/
 - https://github.com/TechEmpower/FrameworkBenchmarks/tree/master/frameworks
 
