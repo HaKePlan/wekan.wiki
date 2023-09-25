@@ -23,7 +23,7 @@
 # <a name="Security"></a>Security
 
 * [Allow private boards only: Disable Public Boards](Allow-private-boards-only)
-* [Security Disclosure and details of Security in Wekan](https://github.com/wekan/wekan/blob/master/SECURITY.md)
+* [Security Disclosure and details of Security in Wekan](https://github.com/wekan/wekan/blob/main/SECURITY.md)
 * [Security issues](https://github.com/wekan/wekan/issues?q=is%3Aissue+is%3Aopen+label%3ASecurity)
 * [Password Hashing](Password-Hashing)
 
@@ -32,7 +32,7 @@
 * [Add more RAM to Node.js to prevent crash](https://github.com/wekan/wekan/issues/3585)
 * [Clustering AWS etc](AWS)
 * [Scaling](Scaling)
-* [Kubernetes](https://github.com/wekan/wekan/tree/master/helm/wekan)
+* [Kubernetes](https://github.com/wekan/wekan/tree/main/helm/wekan)
 * [Redis Oplog](https://github.com/cult-of-coders/redis-oplog)
 * [Meteor Scaling](https://galaxy-guide.meteor.com/scaling.html) at [Meteor Cloud](https://www.meteor.com/cloud)
 * [Scaling at Meteor forums](https://forums.meteor.com/t/meteor-scaling-performance-best-practices/52886/16)

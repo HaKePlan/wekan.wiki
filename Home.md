@@ -17,5 +17,5 @@ There are various ways to get started with Wekan:
 If you still have questions, check out the [[FAQ]]!
 
 [kanban board]: https://en.wikipedia.org/wiki/Kanban_board
-[mit license]: https://github.com/wekan/wekan/blob/master/LICENSE
+[mit license]: https://github.com/wekan/wekan/blob/main/LICENSE
 [sandstorm app demo]: https://demo.sandstorm.io/appdemo/m86q05rdvj14yvn78ghaxynqz7u2svw6rnttptxx49g1785cdv1h

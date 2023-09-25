@@ -14,8 +14,8 @@ where is added new custom fields, that are not default.
 
 ## Admin Panel / Translation
 
-- Language: https://github.com/wekan/wekan/blob/master/imports/i18n/languages.js
-- Text, source string In English: https://github.com/wekan/wekan/blob/master/imports/i18n/data/en.i18n.json
+- Language: https://github.com/wekan/wekan/blob/main/imports/i18n/languages.js
+- Text, source string In English: https://github.com/wekan/wekan/blob/main/imports/i18n/data/en.i18n.json
 - Translation text: Your new translation custom string
 
 ## Source

@@ -8,7 +8,7 @@ After you have sent new theme as pull request, you see it as open pull request:
 https://github.com/wekan/wekan/pulls?q=is%3Apr+theme+is%3Aopen
 
 And when I have merged it to Wekan, that theme will be in next Wekan release, listed at ChangeLog:
-https://github.com/wekan/wekan/blob/master/CHANGELOG.md
+https://github.com/wekan/wekan/blob/main/CHANGELOG.md
 
 At Wekan Snap page you see with webpage reload, when new version has been released:
 https://snapcraft.io/wekan

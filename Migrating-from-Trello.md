@@ -1,5 +1,5 @@
 Importing attachments from Trello:
-- https://github.com/wekan/wekan/tree/master/trello
+- https://github.com/wekan/wekan/tree/main/trello
 - https://github.com/wekan/trello-board-exporter
 - https://github.com/wekan/wekan/issues/4877
 - https://github.com/wekan/trello-backup

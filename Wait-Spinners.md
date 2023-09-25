@@ -4,7 +4,7 @@ When Wekan is loading big board, selected Wait Spinner animation is shown.
 
 # Allowed Wait Spinners
 
-[Source](https://github.com/wekan/wekan/blob/master/config/const.js#L52-L61)
+[Source](https://github.com/wekan/wekan/blob/main/config/const.js#L52-L61)
 
 Currently:
 ```
@@ -48,6 +48,6 @@ https://app.transifex.com/wekan/
 
 # Original English source
 
-https://github.com/wekan/wekan/blob/master/i18n/en.i18n.json
+https://github.com/wekan/wekan/blob/main/i18n/en.i18n.json
 
 
