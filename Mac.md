@@ -33,9 +33,9 @@ ifconfig | grep broadcast | grep 'inet ' | cut -d: -f2 | awk '{ print $2}' | cut
 nano docker-compose.yml-arm64
 ```
 4. Change ROOT_URL to be your IP address, like http://192.168.0.100 :
-```
+
 https://github.com/wekan/wekan/blob/main/docker-compose.yml-arm64#L185
-```
+
 5. Save and exit: Cmd-o Enter Cmd-x.
 
 6. Start WeKan:
