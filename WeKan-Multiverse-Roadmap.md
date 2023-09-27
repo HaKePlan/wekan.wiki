@@ -8,14 +8,14 @@
 
 - Using parts of frameworks as separate packages, like:
   - Authentication, like OAuth2, Gmail, etc
-  - Option to not use websockets, because at some corporate networks do not allow them.
-  - Option to not have Javascript at frontend, having SSR only. Working with and without Javascript at frontend. Like ufront tried.
-    - https://github.com/ufront/ufront
-    - https://jasono.co/2020/10/03/im-going-to-write-a-web-app-framework-again-maybe-well-see/
-  - Storing session to database, for round robin
-    - https://github.com/wekan/wekan/issues/5120
-    - https://stackoverflow.com/questions/65547266/how-to-store-my-session-mysql-with-express-mysql-session
-  - Not having build step. Keep all files at directories they currently are, with understandable directory structure naming, like per feature directory name, and under that parts of that features by name. Cache dependencies. Do not uglify.
+- Option to not use websockets, because at some corporate networks do not allow them.
+- Option to not have Javascript at frontend, having SSR only. Working with and without Javascript at frontend. Like ufront tried.
+  - https://github.com/ufront/ufront
+  - https://jasono.co/2020/10/03/im-going-to-write-a-web-app-framework-again-maybe-well-see/
+- Storing session to database, for round robin
+  - https://github.com/wekan/wekan/issues/5120
+  - https://stackoverflow.com/questions/65547266/how-to-store-my-session-mysql-with-express-mysql-session
+- Not having build step. Keep all files at directories they currently are, with understandable directory structure naming, like per feature directory name, and under that parts of that features by name. Cache dependencies. Do not uglify.
 
 ## Screenshot
 
