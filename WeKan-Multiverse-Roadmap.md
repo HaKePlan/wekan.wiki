@@ -21,7 +21,7 @@
       - Feature part name 1
       - Feature part name 2
   - Only use file from it's location on page where it is needed
-  - Cache dependencies
+  - Cache dependencies. Make possible coding offline.
   - Do not uglify
 - How to not become slow and unresponsive after a week https://github.com/wekan/wekan/issues/5140
   - Run code like CGI, release all memory
