@@ -6,6 +6,7 @@
 
 ## Wishes to all web frameworks
 
+- Documentation about how to upgrade, all required steps. Or alternatively, a script that does changes required to upgrade.
 - Using parts of frameworks as separate packages, like:
   - Authentication, like OAuth2, Gmail, etc
 - Option to not use websockets, because at some corporate networks do not allow them.
