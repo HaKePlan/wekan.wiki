@@ -4,6 +4,17 @@
 - You can comment at https://github.com/wekan/wekan/issues/4578
 - You can help by sending PR to any prototype repo mentioned below
 
+## Wishes for frameworks
+
+- Using parts of frameworks as separate packages, like:
+  - Authentication, like OAuth2, Gmail, etc
+  - Option to not use websockets DDP, because at some corporate networks do not allow them.
+  - Email
+  - Storing session to database, for round robin
+    - https://github.com/wekan/wekan/issues/5120
+    - https://stackoverflow.com/questions/65547266/how-to-store-my-session-mysql-with-express-mysql-session
+  - Not having build step. Keep all files at directories they currently are, with understandable directory structure namig. Cache dependencies. Do not uglify.
+
 ## Screenshot
 
 Supporting many more webbrowsers:
