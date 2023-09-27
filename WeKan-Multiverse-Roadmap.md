@@ -13,6 +13,7 @@
 - Option to not have Javascript at frontend, having SSR only. Working with and without Javascript at frontend, like ufront did.
   - https://github.com/ufront/ufront
   - https://jasono.co/2020/10/03/im-going-to-write-a-web-app-framework-again-maybe-well-see/
+  - Please do not discontinue HTML (no Javascript) version https://news.ycombinator.com/item?id=37558372
 - Storing session to database, for round robin
   - https://github.com/wekan/wekan/issues/5120
   - https://stackoverflow.com/questions/65547266/how-to-store-my-session-mysql-with-express-mysql-session
