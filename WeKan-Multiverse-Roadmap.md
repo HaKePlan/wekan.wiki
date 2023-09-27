@@ -26,6 +26,10 @@
 - How to not become slow and unresponsive after a week https://github.com/wekan/wekan/issues/5140
   - Run code like CGI, release all memory
 - Looking for most CPU/OS cross-platform web frameworks
+- Both On-Premise AND MultiCloud possible
+  - https://github.com/serverless/multicloud
+  - https://github.com/xet7/multicloud
+- License: MIT and other https://copyfree.org
 
 ## Screenshot
 
