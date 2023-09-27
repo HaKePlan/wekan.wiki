@@ -26,7 +26,7 @@
   - Do not uglify
 - How to not become slow and unresponsive after a week https://github.com/wekan/wekan/issues/5140
   - Run code like CGI, release all memory
-- Looking for most CPU/OS cross-platform web frameworks
+- Looking for most cross-platform web frameworks, supporting many different CPU, OS and database. 
 - Both On-Premise AND MultiCloud possible
   - https://github.com/serverless/multicloud
   - https://github.com/xet7/multicloud
