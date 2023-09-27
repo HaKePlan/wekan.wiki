@@ -32,6 +32,17 @@
   - https://github.com/xet7/multicloud
 - License: MIT and other https://copyfree.org
 
+## List of realtime web frameworks
+
+- Meteor
+  - https://www.meteor.com
+  - https://github.com/meteor/meteor
+- Helene
+  - https://forums.meteor.com/t/helene-a-lightweight-real-time-web-framework-for-node-js-and-bun/60626
+  - https://github.com/leonardoventurini/helene
+  - https://www.npmjs.com/package/helene
+- Any others?
+
 ## Screenshot
 
 Supporting many more webbrowsers:
