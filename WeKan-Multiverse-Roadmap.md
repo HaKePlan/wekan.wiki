@@ -4,7 +4,7 @@
 - You can comment at https://github.com/wekan/wekan/issues/4578
 - You can help by sending PR to any prototype repo mentioned below
 
-## Wishes for all web frameworks
+## Wishes to all web frameworks
 
 - Using parts of frameworks as separate packages, like:
   - Authentication, like OAuth2, Gmail, etc
