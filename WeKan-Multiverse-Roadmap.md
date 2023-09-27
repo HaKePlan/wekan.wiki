@@ -67,7 +67,7 @@ Are you fed up? Need some therapy? Write a webbrowser!
 
 ## Browsers without using Websockets
 
-- Maybe with long poll, or other way to live update
+- Maybe with long poll. Or no live update, require webpage reload.
 - For internal corporate networks where websockets are not allowed
 
 ## Browsers that do not support Javascript
