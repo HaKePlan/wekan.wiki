@@ -1,3 +1,11 @@
+Reply from customer at 2023-09-29 about WeKan v7.08
+
+> The good thing is that that new version is working really well and being able to spread the load between 4 OpenShift pods changes everything.
+
+Maybe related to:
+- https://github.com/wekan/wekan/pull/5136
+- https://github.com/wekan/wekan/issues/5000
+
 [Optimizing Nested Imports](https://zodern.me/posts/nested-imports/)
 
 ## Scaling [Wekan Snap with Automatic Updates](https://github.com/wekan/wekan-snap/wiki/Install)
