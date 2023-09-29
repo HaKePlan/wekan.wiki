@@ -33,3 +33,8 @@ Reorder with drag drop:
 - Opened Card: Checklists
 - Opened Card: Checklist Items
 
+## Drag code examples
+
+- Draggable objects
+  - https://www.redblobgames.com/making-of/draggable/
+  - https://news.ycombinator.com/item?id=37703291
