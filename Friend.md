@@ -4,7 +4,9 @@ WeKan:
 - integration to Friend TODO list https://github.com/FriendUPCloud/friendup/issues/114
 - timezone https://github.com/wekan/wekan/wiki/Timezone
 
-Friend Cloud OS: Secure encrypted skinnable fast Open Source desktop in webbrowser/mobile/desktop app. Wekan as one app at Friend.
+Friend Desktop Cloud OS:
+- Secure encrypted skinnable fast Open Source desktop in webbrowser/mobile/desktop app
+- WeKan as app at Friend
 
 ## Chat
 
