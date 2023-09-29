@@ -38,3 +38,4 @@ Reorder with drag drop:
 - Draggable objects
   - https://www.redblobgames.com/making-of/draggable/
   - https://news.ycombinator.com/item?id=37703291
+- Fixed Drag at Ubuntu Touch Morph browser https://github.com/wekan/wekan/commit/af63259f091cb2ade84493a288ea37c53cd37321
