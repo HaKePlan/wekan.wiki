@@ -1,3 +1,15 @@
+https://learn.microsoft.com/en-us/windows/wsl/install
+
+```
+wsl --install
+
+wsl --list --online
+
+wsl --install -d Ubuntu-22.04
+```
+
+https://ubuntu.com/blog/ubuntu-wsl-enable-systemd
+
 ## If GitHub problems in WSL
 
 If you have these problems in WSL:
