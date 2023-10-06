@@ -134,3 +134,10 @@ Then you can build Wekan with
 ```
 docker-compose up -d --build
 ```
+
+## macOS Finder: Show hidden files
+
+Q: Is there file manager, that shows all files and directories that are at directory? Or should I use mc at zsh? For example, if there is directory /Users/username/repos, it is not visible in Finder, until I move it to /Users/username/Downloads/repos
+
+A: I just add my home directory to the list of favorites. You can also just go to any directory you want with CMD+Shift+G .
+CMD+Shift+Period toggles hidden files on and off
