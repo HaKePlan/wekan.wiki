@@ -258,11 +258,12 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - https://github.com/cloudflare/d1-northwind
     - https://github.com/xet7/d1-northwind
   - Kysely Query builder for D1 SQLite database
+    - https://codedamn.com/news/product/dont-use-prisma
+    - https://news.ycombinator.com/item?id=37804072
     - https://kysely.dev
     - https://github.com/kysely-org/kysely
     - https://www.npmjs.com/package/kysely
     - Awesome Kysely https://github.com/kysely-org/awesome-kysely
-    - https://www.npmjs.com/package/prisma-kysely
     - Older database examples: https://github.com/cloudflare/db-connect
   - Hono
     - https://blog.yusu.ke/hono-htmx-cloudflare/
