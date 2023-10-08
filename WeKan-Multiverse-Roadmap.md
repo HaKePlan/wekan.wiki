@@ -265,6 +265,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - https://news.ycombinator.com/item?id=37165054
     - https://github.com/yusukebe/hono-htmx
     - https://github.com/xet7/hono-htmx
+    - https://developers.cloudflare.com/pages/framework-guides/
   - WebGPU
     - https://blog.cloudflare.com/webgpu-in-workers/
     - https://news.ycombinator.com/item?id=37673999
