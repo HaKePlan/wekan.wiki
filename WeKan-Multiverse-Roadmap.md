@@ -255,3 +255,8 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - https://news.ycombinator.com/item?id=37165054
     - https://github.com/yusukebe/hono-htmx
     - https://github.com/xet7/hono-htmx
+  - WebGPU
+    - https://blog.cloudflare.com/webgpu-in-workers/
+    - https://news.ycombinator.com/item?id=37673999
+  - CloudFlare TV https://cloudflare.tv
+  - CloudFlare https://cloudflare.com
