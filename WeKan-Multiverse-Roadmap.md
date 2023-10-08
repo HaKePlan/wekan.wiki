@@ -244,6 +244,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - https://developers.cloudflare.com/pages/framework-guides/
     - https://developers.cloudflare.com/pages/
     - https://developers.cloudflare.com/workers/
+    - https://developers.cloudflare.com/pages/platform/language-support-and-tools/
     - https://miniflare.dev
     - https://blog.cloudflare.com/workers-playground/
   - D1 SQLite
