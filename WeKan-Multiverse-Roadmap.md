@@ -245,6 +245,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
   - D1 SQLite
     - https://blog.cloudflare.com/introducing-d1/
     - https://www.cloudflare.com/developer-platform/d1/
+    - https://blog.cloudflare.com/hyperdrive-making-regional-databases-feel-distributed/
   - Northwind Traders example
     - https://northwind.d1sql.com
     - https://github.com/cloudflare/d1-northwind
