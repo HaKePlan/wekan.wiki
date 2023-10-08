@@ -240,8 +240,11 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - Uses Bash script and CLI binaries to migerate text data and attachments from MongoDB to SQLite and Minio
     - There is Node.js, Go etc drivers for using Minio
 - CloudFlare Workers
+  - Miniflare
+    - https://miniflare.dev
   - D1 SQLite
     - https://blog.cloudflare.com/introducing-d1/
+    - https://www.cloudflare.com/developer-platform/d1/
   - Northwind Traders example
     - https://northwind.d1sql.com
     - https://github.com/cloudflare/d1-northwind
