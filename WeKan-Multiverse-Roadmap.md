@@ -241,6 +241,8 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - There is Node.js, Go etc drivers for using Minio
 - CloudFlare Workers
   - Developing
+    - https://developers.cloudflare.com/workers/
+    - https://developers.cloudflare.com/pages/
     - https://miniflare.dev
     - https://blog.cloudflare.com/workers-playground/
   - D1 SQLite
