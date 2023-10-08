@@ -251,6 +251,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - https://github.com/kysely-org/kysely
     - https://www.npmjs.com/package/kysely
     - Awesome Kysely https://github.com/kysely-org/awesome-kysely
+    - https://www.npmjs.com/package/prisma-kysely
     - Older database examples: https://github.com/cloudflare/db-connect
   - Hono
     - https://blog.yusu.ke/hono-htmx-cloudflare/
