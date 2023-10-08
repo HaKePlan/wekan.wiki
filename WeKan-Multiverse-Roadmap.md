@@ -239,3 +239,18 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
   - Features:
     - Uses Bash script and CLI binaries to migerate text data and attachments from MongoDB to SQLite and Minio
     - There is Node.js, Go etc drivers for using Minio
+- CloudFlare Workers
+  - Northwind Traders example
+    - https://northwind.d1sql.com
+    - https://github.com/cloudflare/d1-northwind
+    - https://github.com/xet7/d1-northwind
+  - Kysely Query builder for D1 SQLite database
+    - https://kysely.dev
+    - https://github.com/kysely-org/kysely
+    - https://www.npmjs.com/package/kysely
+    - Awesome Kysely https://github.com/kysely-org/awesome-kysely
+  - Hono
+    - https://blog.yusu.ke/hono-htmx-cloudflare/
+    - https://news.ycombinator.com/item?id=37165054
+    - https://github.com/yusukebe/hono-htmx
+    - https://github.com/xet7/hono-htmx
