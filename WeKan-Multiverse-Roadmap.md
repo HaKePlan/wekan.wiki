@@ -248,6 +248,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - https://miniflare.dev
     - https://blog.cloudflare.com/workers-playground/
   - D1 SQLite
+    - https://blog.cloudflare.com/d1-open-beta-is-here/
     - https://blog.cloudflare.com/introducing-d1/
     - https://www.cloudflare.com/developer-platform/d1/
     - https://blog.cloudflare.com/hyperdrive-making-regional-databases-feel-distributed/
