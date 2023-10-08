@@ -248,6 +248,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
     - https://miniflare.dev
     - https://blog.cloudflare.com/workers-playground/
   - D1 SQLite
+    - https://developers.cloudflare.com/d1/platform/community-projects/#d1-adapter-for-kysely-orm
     - https://blog.cloudflare.com/d1-open-beta-is-here/
     - https://blog.cloudflare.com/introducing-d1/
     - https://www.cloudflare.com/developer-platform/d1/
