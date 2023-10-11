@@ -277,3 +277,6 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
   - CloudFlare TV https://cloudflare.tv
   - CloudFlare https://cloudflare.com
   - TODO example with KV https://github.com/wekan/cloudflare-workers-todos
+- Swap microframework, vs HTMX
+  - https://github.com/josephernest/Swap
+  - https://news.ycombinator.com/item?id=35991783
