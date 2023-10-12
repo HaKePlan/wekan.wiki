@@ -43,10 +43,11 @@
   - https://www.meteor.com
   - https://github.com/meteor/meteor
 - Helene
-  - https://forums.meteor.com/t/helene-a-lightweight-real-time-web-framework-for-node-js-and-bun/60626
-  - https://github.com/leonardoventurini/helene
-  - https://www.npmjs.com/package/helene
-  - https://discord.com/invite/PbY36PU75C
+  - Forum Post https://forums.meteor.com/t/helene-a-lightweight-real-time-web-framework-for-node-js-and-bun/60626
+  - Repo https://github.com/leonardoventurini/helene
+  - Discussions https://github.com/leonardoventurini/helene/discussions
+  - NPM package https://www.npmjs.com/package/helene
+  - Discord https://discord.com/invite/PbY36PU75C
 - Any others?
 
 ## Screenshot
