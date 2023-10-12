@@ -8,6 +8,10 @@
     <img src="https://wekan.github.io/upgrade-meteor3-new.png" width="100%" alt="Meteor 3.0 upgrading dependencies" />
   - But what if adding dependency adds some more error messages? Probably that depends on error message, like here when
     trying to upgrade to Meteor 3.0 alpha 15: https://github.com/wekan/wekan/issues/5142
+  - https://forums.meteor.com/t/my-journey-towards-meteor-3-0/60001/23
+    - https://github.com/bratelefant/Meteor-Files
+    - https://github.com/bratelefant/meteor-roles
+    - https://github.com/bratelefant/meteor-multitenancy
 
 ## Screenshot of Meteor WeKan
 
