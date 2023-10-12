@@ -46,6 +46,7 @@
   - https://forums.meteor.com/t/helene-a-lightweight-real-time-web-framework-for-node-js-and-bun/60626
   - https://github.com/leonardoventurini/helene
   - https://www.npmjs.com/package/helene
+  - https://discord.com/invite/PbY36PU75C
 - Any others?
 
 ## Screenshot
