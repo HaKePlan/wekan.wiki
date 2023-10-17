@@ -16,7 +16,7 @@ DOWNLOAD:
 
 5. Copy files from steps 1-4 with USB stick or DVD to offline Windows computer
 
-6. Install `mongodb-windows-x86_64-6.0.11-signed.msi` . In installer, uncheck downloading MongoDB compass.
+6. Double click `mongodb-windows-x86_64-6.0.11-signed.msi` . In installer, uncheck downloading MongoDB compass.
 
 7. Unzip `wekan-7.09-amd64-windows.zip` , inside it is directory `bundle`, to it copy other files:
 
