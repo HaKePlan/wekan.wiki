@@ -4,7 +4,7 @@ Also see: [Windows](Windows)
 
 ## a) Wekan Windows 64bit version On-Premise
 
-DOWNLOAD:
+Right click and download files 1-4:
 
 1. [wekan-7.09-amd64-windows.zip](https://github.com/wekan/wekan/releases/download/v7.09/wekan-7.09-amd64-windows.zip)
 
