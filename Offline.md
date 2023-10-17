@@ -4,10 +4,6 @@ Also see: [Windows](Windows)
 
 ## a) Wekan Windows 64bit version On-Premise
 
-REQUIRED TO READ, HOW TO SET CORRECT SETTINGS:
-- Windows 2022 server example https://github.com/wekan/wekan/issues/5084
-- Other settings example https://github.com/wekan/wekan/issues/4932
-
 DOWNLOAD:
 
 1. [wekan-7.09-amd64-windows.zip](https://github.com/wekan/wekan/releases/download/v7.09/wekan-7.09-amd64-windows.zip)
@@ -54,6 +50,10 @@ Then Wekan will be at http://IP-ADDRESS-HRERE:2000/sign-in
 9. Double click `start-wekan.bat` to run it. Give permission to network. If it does not work, try instead with right click, Run as Administrator.
 
 10. For mobile devices, you can [create PWA app icon](PWA) using that http://IP-ADDRESS-HERE:2000/sign-in
+
+RELATED INFO:
+- Windows 2022 server example https://github.com/wekan/wekan/issues/5084
+- Other settings example https://github.com/wekan/wekan/issues/4932
 
 ## WeKan Updates
 
