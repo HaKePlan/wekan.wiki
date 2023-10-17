@@ -43,7 +43,7 @@ SET ROOT_URL=http://IP-ADDRESS-HERE:2000
 
 SET PORT=2000
 ```
-Then Wekan will be at http://IP-ADDRESS-HRERE:2000/sign-in
+Then Wekan will be at http://IP-ADDRESS-HERE:2000/sign-in , for example http://192.168.0.100/sign-in , but with your different IP address.
 
 9. Double click `start-wekan.bat` to run it. Give permission to network. If it does not work, try instead with right click, Run as Administrator.
 
