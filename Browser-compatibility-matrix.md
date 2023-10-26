@@ -40,7 +40,7 @@ Credge, Chromium Edge | Android Yes | Android | Newest | Win/Mac/Linux/Mobile
 
 Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
-Legacy Edge | No | No | Not | Not compatible with newest WeKan. Worked with Wekan v4.19 etc.
+Legacy Edge | No | No | Not | Not compatible with newest WeKan. Worked with Wekan v4.19 and before.
 
 ## MSHTML based
 
