@@ -6,7 +6,7 @@ Also see: [Windows](Windows)
 
 Right click and download files 1-4:
 
-1. [wekan-7.11-amd64-windows.zip](https://github.com/wekan/wekan/releases/download/v7.11/wekan-7.11-amd64-windows.zip)
+1. [wekan-7.12-amd64-windows.zip](https://github.com/wekan/wekan/releases/download/v7.12/wekan-7.12-amd64-windows.zip)
 
 2. [node-v14.21.4-win-x64.exe](https://github.com/wekan/node-v14-esm/releases/download/v14.21.4/node-v14.21.4-win-x64.exe)
 
@@ -18,7 +18,7 @@ Right click and download files 1-4:
 
 6. Double click `mongodb-windows-x86_64-6.0.11-signed.msi` . In installer, uncheck downloading MongoDB compass.
 
-7. Unzip `wekan-7.11-amd64-windows.zip` , inside it is directory `bundle`, to it copy other files:
+7. Unzip `wekan-7.12-amd64-windows.zip` , inside it is directory `bundle`, to it copy other files:
 
 ```
 bundle (directory)
