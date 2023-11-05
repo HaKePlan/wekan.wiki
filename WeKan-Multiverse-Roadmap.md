@@ -144,6 +144,7 @@ or have Javascript disabled for security reasons.
 ## Programming language alternatives
 
 - Optionally, use some transpiler:
+  - https://en.wikipedia.org/wiki/Source-to-source_compiler
   - Haxe https://haxe.org , with HaxeUI [GUI/WebUI](http://haxeui.org/) and [TUI](https://github.com/haxeui/haxeui-pdcurses)
   - Wax https://github.com/xet7/wax
   - Nim https://nim-lang.org
