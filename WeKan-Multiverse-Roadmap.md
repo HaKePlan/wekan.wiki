@@ -148,7 +148,11 @@ or have Javascript disabled for security reasons.
   - Wax https://github.com/xet7/wax
   - Nim https://nim-lang.org
   - V https://vlang.io
-- Cross-platform C89 code for 30+ OS/CPU like at https://github.com/xet7/darkesthour
+  - Maybe transpiling UI to/from HaxeUI XML, HTML4, HTML5, Gopher, Gemini, Lazarus, Gambas, Godot, MUI/ZUI Amiga/AROS
+
+- Cross-platform:
+  - C89 code for 30+ OS/CPU like at https://github.com/xet7/darkesthour
+  - Pascal code with TRSE https://lemonspawn.com/turbo-rascal-syntax-error-expected-but-begin/
 - Embedded webserver, for example:
   - C https://github.com/wekan/hx/blob/main/prototypes/code/webserver/works/c/server.c
   - Sandstorm https://sandstorm.io , https://github.com/sandstorm-io/sandstorm
