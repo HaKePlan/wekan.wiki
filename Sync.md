@@ -31,4 +31,5 @@ WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | |
 [Fossil SCM](https://github.com/wekan/wekan/issues/5145) |  |  | |
 [Focalboard](https://github.com/wekan/wekan/issues/4659) |  |  |  |
 [Notion](https://github.com/wekan/wekan/issues/4659) |  |  |  |
+[Todoist](https://github.com/wekan/wekan/issues/4659) |  |  |  |
 
