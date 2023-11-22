@@ -22,7 +22,7 @@ LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
 WeKan | JSON | JSON | | [Subtasks](https://github.com/wekan/wekan/issues/4420)
-[Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello) | JSON | | | [Attachments](https://github.com/wekan/wekan/issues/4877)
+[Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello) | JSON | | | [Attachments](https://github.com/wekan/wekan/issues/4877), [CheckLists UserId](https://github.com/wekan/wekan/issues/4417)
 [Jira](https://github.com/wekan/wekan/wiki/Jira) | | | |
 [Asana](https://github.com/wekan/wekan/wiki/Asana) | | | |
 [Zenkit](https://github.com/wekan/wekan/wiki/ZenKit) | | | |
