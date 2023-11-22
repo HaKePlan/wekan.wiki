@@ -6,7 +6,7 @@
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-[CSV/TSV](https://github.com/wekan/wekan/wiki/CSV) | CSV/TSV | | |
+[CSV/TSV](https://github.com/wekan/wekan/wiki/CSV) | CSV/TSV | | | [Fixing](https://github.com/wekan/wekan/issues/5132)
 Excel | | XLSX | |
 
 ### Kanban
