@@ -1,9 +1,29 @@
-Import/Export/Sync with WeKan
+# Import/Export/Sync with WeKan
+
+## Partial
+
+### Spreadsheet
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-WeKan All Boards  | | Wish: [.zip](https://github.com/wekan/wekan/issues/4902) | | 
-Trello | Most | | | [Attachments](https://github.com/wekan/wekan/issues/4877)
+[CSV/TSV](https://github.com/wekan/wekan/wiki/CSV) | CSV/TSV | | |
+Excel | | XLSX | |
+
+### Kanban
+
+From | Import | Export | Sync | In Progress
+------------ | ------------- | ------------- | -------------  | -------------
+WeKan | JSON | JSON | |
+[Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello) | JSON | | | [Attachments](https://github.com/wekan/wekan/issues/4877)
+[Jira](https://github.com/wekan/wekan/wiki/Jira) | | | |
+[Asana](https://github.com/wekan/wekan/wiki/Asana) | | | |
+[Zenkit](https://github.com/wekan/wekan/wiki/ZenKit) | | | |
+
+## Wishes
+
+From | Import | Export | Sync | In Progress
+------------ | ------------- | ------------- | -------------  | -------------
+WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | | 
 [Google Tasks](https://github.com/wekan/wekan/issues/5182) |  |  | |
 [GitHub, Git-Bug, Fossil SCM, GitLab](https://github.com/wekan/wekan/issues/5145) |  |  | |
 [Focalboard](https://github.com/wekan/wekan/issues/4659) |  |  |  |
