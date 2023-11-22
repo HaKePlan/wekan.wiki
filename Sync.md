@@ -10,6 +10,7 @@ From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
 [CSV/TSV](https://github.com/wekan/wekan/wiki/CSV) | CSV/TSV | [Custom Fields](https://github.com/wekan/wekan/issues/3386), [Custom Fields value and name](https://github.com/wekan/wekan/issues/3769) | | [Fixing](https://github.com/wekan/wekan/issues/5132), [Any](https://github.com/wekan/wekan/issues/3775)
 Excel | | XLSX | |
+Board HTML |  | [Card Content](https://github.com/wekan/wekan/issues/4004), [Link to Minicard](https://github.com/wekan/wekan/issues/3812) | |
 
 ### Users
 
@@ -21,7 +22,7 @@ LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-WeKan | JSON, [Upload](https://github.com/wekan/wekan/issues/4615) [File](https://github.com/wekan/wekan/issues/2178), [Templates Name](https://github.com/wekan/wekan/issues/2727), [Cards/Lists](https://github.com/wekan/wekan/issues/2340), [Invisible](https://github.com/wekan/wekan/issues/5154), [List Color](https://github.com/wekan/wekan/issues/3615), [Comments](https://github.com/wekan/wekan/issues/4228), [Subtasks](https://github.com/wekan/wekan/issues/4420) | JSON, [Cards/Lists](https://github.com/wekan/wekan/issues/2340), [Card](https://github.com/wekan/wekan/issues/4197), [Board HTML Card Content](https://github.com/wekan/wekan/issues/4004), [Board HTML Link to Minicard](https://github.com/wekan/wekan/issues/3812), [Version](https://github.com/wekan/wekan/issues/1922) | [Bidirectional](https://github.com/wekan/wekan/issues/1322) |
+WeKan | JSON, [Upload](https://github.com/wekan/wekan/issues/4615) [File](https://github.com/wekan/wekan/issues/2178), [Templates Name](https://github.com/wekan/wekan/issues/2727), [Cards/Lists](https://github.com/wekan/wekan/issues/2340), [Invisible](https://github.com/wekan/wekan/issues/5154), [List Color](https://github.com/wekan/wekan/issues/3615), [Comments](https://github.com/wekan/wekan/issues/4228), [Subtasks](https://github.com/wekan/wekan/issues/4420) | JSON, [Cards/Lists](https://github.com/wekan/wekan/issues/2340), [Card](https://github.com/wekan/wekan/issues/4197), [Version](https://github.com/wekan/wekan/issues/1922) | [Bidirectional](https://github.com/wekan/wekan/issues/1322) |
 [Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello) | JSON | | | [Attachments](https://github.com/wekan/wekan/issues/4877), [Sandstorm Attachments](https://github.com/wekan/wekan/issues/2893), [CheckLists UserId](https://github.com/wekan/wekan/issues/4417)
 [Jira](https://github.com/wekan/wekan/wiki/Jira) | | | |
 [Asana](https://github.com/wekan/wekan/wiki/Asana) | | | |
