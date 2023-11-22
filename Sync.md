@@ -16,6 +16,7 @@ Board HTML |  | [Card Content](https://github.com/wekan/wekan/issues/4004), [Lin
 Clipboard | [Markdown](https://github.com/wekan/wekan/issues/2142) | [Markdown](https://github.com/wekan/wekan/issues/2142), [Board JSON](https://github.com/wekan/wekan/issues/1918) | |
 Text | [DragDrop](https://github.com/wekan/wekan/issues/1941) | [Boards/Swimlanes](https://github.com/wekan/wekan/issues/2185) | |
 Print | | [Board](https://github.com/wekan/wekan/issues/2794) | |
+CLI | [Sandstorm](https://github.com/wekan/wekan/issues/1695) | [Sandstorm](https://github.com/wekan/wekan/issues/1695) | |
 
 ### Users
 
