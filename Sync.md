@@ -21,7 +21,7 @@ Print | | [Board](https://github.com/wekan/wekan/issues/2794) | |
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https://github.com/wekan/wekan/issues/4654) | 
+LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https://github.com/wekan/wekan/issues/4654), [Groups](https://github.com/wekan/wekan/issues/4104) | 
 
 ### Other kanban
 
