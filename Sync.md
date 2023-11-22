@@ -19,12 +19,6 @@ Print | | [Board](https://github.com/wekan/wekan/issues/2794) | |
 CLI | [Sandstorm](https://github.com/wekan/wekan/issues/1695) | [Sandstorm](https://github.com/wekan/wekan/issues/1695) | |
 WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | | 
 
-### Users
-
-From | Import | Export | Sync | In Progress
------------- | ------------- | ------------- | -------------  | -------------
-LDAP | | | [Groups not users](https://github.com/wekan/wekan/issues/4875), [Fixing Userdata](https://github.com/wekan/wekan/issues/4654), [Username Hyphen](https://github.com/wekan/wekan/issues/4653), [Groups](https://github.com/wekan/wekan/issues/4104) | 
-
 ### Other kanban
 
 From | Import | Export | Sync | In Progress
