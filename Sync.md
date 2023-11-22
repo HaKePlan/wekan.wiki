@@ -40,14 +40,15 @@ From | Import | Export | Sync | In Progress
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-[Google Tasks](https://github.com/wekan/wekan/issues/5182) |  |  | |
 [Focalboard](https://github.com/wekan/wekan/issues/4659) |  |  |  |
+[Google Tasks](https://github.com/wekan/wekan/issues/5182) |  |  | |
 [Notion](https://github.com/wekan/wekan/issues/4659) |  |  |  |
-[Todoist](https://github.com/wekan/wekan/issues/4659) |  |  |  |
-[Todo.txt](https://github.com/wekan/wekan/issues/152) |  |  |  |
-[Redmine](https://github.com/wekan/wekan/issues/1150) |  |  |  |
 [TaskWarrior](https://github.com/wekan/wekan/issues/827)  |  |  |  |
+[Todo.txt](https://github.com/wekan/wekan/issues/152) |  |  |  |
+[Todoist](https://github.com/wekan/wekan/issues/4659) |  |  |  |
+[Redmine](https://github.com/wekan/wekan/issues/1150) |  |  |  |
 [RestyaBoard](https://github.com/wekan/wekan/issues/3181) |  |  |  |
+[Rust Kanban](https://github.com/yashs662/rust_kanban) |  |  |  |
 [Leo and Emacs Org mode](https://github.com/wekan/wekan/issues/2186)  |  |  |  |
 [Microsoft Planner](https://github.com/wekan/wekan/issues/2642)  |  |  |  |
 
