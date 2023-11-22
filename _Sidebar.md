@@ -39,6 +39,7 @@
 
 # <a name="Migrating"></a>Migrating
 
+* [Progress: Import/Export/Sync](Sync)
 * [From CSV/TSV](CSV)
 * [From Trello](Migrating-from-Trello)
 * [From Jira](Jira)
