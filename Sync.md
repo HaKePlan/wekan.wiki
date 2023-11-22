@@ -4,7 +4,7 @@
 
 [More](https://github.com/wekan/wekan/issues/4578)
 
-### WeKan
+### WeKan kanban
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
@@ -22,7 +22,7 @@ From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
 LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https://github.com/wekan/wekan/issues/4654) | 
 
-### Kanban
+### Other kanban
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
