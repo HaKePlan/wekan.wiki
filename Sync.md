@@ -44,4 +44,5 @@ WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | |
 [TaskWarrior](https://github.com/wekan/wekan/issues/827)  |  |  |  |
 [RestyaBoard](https://github.com/wekan/wekan/issues/3181) |  |  |  |
 [Leo and Emacs Org mode](https://github.com/wekan/wekan/issues/2186)  |  |  |  |
+[Microsoft Planner](https://github.com/wekan/wekan/issues/2642)  |  |  |  |
 
