@@ -1,5 +1,7 @@
 # Import/Export/Sync with WeKan
 
+Roadmap: Something works, remaining is being fixed and added.
+
 ## Partial
 
 [More](https://github.com/wekan/wekan/issues/4578)
