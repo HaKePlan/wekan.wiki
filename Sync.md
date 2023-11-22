@@ -21,7 +21,7 @@ LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-WeKan | JSON | JSON | | [Card](https://github.com/wekan/wekan/issues/4197), [Invisible](https://github.com/wekan/wekan/issues/5154), [Subtasks](https://github.com/wekan/wekan/issues/4420), [Comments](https://github.com/wekan/wekan/issues/4228)
+WeKan | JSON, [Invisible](https://github.com/wekan/wekan/issues/5154), [Comments](https://github.com/wekan/wekan/issues/4228), [Subtasks](https://github.com/wekan/wekan/issues/4420) | JSON, [Card](https://github.com/wekan/wekan/issues/4197) | [Bidirectional](https://github.com/wekan/wekan/issues/1322) |
 [Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello) | JSON | | | [Attachments](https://github.com/wekan/wekan/issues/4877), [CheckLists UserId](https://github.com/wekan/wekan/issues/4417)
 [Jira](https://github.com/wekan/wekan/wiki/Jira) | | | |
 [Asana](https://github.com/wekan/wekan/wiki/Asana) | | | |
@@ -40,4 +40,8 @@ WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | |
 [Focalboard](https://github.com/wekan/wekan/issues/4659) |  |  |  |
 [Notion](https://github.com/wekan/wekan/issues/4659) |  |  |  |
 [Todoist](https://github.com/wekan/wekan/issues/4659) |  |  |  |
+[Redmine](https://github.com/wekan/wekan/issues/1150) |  |  |  |
+[TaskWarrior](https://github.com/wekan/wekan/issues/827)  |  |  |  |
+[RestyaBoard](https://github.com/wekan/wekan/issues/3181) |  |  |  |
+[Leo and Emacs Org mode](https://github.com/wekan/wekan/issues/2186)  |  |  |  |
 
