@@ -25,5 +25,10 @@ From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
 WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | | 
 [Google Tasks](https://github.com/wekan/wekan/issues/5182) |  |  | |
-[GitHub, Git-Bug, Fossil SCM, GitLab](https://github.com/wekan/wekan/issues/5145) |  |  | |
+[GitHub](https://github.com/wekan/wekan/issues/5145) |  |  | |
+[GitLab](https://github.com/wekan/wekan/issues/5145) |  |  | |
+[Git-Bug](https://github.com/wekan/wekan/issues/5145) |  |  | |
+[Fossil SCM](https://github.com/wekan/wekan/issues/5145) |  |  | |
 [Focalboard](https://github.com/wekan/wekan/issues/4659) |  |  |  |
+[Notion](https://github.com/wekan/wekan/issues/4659) |  |  |  |
+
