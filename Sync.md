@@ -2,6 +2,8 @@
 
 ## Partial
 
+[More](https://github.com/wekan/wekan/issues/4578)
+
 ### Spreadsheet
 
 From | Import | Export | Sync | In Progress
@@ -9,7 +11,7 @@ From | Import | Export | Sync | In Progress
 [CSV/TSV](https://github.com/wekan/wekan/wiki/CSV) | CSV/TSV | | | [Fixing](https://github.com/wekan/wekan/issues/5132)
 Excel | | XLSX | |
 
-## Users
+### Users
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
