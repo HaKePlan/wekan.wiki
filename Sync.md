@@ -1,6 +1,4 @@
-# Import/Export/Sync with WeKan
-
-Roadmap: Something works, remaining is being fixed and added.
+# [Big Picture Roadmap](https://github.com/wekan/wekan/blob/main/FUTURE.md): Import/Export/Sync with WeKan
 
 ## Partial
 
