@@ -13,7 +13,7 @@ Excel | | XLSX | |
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-LDAP | | | | [Fixing](https://github.com/wekan/wekan/issues/4875
+LDAP | | | | [Fixing](https://github.com/wekan/wekan/issues/4875)
 
 ### Kanban
 
