@@ -8,7 +8,7 @@
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-[CSV/TSV](https://github.com/wekan/wekan/wiki/CSV) | CSV/TSV | | | [Fixing](https://github.com/wekan/wekan/issues/5132), [Any](https://github.com/wekan/wekan/issues/3775)
+[CSV/TSV](https://github.com/wekan/wekan/wiki/CSV) | CSV/TSV | [Custom Fields](https://github.com/wekan/wekan/issues/3386)| | [Fixing](https://github.com/wekan/wekan/issues/5132), [Any](https://github.com/wekan/wekan/issues/3775)
 Excel | | XLSX | |
 
 ### Users
