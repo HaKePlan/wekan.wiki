@@ -17,6 +17,7 @@ Clipboard | [Markdown](https://github.com/wekan/wekan/issues/2142) | [Markdown](
 Text | [DragDrop](https://github.com/wekan/wekan/issues/1941) | [Boards/Swimlanes](https://github.com/wekan/wekan/issues/2185) | |
 Print | | [Board](https://github.com/wekan/wekan/issues/2794) | |
 CLI | [Sandstorm](https://github.com/wekan/wekan/issues/1695) | [Sandstorm](https://github.com/wekan/wekan/issues/1695) | |
+WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | | 
 
 ### Users
 
@@ -35,20 +36,26 @@ From | Import | Export | Sync | In Progress
 
 ## Wishes
 
+### Other Kanban
+
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | | 
 [Google Tasks](https://github.com/wekan/wekan/issues/5182) |  |  | |
-[GitHub](https://github.com/wekan/wekan/issues/5145) |  |  | |
-[GitLab](https://github.com/wekan/wekan/issues/5145) |  |  | |
-[Git-Bug](https://github.com/wekan/wekan/issues/5145) |  |  | |
-[Fossil SCM](https://github.com/wekan/wekan/issues/5145) |  |  | |
 [Focalboard](https://github.com/wekan/wekan/issues/4659) |  |  |  |
 [Notion](https://github.com/wekan/wekan/issues/4659) |  |  |  |
 [Todoist](https://github.com/wekan/wekan/issues/4659) |  |  |  |
+[Todo.txt](https://github.com/wekan/wekan/issues/152) |  |  |  |
 [Redmine](https://github.com/wekan/wekan/issues/1150) |  |  |  |
 [TaskWarrior](https://github.com/wekan/wekan/issues/827)  |  |  |  |
 [RestyaBoard](https://github.com/wekan/wekan/issues/3181) |  |  |  |
 [Leo and Emacs Org mode](https://github.com/wekan/wekan/issues/2186)  |  |  |  |
 [Microsoft Planner](https://github.com/wekan/wekan/issues/2642)  |  |  |  |
 
+### Issues and SCM
+
+From | Import | Export | Sync | In Progress
+------------ | ------------- | ------------- | -------------  | -------------
+[GitHub](https://github.com/wekan/wekan/issues/5145) |  |  | |
+[GitLab](https://github.com/wekan/wekan/issues/5145) |  |  | |
+[Fossil SCM](https://github.com/wekan/wekan/issues/5145) |  |  | |
+[Git-Bug](https://github.com/wekan/wekan/issues/5145) |  |  | |
