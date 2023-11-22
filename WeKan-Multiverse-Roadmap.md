@@ -1,6 +1,14 @@
+## Prototype Strategy
+
+- Try building many prototypes, see what works
+- https://en.wiktionary.org/wiki/throw_things_at_the_wall_and_see_what_sticks
+- This strategy also mentioned here:
+  - https://ln.hixie.ch/?start=1700627373&count=1
+  - https://news.ycombinator.com/item?id=38381573
+
 ## Future
 
-- Will this happen? With what tech?
+- Will this happen? With what tech? See https://github.com/wekan/wekan/blob/main/FUTURE.md
 - You can comment at https://github.com/wekan/wekan/issues/4578
 - You can help by sending PR to any prototype repo mentioned below
 
