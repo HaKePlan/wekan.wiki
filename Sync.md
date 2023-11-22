@@ -23,7 +23,7 @@ WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | |
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https://github.com/wekan/wekan/issues/4654), [Groups](https://github.com/wekan/wekan/issues/4104) | 
+LDAP | | | [Groups not users](https://github.com/wekan/wekan/issues/4875), [Fixing Userdata](https://github.com/wekan/wekan/issues/4654), [Username Hyphen](https://github.com/wekan/wekan/issues/4653), [Groups](https://github.com/wekan/wekan/issues/4104) | 
 
 ### Other kanban
 
