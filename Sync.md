@@ -21,7 +21,7 @@ LDAP | | | [Fixing](https://github.com/wekan/wekan/issues/4875) [Userdata](https
 
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
-WeKan | JSON, [Invisible](https://github.com/wekan/wekan/issues/5154), [List Color](https://github.com/wekan/wekan/issues/3615), [Comments](https://github.com/wekan/wekan/issues/4228), [Subtasks](https://github.com/wekan/wekan/issues/4420) | JSON, [Card](https://github.com/wekan/wekan/issues/4197), [Board HTML Card Content](https://github.com/wekan/wekan/issues/4004) | [Bidirectional](https://github.com/wekan/wekan/issues/1322) |
+WeKan | JSON, [Cards/Lists](https://github.com/wekan/wekan/issues/2340), [Invisible](https://github.com/wekan/wekan/issues/5154), [List Color](https://github.com/wekan/wekan/issues/3615), [Comments](https://github.com/wekan/wekan/issues/4228), [Subtasks](https://github.com/wekan/wekan/issues/4420) | JSON, [Cards/Lists](https://github.com/wekan/wekan/issues/2340), [Card](https://github.com/wekan/wekan/issues/4197), [Board HTML Card Content](https://github.com/wekan/wekan/issues/4004) | [Bidirectional](https://github.com/wekan/wekan/issues/1322) |
 [Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello) | JSON | | | [Attachments](https://github.com/wekan/wekan/issues/4877), [Sandstorm Attachments](https://github.com/wekan/wekan/issues/2893), [CheckLists UserId](https://github.com/wekan/wekan/issues/4417)
 [Jira](https://github.com/wekan/wekan/wiki/Jira) | | | |
 [Asana](https://github.com/wekan/wekan/wiki/Asana) | | | |
