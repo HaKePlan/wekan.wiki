@@ -54,3 +54,9 @@ From | Import | Export | Sync | In Progress
 [GitLab](https://github.com/wekan/wekan/issues/5145) |  |  | |
 [Fossil SCM](https://github.com/wekan/wekan/issues/5145) |  |  | |
 [Git-Bug](https://github.com/wekan/wekan/issues/5145) |  |  | |
+
+### Wiki
+
+From | Import | Export | Sync | In Progress
+------------ | ------------- | ------------- | -------------  | -------------
+Confluence |  |  | |
