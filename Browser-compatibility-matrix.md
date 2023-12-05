@@ -50,3 +50,9 @@ Legacy Edge | No | No | Not | Not compatible with newest WeKan. Worked with Weka
 Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 Internet Explorer | No | No | No | No | No
+
+## Optional Payments
+
+- If there is sometime a need to develop payment feature, that does not exist yet
+- https://forums.meteor.com/t/need-help-adding-in-app-purchases-to-a-meteor-app-specifically-adding-subscription-support-for-android-play-store/40510
+- https://www.npmjs.com/package/cordova-plugin-purchase
