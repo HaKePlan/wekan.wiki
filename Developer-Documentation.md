@@ -17,6 +17,7 @@ Please read the meteor style guide before making any significant contribution.
 - [Excellent example how pull requests are improved and integrated, and not needed commits removed](https://github.com/wekan/wekan/pull/1470)
 - [How to add dependency](https://github.com/wekan/wekan/discussions/5235)
 - [How to add set default view feature](https://github.com/wekan/wekan/discussions/5233)
+- [Adding SVG image](https://github.com/wekan/wekan/discussions/5211#discussioncomment-7765365)
 
 ## Building code and submitting pull request
 
