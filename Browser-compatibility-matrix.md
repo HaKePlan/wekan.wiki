@@ -59,6 +59,10 @@ Benefits:
 - Can be faster, more stored at mobile
 - Native features integration possibilities
 
+## Desktop app with Meteor
+
+https://forums.meteor.com/t/desktop-electron-meteor-app-with-todesktop/60904
+
 ## Optional Payments
 
 - If there is sometime a need to develop payment feature, that does not exist yet
