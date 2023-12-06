@@ -51,6 +51,14 @@ Browser | [PWA](PWA) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 Internet Explorer | No | No | No | No | No
 
+## Other ways to create Mobile App with Meteor
+
+https://guide.meteor.com/cordova
+
+Benefits:
+- Can be faster, more stored at mobile
+- Native features integration possibilities
+
 ## Optional Payments
 
 - If there is sometime a need to develop payment feature, that does not exist yet
