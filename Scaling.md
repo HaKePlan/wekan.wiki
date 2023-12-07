@@ -1,3 +1,7 @@
+https://galaxy-guide.meteor.com/scaling
+
+***
+
 Reply from customer at 2023-09-29 about WeKan v7.08:
 
 > The good thing is that that new version is working really well and being able to spread the load between 4 OpenShift pods changes everything.
